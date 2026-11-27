@@ -1,0 +1,291 @@
+
+/* COLORES GENERALES */
+
+:root {
+    --fondo: #111318;
+    --panel: #1c2029;
+    --morado: #8b5cf6;
+    --texto: #f3f4f6;
+    --texto-secundario: #aeb7c6;
+    --borde: #343946;
+}
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* CABECERA */
+
+.cabecera {
+    background-color: var(--fondo);
+    border-bottom: 1px solid var(--borde);
+}
+
+.navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+/* CABECERA A ANCHO COMPLETO */
+
+.cabecera .contenedor {
+    width: 95%;
+    max-width: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-icono {
+    background-color: var(--morado);
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a:hover {
+    color: var(--morado);
+}
+
+/* PRESENTACIÓN */
+
+.hero {
+    padding: 100px 0 75px;
+    text-align: center;
+}
+
+.hero-contenido {
+    max-width: 850px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #c4b5fd;
+    background-color: #2c2241;
+    padding: 7px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--morado);
+}
+
+.hero p {
+    color: var(--texto-secundario);
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* BOTONES */
+
+.hero-botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.principal {
+    background-color: var(--morado);
+    color: white;
+}
+
+.principal:hover {
+    background-color: #7544dc;
+}
+
+.secundario {
+    border: 1px solid var(--borde);
+}
+
+.secundario:hover {
+    background-color: var(--panel);
+}
+
+/* ESTADÍSTICAS */
+
+.estadisticas {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    margin-top: 65px;
+}
+
+.estadisticas div {
+    display: flex;
+    flex-direction: column;
+}
+
+.estadisticas strong {
+    font-size: 25px;
+}
+
+.estadisticas span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* CAPÍTULOS */
+
+.seccion-capitulos {
+    padding: 75px 0 100px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-seccion h2 {
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.titulo-seccion p {
+    color: var(--texto-secundario);
+}
+
+.grid-capitulos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: var(--morado);
+}
+
+.numero {
+    color: #c4b5fd;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    font-size: 19px;
+    margin: 17px 0 10px;
+}
+
+.tarjeta p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+
+.pie {
+    border-top: 1px solid var(--borde);
+    padding: 25px 0;
+    text-align: center;
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 900px) {
+    .grid-capitulos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navegacion {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-botones {
+        flex-direction: column;
+    }
+
+    .estadisticas {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .grid-capitulos {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-seccion h2 {
+        font-size: 28px;
+    }
+}
