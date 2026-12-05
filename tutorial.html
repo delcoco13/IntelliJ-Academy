@@ -131,7 +131,7 @@
                     <figure class="captura">
                         <img src="img/introduccion/intellij-interfaz.png" alt="Intefaz principal de IntelliJ IDEA">
                     </figure>
-                    
+
                     <figure class="captura">
                         <img src="img/introduccion/ejecucion-interfaz.png" alt="Ejecucion interfaz principal de IntelliJ IDEA">
 
@@ -423,31 +423,906 @@
                  </section>
 
                  <!-- CAPITULO 2 -->
-                  <section id="instalacion" class="capitulo">
+                    <section id="instalacion" class="capitulo">
 
-                    <span class="etiqueta">CAPITULO 02</span>
+                        <span class="etiqueta">CAPITULO 02</span>
 
-                    <H2>Instalacion de IntelliJ IDEA</H2>
+                        <h2>Instalacion de IntelliJ IDEA</h2>
 
-                    <p>
-                        Aprenderemos a descargar, instalar
-                        y preparar IntelliJ IDEA.
-                    </p>
+                        <p>
+                            En este capitulo aprenderemos a descargar,
+                            instalar y configurar IntelliJ IDEA Community
+                            Edition desde cero en un equipo Windows.
+                        </p>
 
-                    <H3>Pasos del tutorial</H3>
+                        <p>
+                            Al finalizar, realizaremos una prueba de
+                            funcionamiento mediante un programa Java
+                            para comprobar que nuestro entorno de
+                            desarrollo esta preparado.
+                        </p>
 
-                    <ol>
-                        <li>Acceder a la web oficial de JetBrains.</li>
-                        <li>Elegir la descarga gratuita.</li>
-                        <li>Ejecutar el instalador.</li>
-                        <li>Completar la instalacion.</li>
-                        <li>Iniciar IntelliJ IDEA.</li>
-                    </ol>
+                        <div class="resumen-instalacion">
 
-                    <div class="captura-pendiente">
-                        <STRONG>AÑADIR AQUI LAS CAPTURAS DE LA INSTALACIN.</STRONG>
-                    </div>
+                            <div class="dato-instalacion">
+                                <strong>2025.2.6.5</strong>
+                                <span>Version</span>
+                            </div>
 
+                            <div class="dato-instalacion">
+                                <strong>Community</strong>
+                                <span>Edicion</span>
+                            </div>
+
+                            <div class="dato-instalacion">
+                                <strong>Windows</strong>
+                                <span>Sistema operativo</span>
+                            </div>
+
+                        </div>
+
+                        <!-- 2.1 REQUISITOS DEL SISTEMA -->
+
+                        <h3 class="titulo-apartado">2.1. Requisitos del sistema</h3>
+
+                        <p>
+                            Antes de instalar IntelliJ IDEA, debemos
+                            comprobar que nuestro equipo dispone de
+                            los recursos necesarios para ejecutar
+                            correctamente el entorno de desarrollo.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+                                    <tr>
+                                        <th>Procesador</th>
+                                        <td>64 bits, recomendado de 4 nucleos</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Memoria RAM</th>
+                                        <td>8 GB recomendados</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Almacenamiento</th>
+                                        <td>10 GB libres recomendados</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Resolucion</th>
+                                        <td>1280 x 720 o superior</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Sistema operativo</th>
+                                        <td>Windows 10 o Windows 11 de 64 bits</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Conexion a Internet</th>
+                                        <td>Necesaria para realizar la descarga</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p>
+                            Estos valores sirven como referencia para disponer
+                            de un entorno de trabajo adecuado. Los requisitos
+                            exactos pueden variar dependiendo de la version
+                            del IDE y de los proyectos que utilicemos.
+                        </p>
+
+                        <div class="nota">
+                            <strong>Importante:</strong>
+                            <p>
+                                IntelliJ IDEA incorpora su propio entorno
+                                de ejecucion, por lo que no es necesario
+                                instalar Java previamente para abrir el IDE.
+                                Sin embargo, para desarrollar programas
+                                Java necesitaremos configurar un JDK.
+                            </p>
+                        </div>
+
+                        <!-- 2.2 ELECCION DE LA VERSION -->
+
+                        <h3 class="titulo-apartado">2.2. Eleccion de la version</h3>
+
+                        <p>
+                            Para este tutorial utilizaremos IntelliJ IDEA
+                            Community Edition 2025.2.6.5, una version
+                            publicada el 24 de noviembre de 2026.
+                        </p>
+
+                        <p>
+                            Hemos seleccionado Community Edition porque
+                            es gratuita, permite desarrollar aplicaciones
+                            Java.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+                                    <tr>
+                                        <th>Version</th>
+                                        <td>2025.2.6.5</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Build</th>
+                                        <td>252.28539.166</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Fabricante</th>
+                                        <td>JetBrains</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Edicion</th>
+                                        <td>Community Edition</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Fecha de publicacion</th>
+                                        <td>24 de noviembre de 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Coste</th>
+                                        <td>Gratuito</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Arquitectura</th>
+                                        <td>Windows x64</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- 2.3 INSTALACION PASO A PASO -->
+
+                        <h3 class="titulo-apartado">2.3. Instalacion paso a paso</h3>
+
+                        <p>
+                            A continuacion, realizaremos el proceso completo
+                            de descarga e instalacion utilizando el asistente
+                            proporcionado por JetBrains.
+                        </p>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Descargar IntelliJ IDEA</h3>
+
+                                    <p>
+                                        Accedemos a la pagina oficial de
+                                        JetBrains, concretamente al apartado
+                                        de versiones anteriores de IntelliJ IDEA.
+                                    </p>
+
+                                    <p>
+                                        Seleccionamos la version 2025.2.6.5,
+                                        el sistema operativo Windows y la
+                                        opcion Community Edition.
+                                    </p>
+
+                                    <p>
+                                        Finalmente, descargamos el instalador
+                                        Windows x64 (exe).
+                                    </p>
+
+                                    <a href="https://www.jetbrains.com/idea/download/other/"
+                                    class="boton principal boton-descarga"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        Descargar IntelliJ IDEA
+                                    </a>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/01-descarga.png"
+                                            alt="Pagina de descarga de IntelliJ IDEA">
+
+                                        <figcaption>
+                                            Figura 2. Seleccion de la version
+                                            Community Edition.
+                                        </figcaption>
+                                    </figure>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Inicio del asistente de instalacion</h3>
+
+                                    <p>
+                                        Una vez descargado el archivo ejecutable,
+                                        lo abrimos para iniciar el asistente de
+                                        instalacion de IntelliJ IDEA.
+                                    </p>
+
+                                    <p>
+                                        En la primera ventana aparece un mensaje
+                                        de bienvenida y se recomienda cerrar las
+                                        demas aplicaciones antes de continuar.
+                                    </p>
+
+                                    <p>
+                                        Pulsamos el boton <strong>Next</strong>
+                                        para avanzar al siguiente paso.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/02-bienvenida.png"
+                                            alt="Bienvenida del asistente de instalacion">
+
+                                        <figcaption>
+                                            Figura 3. Pantalla de bienvenida
+                                            del instalador.
+                                        </figcaption>
+                                    </figure>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 3 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">3</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar la ubicacion de instalacion</h3>
+
+                                    <p>
+                                        El asistente nos permite seleccionar
+                                        la carpeta donde se instalara
+                                        IntelliJ IDEA Community Edition.
+                                    </p>
+
+                                    <p>
+                                        Podemos mantener la ubicacion
+                                        predeterminada o seleccionar otra
+                                        mediante el boton <strong>Browse</strong>.
+                                    </p>
+
+                                    <p>
+                                        Tambien podemos consultar el espacio
+                                        necesario para realizar la instalacion
+                                        y el espacio disponible en el disco.
+                                    </p>
+
+                                    <p>
+                                        En nuestro caso, el instalador indica
+                                        que necesita 3.5 GB de almacenamiento.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/03-ubicacion.png"
+                                            alt="Seleccion de la ubicacion de instalacion">
+
+                                        <figcaption>
+                                            Figura 4. Seleccion del directorio
+                                            de instalacion.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="nota">
+                                        <strong>Consejo:</strong>
+                                        <p>
+                                            Es recomendable disponer de espacio
+                                            adicional para almacenar los proyectos,
+                                            las caches del IDE y los JDK.
+                                        </p>
+                                    </div>
+
+                                    <p>
+                                        Una vez comprobada la ubicacion,
+                                        pulsamos <strong>Next</strong>.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 4 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">4</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Configurar las opciones de instalacion</h3>
+
+                                    <p>
+                                        En esta pantalla podemos personalizar
+                                        diferentes aspectos de la instalacion.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/04-opciones.png"
+                                            alt="Opciones de instalacion de IntelliJ IDEA">
+
+                                        <figcaption>
+                                            Figura 5. Opciones disponibles
+                                            durante la instalacion.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+                                                <tr>
+                                                    <th>Create Desktop Shortcut</th>
+                                                    <td>
+                                                        Crea un acceso directo
+                                                        en el escritorio.
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Update PATH Variable</th>
+                                                    <td>
+                                                        Permite iniciar el IDE
+                                                        mediante comandos desde
+                                                        la terminal.
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Open Folder as Project</th>
+                                                    <td>
+                                                        Permite abrir una carpeta
+                                                        como proyecto desde el
+                                                        explorador de Windows.
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Create Associations</th>
+                                                    <td>
+                                                        Permite asociar diferentes
+                                                        extensiones de archivos
+                                                        con IntelliJ IDEA.
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <p>
+                                        Estas opciones son opcionales y
+                                        pueden seleccionarse dependiendo de
+                                        las necesidades del usuario.
+                                    </p>
+
+                                    <p>
+                                        Si tenemos varias versiones del IDE
+                                        instaladas, debemos tener cuidado
+                                        con la variable PATH y las asociaciones
+                                        de archivos.
+                                    </p>
+
+                                    <p>
+                                        Una vez configuradas las opciones,
+                                        pulsamos <strong>Next</strong>.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 5 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">5</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar la carpeta del menu Inicio</h3>
+
+                                    <p>
+                                        El asistente permite seleccionar
+                                        la carpeta del menu Inicio de Windows
+                                        donde se crearan los accesos directos.
+                                    </p>
+
+                                    <p>
+                                        En nuestro caso, mantenemos la
+                                        carpeta predeterminada JetBrains.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/05-menu-inicio.png"
+                                            alt="Seleccion de la carpeta del menu Inicio">
+
+                                        <figcaption>
+                                            Figura 6. Configuracion de los
+                                            accesos directos del menu Inicio.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Pulsamos el boton <strong>Install</strong>
+                                        para comenzar la instalacion.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 6 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">6</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Proceso de instalacion</h3>
+
+                                    <p>
+                                        Durante este proceso, el asistente
+                                        extrae y copia los archivos necesarios
+                                        para el funcionamiento de IntelliJ IDEA.
+                                    </p>
+
+                                    <p>
+                                        Tambien instala los componentes del
+                                        entorno de desarrollo y aplica las
+                                        opciones seleccionadas anteriormente.
+                                    </p>
+
+                                    <p>
+                                        La barra de progreso permite consultar
+                                        el avance de la instalacion.
+                                        El boton <strong>Show details</strong>
+                                        muestra informacion mas detallada.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/06-progreso.png"
+                                            alt="Progreso de instalacion de IntelliJ IDEA">
+
+                                        <figcaption>
+                                            Figura 7. Proceso de instalacion
+                                            del entorno de desarrollo.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Debemos dejar que el proceso finalice
+                                        sin cerrar el asistente de instalacion.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 7 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">7</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Finalizacion de la instalacion</h3>
+
+                                    <p>
+                                        Una vez completado el proceso,
+                                        el asistente muestra un mensaje
+                                        indicando que IntelliJ IDEA Community
+                                        Edition se ha instalado correctamente.
+                                    </p>
+
+                                    <p>
+                                        Podemos marcar la opcion
+                                        <strong>Run IntelliJ IDEA Community Edition</strong>
+                                        para iniciar el programa automaticamente.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/07-finalizacion.png"
+                                            alt="Finalizacion de la instalacion">
+
+                                        <figcaption>
+                                            Figura 8. Instalacion completada
+                                            correctamente.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Finalmente, pulsamos
+                                        <strong>Finish</strong> para cerrar
+                                        el asistente de instalacion.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- 2.4 PRIMER INICIO -->
+
+                        <h3 class="titulo-apartado">2.4. Primer inicio del IDE</h3>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 8 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">8</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Pantalla de bienvenida</h3>
+
+                                    <p>
+                                        Una vez instalado IntelliJ IDEA,
+                                        podemos acceder a su pantalla
+                                        de bienvenida.
+                                    </p>
+
+                                    <p>
+                                        Si tenemos proyectos abiertos
+                                        anteriormente, es posible que
+                                        el IDE abra directamente uno de ellos.
+                                    </p>
+
+                                    <p>
+                                        En ese caso, podemos acceder a la
+                                        pantalla de bienvenida mediante
+                                        File - Close Project.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/08-primer-inicio.png"
+                                            alt="Pantalla de bienvenida de IntelliJ IDEA">
+
+                                        <figcaption>
+                                            Figura 9. Pantalla de bienvenida
+                                            de IntelliJ IDEA 2025.2.6.5.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="grid-informacion">
+
+                                        <div class="tarjeta-info">
+                                            <h3>New Project</h3>
+                                            <p>
+                                                Permite crear un nuevo proyecto
+                                                desde cero.
+                                            </p>
+                                        </div>
+
+                                        <div class="tarjeta-info">
+                                            <h3>Open</h3>
+                                            <p>
+                                                Permite abrir un proyecto
+                                                existente en el ordenador.
+                                            </p>
+                                        </div>
+
+                                        <div class="tarjeta-info">
+                                            <h3>Clone Repository</h3>
+                                            <p>
+                                                Permite clonar proyectos desde
+                                                repositorios Git.
+                                            </p>
+                                        </div>
+
+                                        <div class="tarjeta-info">
+                                            <h3>Plugins</h3>
+                                            <p>
+                                                Permite instalar y administrar
+                                                extensiones del IDE.
+                                            </p>
+                                        </div>
+
+                                    </div>
+
+                                    <p>
+                                        En la esquina superior izquierda
+                                        podemos consultar la version instalada
+                                        del entorno de desarrollo.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- 2.5 CONFIGURACION DEL JDK -->
+
+                        <h3 class="titulo-apartado">2.5. Configuracion del JDK</h3>
+
+                        <p>
+                            Para desarrollar aplicaciones Java necesitamos
+                            disponer de un JDK (Java Development Kit).
+                        </p>
+
+                        <p>
+                            El JDK es un conjunto de herramientas necesarias
+                            para desarrollar, compilar y ejecutar programas Java.
+                        </p>
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+                                <h3>Compilador</h3>
+                                <p>
+                                    Transforma el codigo fuente Java
+                                    en bytecode mediante javac.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <h3>JVM</h3>
+                                <p>
+                                    Maquina virtual encargada de
+                                    ejecutar el bytecode de Java.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <h3>Bibliotecas</h3>
+                                <p>
+                                    Proporcionan clases y funcionalidades
+                                    para desarrollar programas.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <h3>Herramientas</h3>
+                                <p>
+                                    Permiten realizar tareas de desarrollo
+                                    como generar archivos JAR.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 9 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">9</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Crear un proyecto de prueba</h3>
+
+                                    <p>
+                                        Desde la pantalla de bienvenida,
+                                        pulsamos New Project y seleccionamos
+                                        Java como lenguaje de programacion.
+                                    </p>
+
+                                    <p>
+                                        En nuestro caso, IntelliJ IDEA ha
+                                        detectado un JDK instalado previamente:
+                                        Oracle OpenJDK 25.0.2.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/09-configuracion-jdk.png"
+                                            alt="Configuracion del proyecto Java y del JDK">
+
+                                        <figcaption>
+                                            Figura 10. Configuracion del
+                                            proyecto de prueba y del JDK.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+                                                <tr>
+                                                    <th>Name</th>
+                                                    <td>PruebaInstalacion</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Location</th>
+                                                    <td>Proyectos-Pruebas</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Lenguaje</th>
+                                                    <td>Java</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Build system</th>
+                                                    <td>IntelliJ</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>JDK</th>
+                                                    <td>Oracle OpenJDK 25.0.2</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Create Git repository</th>
+                                                    <td>Desactivado</td>
+                                                </tr>
+                                                <tr>
+                                                    <th>Add sample code</th>
+                                                    <td>Activado</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <div class="nota">
+                                        <strong>Si no tenemos un JDK instalado:</strong>
+                                        <p>
+                                            Podemos desplegar el selector JDK
+                                            y utilizar la opcion Download JDK
+                                            para seleccionar y descargar una
+                                            version de Java directamente
+                                            desde IntelliJ IDEA.
+                                        </p>
+                                    </div>
+
+                                    <p>
+                                        Finalmente, pulsamos
+                                        <strong>Create</strong>
+                                        para crear nuestro proyecto Java.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- 2.6 COMPROBACION -->
+
+                        <h3 class="titulo-apartado">
+                            2.6. Comprobacion del funcionamiento
+                        </h3>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 10 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">10</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Ejecutar nuestro primer programa Java</h3>
+
+                                    <p>
+                                        Para comprobar que IntelliJ IDEA
+                                        y el JDK funcionan correctamente,
+                                        escribiremos un programa sencillo
+                                        en el archivo Main.java.
+                                    </p>
+
+                                    <div class="bloque-codigo">
+
+                                        <div class="cabecera-codigo">
+                                            Main.java
+                                            <span>Java</span>
+                                        </div>
+
+                                        <pre><code>public class Main {
+
+                                            public static void main(String[] args) {
+
+                                                System.out.println("Hola mundo!");
+                                                System.out.println("Bienvenido a IntelliJ Academy");
+                                                System.out.println("Instalacion realizada correctamente.");
+
+                                            }
+
+                                        }</code></pre>
+
+                                    </div>
+
+                                    <p>
+                                        Una vez escrito el programa,
+                                        pulsamos el boton Run para ejecutarlo.
+                                    </p>
+
+                                    <p>
+                                        IntelliJ IDEA compila el codigo y
+                                        muestra el resultado en la consola
+                                        situada en la parte inferior del IDE.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/instalacion/10-comprobacion.png"
+                                            alt="Ejecucion correcta de un programa Java">
+
+                                        <figcaption>
+                                            Figura 11. Comprobacion del
+                                            funcionamiento de IntelliJ IDEA.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Como podemos observar en la captura,
+                                        los tres mensajes aparecen correctamente.
+                                    </p>
+
+                                    <p>
+                                        Ademas, el mensaje
+                                        <strong>Process finished with exit code 0</strong>
+                                        indica que el programa ha finalizado
+                                        sin errores de ejecucion.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- RESULTADO DE LA INSTALACION -->
+
+                        <div class="resultado-correcto">
+
+                            <h3>Instalacion completada correctamente</h3>
+
+                            <p>
+                                Hemos instalado IntelliJ IDEA Community Edition,
+                                configurado un JDK y ejecutado correctamente
+                                nuestro primer programa Java.
+                            </p>
+
+                            <p>
+                                Nuestro entorno de desarrollo esta preparado
+                                para comenzar a trabajar.
+                            </p>
+
+                        </div>
+
+                        <!-- 2.7 FUENTES -->
+
+                        <h3 class="titulo-apartado">2.7. Fuentes de informacion</h3>
+
+                        <ul class="fuentes">
+
+                            <li>
+                                <a href="https://www.jetbrains.com/idea/download/other/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Versiones anteriores de IntelliJ IDEA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/installation-guide.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Guia oficial de instalacion
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/sdk.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion sobre la configuracion del JDK
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    <!-- NAVEGACION -->
                     <div class="navegacion-capitulo">
                         <a href="#introduccion" class="boton secundario">Anterior</a>
                         <a href="#primeros-pasos" class="boton principal">Siguiente</a>

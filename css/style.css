@@ -706,3 +706,258 @@ nav a:hover {
         font-size: 13px;
     }
 }
+
+
+/* =========================================
+   CAPITULO 2 - INSTALACION
+   ========================================= */
+
+/* TITULOS DE LOS APARTADOS */
+
+.capitulo .titulo-apartado {
+    font-size: 26px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--borde);
+}
+
+/* RESUMEN DE LA INSTALACION */
+
+.resumen-instalacion {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.dato-instalacion {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.dato-instalacion strong {
+    display: block;
+    font-size: 21px;
+    color: #c4b5fd;
+    margin-bottom: 5px;
+}
+
+.dato-instalacion span {
+    display: block;
+    font-size: 13px;
+    color: var(--texto-secundario);
+}
+
+/* LISTA DE PASOS */
+
+.lista-pasos {
+    margin: 30px 0;
+}
+
+.paso-instalacion {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 20px;
+    position: relative;
+    padding-bottom: 35px;
+}
+
+/* LINEA VERTICAL ENTRE PASOS */
+
+.paso-instalacion:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 42px;
+    bottom: 0;
+    left: 20px;
+    width: 2px;
+    background-color: var(--borde);
+}
+
+/* NUMERO DEL PASO */
+
+.numero-paso {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--morado);
+    color: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+}
+
+/* CONTENIDO DE CADA PASO */
+
+.contenido-paso {
+    min-width: 0;
+    padding-bottom: 15px;
+}
+
+.contenido-paso > h3 {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.contenido-paso p {
+    margin-bottom: 15px;
+}
+
+/* CAPTURAS DE LA INSTALACION */
+
+#instalacion .captura {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+#instalacion .captura img {
+    width: auto;
+    max-width: 100%;
+    max-height: 650px;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+#instalacion .captura figcaption {
+    margin-top: 15px;
+}
+
+/* BOTON DE DESCARGA */
+
+.boton-descarga {
+    margin: 10px 0;
+}
+
+/* BLOQUES DE CODIGO */
+
+.bloque-codigo {
+    background-color: #181a20;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 25px 0;
+}
+
+.cabecera-codigo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--panel);
+    border-bottom: 1px solid var(--borde);
+    color: var(--texto);
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cabecera-codigo span {
+    color: #c4b5fd;
+    font-size: 12px;
+}
+
+.bloque-codigo pre {
+    padding: 20px;
+    overflow-x: auto;
+    margin: 0;
+}
+
+.bloque-codigo code {
+    color: #c4b5fd;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESULTADO CORRECTO */
+
+.resultado-correcto {
+    background-color: #162820;
+    border: 1px solid #28533a;
+    border-left: 4px solid #22c55e;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 35px 0;
+}
+
+.resultado-correcto h3 {
+    color: #86efac;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.resultado-correcto p {
+    color: #d1e7d8;
+}
+
+.resultado-correcto ul {
+    color: #d1e7d8;
+}
+
+.resultado-correcto p:last-child {
+    margin-bottom: 0;
+}
+
+/* DISENO RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .resumen-instalacion {
+        grid-template-columns: 1fr;
+    }
+
+    .paso-instalacion {
+        grid-template-columns: 32px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .numero-paso {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .paso-instalacion:not(:last-child)::before {
+        top: 32px;
+        left: 15px;
+    }
+
+    .contenido-paso > h3 {
+        font-size: 19px;
+    }
+
+    .capitulo .titulo-apartado {
+        font-size: 23px;
+    }
+
+    #instalacion .captura {
+        padding: 10px;
+    }
+
+    .bloque-codigo pre {
+        padding: 15px;
+    }
+
+    .bloque-codigo code {
+        font-size: 12px;
+    }
+
+    .resultado-correcto {
+        padding: 20px;
+    }
+}
+
