@@ -504,3 +504,205 @@ nav a:hover {
     margin-bottom: 0;
     min-height: 65vh;
 }
+
+
+/* =========================================
+   ELEMENTOS DE CONTENIDO DE LOS CAPITULOS
+   ========================================= */
+
+/* TARJETAS INFORMATIVAS */
+
+.grid-informacion {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px 0 35px;
+}
+
+.tarjeta-info {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.2s;
+}
+
+.tarjeta-info:hover {
+    border-color: var(--morado);
+    transform: translateY(-3px);
+}
+
+.icono-info {
+    font-size: 30px;
+}
+
+.tarjeta-info h3 {
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+.tarjeta-info p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.tarjeta-info ul {
+    margin: 15px 0 20px 20px;
+    font-size: 14px;
+}
+
+/* CAPTURAS DE PANTALLA */
+
+.captura {
+    margin: 30px 0;
+}
+
+.captura img {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.captura figcaption {
+    text-align: center;
+    font-size: 13px;
+    color: var(--texto-secundario);
+    margin-top: 12px;
+}
+
+/* TABLAS INFORMATIVAS */
+
+.tabla-contenedor {
+    overflow-x: auto;
+    margin: 25px 0 35px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.tabla-info {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-info th,
+.tabla-info td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--borde);
+}
+
+.tabla-info th {
+    background-color: var(--panel);
+    width: 35%;
+    font-size: 14px;
+}
+
+.tabla-info td {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.tabla-info tr:last-child th,
+.tabla-info tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-info a,
+.fuentes a {
+    color: #a78bfa;
+}
+
+.tabla-info a:hover,
+.fuentes a:hover {
+    text-decoration: underline;
+}
+
+/* DISTINTIVOS DE LICENCIAS */
+
+.distintivo-gratis,
+.distintivo-premium {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+
+.distintivo-gratis {
+    color: #86efac;
+    background-color: #163626;
+}
+
+.distintivo-premium {
+    color: #c4b5fd;
+    background-color: #35254d;
+}
+
+/* LENGUAJES Y TECNOLOGIAS */
+
+.grupo-tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.tecnologia {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.tecnologia:hover {
+    border-color: var(--morado);
+    color: #c4b5fd;
+}
+
+/* VENTAJAS Y DESVENTAJAS */
+
+.ventajas {
+    border-top: 3px solid #22c55e;
+}
+
+.ventajas h3 {
+    color: #86efac;
+}
+
+.desventajas {
+    border-top: 3px solid #ef4444;
+}
+
+.desventajas h3 {
+    color: #fca5a5;
+}
+
+/* NOTAS CON PARRAFOS */
+
+.nota p {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .grid-informacion {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-info {
+        padding: 20px;
+    }
+
+    .tabla-info th,
+    .tabla-info td {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
