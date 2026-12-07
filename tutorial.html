@@ -1330,38 +1330,1064 @@
 
                   </section>
 
-                  <!-- CAPITULO 3 -->
-                   <section id="primeros-pasos" class="capitulo">
+                  
+                <!-- CAPITULO 3 -->
+                <section id="primeros-pasos" class="capitulo">
 
                     <span class="etiqueta">CAPITULO 03</span>
-                    
-                    <h2>Primeros pasos</h2>
+
+                    <h2>Primeros pasos con IntelliJ IDEA</h2>
 
                     <p>
-                        Conoceremos la interfaz principal de
-                        IntelliJ IDEA y como se organizan los
-                        archivos y carpetas de un proyecto.
+                        Una vez instalado IntelliJ IDEA, es importante
+                        conocer su interfaz y comprender como se
+                        organizan los proyectos dentro del entorno.
                     </p>
 
-                    <H3>Contenido</H3>
+                    <p>
+                        En este capitulo utilizaremos el proyecto
+                        PruebaInstalacion que hemos creado anteriormente
+                        para conocer las principales herramientas del IDE.
+                    </p>
+
+                    <!-- 3.1 PANTALLA DE BIENVENIDA -->
+
+                    <h3 class="titulo-apartado">
+                        3.1. Pantalla de bienvenida
+                    </h3>
+
+                    <p>
+                        La pantalla de bienvenida es el punto de partida
+                        de IntelliJ IDEA cuando no tenemos ningun
+                        proyecto abierto.
+                    </p>
+
+                    <figure class="captura">
+                        <img src="img/instalacion/08-primer-inicio.png"
+                            alt="Pantalla de bienvenida de IntelliJ IDEA">
+
+                        <figcaption>
+                            Figura 12. Pantalla de bienvenida del IDE.
+                        </figcaption>
+                    </figure>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info">
+                            <h3>New Project</h3>
+                            <p>
+                                Permite crear un nuevo proyecto
+                                seleccionando el lenguaje y las
+                                herramientas que utilizaremos.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Open</h3>
+                            <p>
+                                Permite abrir un proyecto existente
+                                almacenado en nuestro ordenador.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Clone Repository</h3>
+                            <p>
+                                Permite descargar un proyecto desde
+                                un repositorio remoto de Git.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Customize</h3>
+                            <p>
+                                Permite personalizar la apariencia,
+                                los temas y otras preferencias.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Plugins</h3>
+                            <p>
+                                Permite instalar, actualizar y
+                                administrar extensiones.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Learn</h3>
+                            <p>
+                                Proporciona recursos para aprender
+                                a utilizar IntelliJ IDEA.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Kotlin Notebooks</h3>
+                            <p>
+                                Permite trabajar con documentos
+                                interactivos que combinan codigo
+                                Kotlin y resultados de ejecucion.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="nota">
+                        <strong>Consejo:</strong>
+                        <p>
+                            Podemos regresar a la pantalla de bienvenida
+                            desde un proyecto abierto mediante la opcion
+                            File - Close Project.
+                        </p>
+                    </div>
+
+                    <!-- 3.2 ESTRUCTURA DEL PROYECTO -->
+
+                    <h3 class="titulo-apartado">
+                        3.2. Estructura de un proyecto Java
+                    </h3>
+
+                    <p>
+                        IntelliJ IDEA organiza los proyectos mediante
+                        una estructura de carpetas y archivos que
+                        permite separar el codigo fuente, los archivos
+                        compilados y la configuracion del entorno.
+                    </p>
+
+                    <p>
+                        En nuestro caso, hemos creado un proyecto Java
+                        utilizando IntelliJ como sistema de construccion.
+                    </p>
+
+                    <figure class="captura captura-centrada">
+                        <img src="img/interfaz/02-estructura-proyecto.png"
+                            alt="Estructura de carpetas del proyecto Java">
+
+                        <figcaption>
+                            Figura 13. Estructura del proyecto PruebaInstalacion.
+                        </figcaption>
+                    </figure>
+
+                    <div class="tabla-contenedor">
+                        <table class="tabla-info">
+                            <tbody>
+
+                                <tr>
+                                    <th>PruebaInstalacion</th>
+                                    <td>
+                                        Carpeta raiz que contiene los
+                                        archivos del proyecto.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>.idea</th>
+                                    <td>
+                                        Almacena archivos de configuracion
+                                        del proyecto en IntelliJ IDEA.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>out</th>
+                                    <td>
+                                        Contiene los archivos compilados
+                                        generados durante la construccion
+                                        del proyecto.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>src</th>
+                                    <td>
+                                        Carpeta donde se almacena el
+                                        codigo fuente del programa.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>Main.java</th>
+                                    <td>
+                                        Archivo Java que contiene la clase
+                                        principal y el metodo main.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>.gitignore</th>
+                                    <td>
+                                        Indica los archivos y carpetas
+                                        que Git debe ignorar.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>PruebaInstalacion.iml</th>
+                                    <td>
+                                        Contiene informacion sobre la
+                                        configuracion del modulo.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>External Libraries</th>
+                                    <td>
+                                        Muestra las bibliotecas externas
+                                        y el JDK utilizado por el proyecto.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>Scratches and Consoles</th>
+                                    <td>
+                                        Permite trabajar con archivos
+                                        auxiliares y realizar pruebas
+                                        independientes del proyecto.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Codigo fuente y archivos compilados</h3>
+
+                    <p>
+                        Es importante diferenciar los archivos que
+                        escribimos como programadores de los archivos
+                        que se generan durante la compilacion.
+                    </p>
+
+                    <div class="flujo-compilacion">
+
+                        <div class="elemento-flujo">
+                            <strong>Main.java</strong>
+                            <span>Codigo fuente</span>
+                        </div>
+
+                        <span class="flecha-flujo">→</span>
+
+                        <div class="elemento-flujo">
+                            <strong>javac</strong>
+                            <span>Compilador</span>
+                        </div>
+
+                        <span class="flecha-flujo">→</span>
+
+                        <div class="elemento-flujo">
+                            <strong>Main.class</strong>
+                            <span>Bytecode</span>
+                        </div>
+
+                        <span class="flecha-flujo">→</span>
+
+                        <div class="elemento-flujo">
+                            <strong>JVM</strong>
+                            <span>Ejecucion</span>
+                        </div>
+
+                    </div>
+
+                    <div class="nota">
+                        <strong>Importante:</strong>
+                        <p>
+                            La estructura de un proyecto puede variar
+                            dependiendo del sistema de construccion.
+                            Los proyectos Maven y Gradle utilizan
+                            estructuras y archivos de configuracion
+                            diferentes.
+                        </p>
+                    </div>
+
+                    <!-- 3.3 INTERFAZ PRINCIPAL -->
+
+                    <h3 class="titulo-apartado">
+                        3.3. Interfaz principal de IntelliJ IDEA
+                    </h3>
+
+                    <p>
+                        La interfaz principal del IDE se divide en
+                        diferentes zonas que permiten acceder a las
+                        herramientas necesarias para desarrollar
+                        aplicaciones.
+                    </p>
+
+                    <p>
+                        Pulsa sobre los numeros de la siguiente imagen
+                        para descubrir la funcion de cada elemento.
+                    </p>
+
+                    <div class="explorador-interfaz">
+
+                        <div class="imagen-interactiva">
+
+                            <img src="img/interfaz/03-interfaz-completa.png"
+                                alt="Interfaz principal de IntelliJ IDEA">
+
+                            <button type="button"
+                                    class="punto-interfaz seleccionado"
+                                    data-zona="1"
+                                    aria-label="Barra de herramientas"
+                                    aria-pressed="true"
+                                    style="top: 2%; left: 65%;">
+                                1
+                            </button>
+
+                            <button type="button"
+                                    class="punto-interfaz"
+                                    data-zona="2"
+                                    aria-label="Explorador de proyectos"
+                                    aria-pressed="false"
+                                    style="top: 26%; left: 15%;">
+                                2
+                            </button>
+
+                            <button type="button"
+                                    class="punto-interfaz"
+                                    data-zona="3"
+                                    aria-label="Editor de codigo"
+                                    aria-pressed="false"
+                                    style="top: 40%; left: 60%;">
+                                3
+                            </button>
+
+                            <button type="button"
+                                    class="punto-interfaz"
+                                    data-zona="4"
+                                    aria-label="Consola de ejecucion"
+                                    aria-pressed="false"
+                                    style="top: 84%; left: 60%;">
+                                4
+                            </button>
+
+                            <button type="button"
+                                    class="punto-interfaz"
+                                    data-zona="5"
+                                    aria-label="Barra de estado"
+                                    aria-pressed="false"
+                                    style="top: 98%; left: 82%;">
+                                5
+                            </button>
+
+                            <button type="button"
+                                    class="punto-interfaz"
+                                    data-zona="6"
+                                    aria-label="Ventanas de herramientas"
+                                    aria-pressed="false"
+                                    style="top: 54%; left: 1.2%;">
+                                6
+                            </button>
+
+                        </div>
+
+                        <p class="pie-interfaz">
+                            Figura 14. Interfaz interactiva de IntelliJ IDEA.
+                        </p>
+
+                        <!-- BOTONES DE SELECCION -->
+
+                        <div class="selector-zonas">
+
+                            <button type="button"
+                                    class="opcion-zona seleccionado"
+                                    data-zona="1"
+                                    aria-pressed="true">
+                                <span>1</span>
+                                Barra de herramientas
+                            </button>
+
+                            <button type="button"
+                                    class="opcion-zona"
+                                    data-zona="2"
+                                    aria-pressed="false">
+                                <span>2</span>
+                                Explorador de proyectos
+                            </button>
+
+                            <button type="button"
+                                    class="opcion-zona"
+                                    data-zona="3"
+                                    aria-pressed="false">
+                                <span>3</span>
+                                Editor de codigo
+                            </button>
+
+                            <button type="button"
+                                    class="opcion-zona"
+                                    data-zona="4"
+                                    aria-pressed="false">
+                                <span>4</span>
+                                Consola de ejecucion
+                            </button>
+
+                            <button type="button"
+                                    class="opcion-zona"
+                                    data-zona="5"
+                                    aria-pressed="false">
+                                <span>5</span>
+                                Barra de estado
+                            </button>
+
+                            <button type="button"
+                                    class="opcion-zona"
+                                    data-zona="6"
+                                    aria-pressed="false">
+                                <span>6</span>
+                                Ventanas de herramientas
+                            </button>
+
+                        </div>
+
+                        <!-- PANEL DE INFORMACION -->
+
+                        <div class="informacion-zona" aria-live="polite">
+
+                            <h3 id="titulo-zona">
+                                1. Barra de herramientas
+                            </h3>
+
+                            <p id="descripcion-zona">
+                                Permite acceder a los menus principales,
+                                ejecutar programas, depurar codigo y
+                                configurar el entorno de desarrollo.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 3.4 MENUS Y BARRA DE HERRAMIENTAS -->
+
+                    <h3 class="titulo-apartado">
+                        3.4. Menus y barra de herramientas
+                    </h3>
+
+                    <p>
+                        La parte superior de IntelliJ IDEA contiene
+                        los menus principales y diferentes accesos
+                        directos a las funciones mas utilizadas.
+                    </p>
+
+                    <h3>Menus principales</h3>
+
+                    <figure class="captura">
+                        <img src="img/interfaz/04-menu-principal-izquierda.png"
+                            alt="Menus principales de IntelliJ IDEA">
+
+                        <figcaption>
+                            Figura 15. Parte izquierda de la barra superior.
+                        </figcaption>
+                    </figure>
+
+                    <div class="tabla-contenedor">
+                        <table class="tabla-info">
+                            <tbody>
+
+                                <tr>
+                                    <th>File</th>
+                                    <td>Gestion de archivos y proyectos.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Edit</th>
+                                    <td>Edicion y modificacion de texto.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>View</th>
+                                    <td>Visualizacion de ventanas y herramientas.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Navigate</th>
+                                    <td>Navegacion entre archivos y clases.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Code</th>
+                                    <td>Edicion y generacion de codigo.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Refactor</th>
+                                    <td>Reorganizacion y mejora del codigo.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Build</th>
+                                    <td>Construccion y compilacion del proyecto.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Run</th>
+                                    <td>Ejecucion y depuracion de programas.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Tools</th>
+                                    <td>Acceso a herramientas adicionales.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>VCS</th>
+                                    <td>Gestion del control de versiones.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Window</th>
+                                    <td>Gestion de las ventanas del IDE.</td>
+                                </tr>
+
+                                <tr>
+                                    <th>Help</th>
+                                    <td>Ayuda e informacion del entorno.</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>
+                        En esta parte tambien podemos consultar el
+                        nombre del proyecto abierto y acceder al
+                        control de versiones mediante Version control.
+                    </p>
+
+                    <h3>Accesos directos y herramientas</h3>
+
+                    <figure class="captura captura-centrada">
+                        <img src="img/interfaz/05-menu-principal-derecha.png"
+                            alt="Barra de herramientas de IntelliJ IDEA">
+
+                        <figcaption>
+                            Figura 16. Parte derecha de la barra superior.
+                        </figcaption>
+                    </figure>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info">
+                            <h3>Main</h3>
+                            <p>
+                                Permite seleccionar la configuracion
+                                de ejecucion del programa.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Run</h3>
+                            <p>
+                                Ejecuta el programa utilizando la
+                                configuracion seleccionada.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Debug</h3>
+                            <p>
+                                Permite ejecutar el programa en modo
+                                de depuracion para analizar su funcionamiento.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Search</h3>
+                            <p>
+                                Facilita la busqueda de archivos,
+                                clases, acciones y otros elementos.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Settings</h3>
+                            <p>
+                                Permite acceder a las opciones
+                                de configuracion del entorno.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>More Actions</h3>
+                            <p>
+                                Proporciona acceso a otras acciones
+                                relacionadas con la ejecucion.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- 3.5 EDITOR DE CODIGO -->
+
+                    <h3 class="titulo-apartado">
+                        3.5. Editor de codigo
+                    </h3>
+
+                    <p>
+                        El editor de codigo es la zona principal
+                        de trabajo de IntelliJ IDEA.
+                        Desde aqui podemos escribir, modificar
+                        y consultar nuestros programas.
+                    </p>
+
+                    <figure class="captura">
+                        <img src="img/interfaz/06-editor-codigo.png"
+                            alt="Editor de codigo Java">
+
+                        <figcaption>
+                            Figura 17. Editor de codigo de IntelliJ IDEA.
+                        </figcaption>
+                    </figure>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info">
+                            <h3>Pestañas de archivos</h3>
+                            <p>
+                                Permiten identificar los archivos
+                                abiertos y cambiar entre ellos.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Numeracion de lineas</h3>
+                            <p>
+                                Facilita la localizacion de instrucciones
+                                y de posibles errores en el codigo.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Gutter</h3>
+                            <p>
+                                Es el margen izquierdo del editor.
+                                Permite ejecutar programas y colocar
+                                puntos de interrupcion.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Resaltado de sintaxis</h3>
+                            <p>
+                                Utiliza diferentes colores para
+                                distinguir palabras reservadas,
+                                metodos y cadenas de texto.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Indentacion</h3>
+                            <p>
+                                Organiza visualmente los bloques
+                                de codigo y facilita su lectura.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <h3>Autocompletado</h3>
+                            <p>
+                                Sugiere instrucciones, variables
+                                y metodos mientras escribimos.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <h3>Errores y advertencias</h3>
+
+                    <p>
+                        IntelliJ IDEA analiza el codigo mientras
+                        escribimos y muestra indicadores que nos
+                        ayudan a identificar posibles problemas.
+                    </p>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info indicador-error">
+                            <h3>Errores</h3>
+                            <p>
+                                Informan de problemas en el codigo.
+                                Los errores de compilacion deben
+                                corregirse antes de ejecutar el programa.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info indicador-aviso">
+                            <h3>Advertencias</h3>
+                            <p>
+                                Informan de posibles problemas o
+                                mejoras. No impiden necesariamente
+                                la ejecucion del programa.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="nota">
+                        <strong>Ejemplo:</strong>
+                        <p>
+                            En nuestra captura aparecen tres advertencias
+                            en la esquina superior derecha. Sin embargo,
+                            el programa se ejecuta correctamente.
+                        </p>
+                    </div>
+
+                    <!-- 3.6 CONSOLA Y TERMINAL -->
+
+                    <h3 class="titulo-apartado">
+                        3.6. Consola de ejecucion y terminal
+                    </h3>
+
+                    <p>
+                        IntelliJ IDEA dispone de diferentes ventanas
+                        que nos permiten consultar los resultados
+                        de nuestros programas y ejecutar comandos.
+                    </p>
+
+                    <h3>Consola de ejecucion (Run)</h3>
+
+                    <p>
+                        Al ejecutar un programa, IntelliJ IDEA abre
+                        una ventana llamada Run, donde podemos
+                        consultar su resultado.
+                    </p>
+
+                    <figure class="captura">
+                        <img src="img/interfaz/07-consola.png"
+                            alt="Consola de ejecucion de IntelliJ IDEA">
+
+                        <figcaption>
+                            Figura 18. Resultado de la ejecucion del programa.
+                        </figcaption>
+                    </figure>
+
                     <ul>
-                        <li>Ventana de bienvenida.</li>
-                        <li>Editor de codigo.</li>
-                        <li>Explorador de proyectos.</li>
-                        <li>Estructura de carpetas.</li>
-                        <li>Terminal y herramientas.</li>
+                        <li>
+                            <strong>Rerun:</strong>
+                            permite volver a ejecutar el programa.
+                        </li>
+
+                        <li>
+                            <strong>Stop:</strong>
+                            permite detener un programa en ejecucion.
+                        </li>
+
+                        <li>
+                            <strong>Salida:</strong>
+                            muestra los mensajes generados por el programa.
+                        </li>
+
+                        <li>
+                            <strong>Exit code:</strong>
+                            informa del resultado de la finalizacion
+                            del proceso.
+                        </li>
                     </ul>
 
-                    <div class="captura-pendiente">
-                        <STRONG>AÑADIR AQUI LAS CAPTURAS DE LA INTERFAZ.</STRONG>
+                    <p>
+                        El codigo de salida 0 indica que el programa
+                        ha finalizado correctamente.
+                    </p>
+
+                    <h3>Terminal integrada</h3>
+
+                    <p>
+                        La terminal integrada permite ejecutar
+                        comandos del sistema operativo sin necesidad
+                        de salir de IntelliJ IDEA.
+                    </p>
+
+                    <p>
+                        En nuestro caso, utilizamos Windows PowerShell
+                        para ejecutar comandos relacionados con Java.
+                    </p>
+
+                    <figure class="captura">
+                        <img src="img/interfaz/08-terminal.png"
+                            alt="Terminal integrada de IntelliJ IDEA">
+
+                        <figcaption>
+                            Figura 19. Comprobacion de Java desde la terminal.
+                        </figcaption>
+                    </figure>
+
+                    <div class="tabla-contenedor">
+                        <table class="tabla-info">
+                            <tbody>
+
+                                <tr>
+                                    <th>java -version</th>
+                                    <td>
+                                        Muestra la version de Java
+                                        utilizada desde la terminal.
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th>javac -version</th>
+                                    <td>
+                                        Muestra la version del
+                                        compilador de Java.
+                                    </td>
+                                </tr>
+
+                            </tbody>
+                        </table>
                     </div>
 
+                    <h3>Diferencia entre el JDK del proyecto y la terminal</h3>
+
+                    <p>
+                        En nuestras capturas podemos observar que
+                        el proyecto utiliza el JDK 25.0.2, mientras
+                        que la terminal utiliza Java 24.0.1.
+                    </p>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info version-java">
+                            <span>JDK del proyecto</span>
+                            <strong>25.0.2</strong>
+                            <p>
+                                Seleccionado en la configuracion
+                                del proyecto de IntelliJ IDEA.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info version-java">
+                            <span>Java de la terminal</span>
+                            <strong>24.0.1</strong>
+                            <p>
+                                Version localizada por la terminal
+                                al ejecutar los comandos.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        IntelliJ IDEA permite seleccionar un JDK
+                        para cada proyecto de forma independiente.
+                        Por otro lado, la terminal utiliza los
+                        ejecutables disponibles en la configuracion
+                        del sistema, normalmente mediante la
+                        variable de entorno PATH.
+                    </p>
+
+                    <div class="nota">
+                        <strong>Importante:</strong>
+                        <p>
+                            Tener diferentes versiones de Java no
+                            significa necesariamente que exista un error.
+                            Sin embargo, debemos conocer que version
+                            estamos utilizando para evitar problemas
+                            de compatibilidad.
+                        </p>
+                    </div>
+
+                    <h3>Diferencias entre consola y terminal</h3>
+
+                    <div class="grid-informacion">
+
+                        <div class="tarjeta-info">
+                            <span class="icono-info">▶</span>
+                            <h3>Consola de ejecucion</h3>
+                            <p>
+                                Muestra los resultados y mensajes
+                                generados por nuestros programas.
+                            </p>
+                        </div>
+
+                        <div class="tarjeta-info">
+                            <span class="icono-info">&gt;_</span>
+                            <h3>Terminal integrada</h3>
+                            <p>
+                                Permite ejecutar comandos del sistema,
+                                herramientas de Java y comandos Git.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- 3.7 ATAJOS DE TECLADO -->
+
+                    <h3 class="titulo-apartado">
+                        3.7. Atajos de teclado basicos
+                    </h3>
+
+                    <p>
+                        Los atajos de teclado permiten realizar
+                        acciones de forma mas rapida sin necesidad
+                        de acceder continuamente a los menus.
+                    </p>
+
+                    <div class="tabla-contenedor">
+                        <table class="tabla-info tabla-atajos">
+
+                            <thead>
+                                <tr>
+                                    <th>Atajo</th>
+                                    <th>Funcion</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>C</kbd>
+                                    </td>
+                                    <td>Copiar.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>V</kbd>
+                                    </td>
+                                    <td>Pegar.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>X</kbd>
+                                    </td>
+                                    <td>Cortar.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>Z</kbd>
+                                    </td>
+                                    <td>Deshacer cambios.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>F</kbd>
+                                    </td>
+                                    <td>Buscar dentro del archivo.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>A</kbd>
+                                    </td>
+                                    <td>Seleccionar todo.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>S</kbd>
+                                    </td>
+                                    <td>Guardar los cambios.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>D</kbd>
+                                    </td>
+                                    <td>Duplicar linea o seleccion.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Alt</kbd> + <kbd>↑/↓</kbd>
+                                    </td>
+                                    <td>Mover linea.</td>
+                                </tr>
+                                
+                                <tr>
+                                    <td>
+                                        <kbd>Mayus</kbd> + <kbd>Alt</kbd> + <kbd>↑/↓</kbd>
+                                    </td>
+                                    <td>Multicursor.</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <kbd>Ctrl</kbd> + <kbd>↵</kbd>
+                                    </td>
+                                    <td>Salto de linea.</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="nota">
+                        <strong>Personalizacion de atajos:</strong>
+                        <p>
+                            Los atajos pueden variar dependiendo del
+                            sistema operativo y del mapa de teclado
+                            seleccionado. Podemos consultar y modificar
+                            los atajos desde File - Settings - Keymap.
+                        </p>
+                    </div>
+
+                    <!-- 3.8 FUENTES DE INFORMACION -->
+
+                    <h3 class="titulo-apartado">
+                        3.8. Fuentes de informacion
+                    </h3>
+
+                    <ul class="fuentes">
+
+                        <li>
+                            <a href="https://www.jetbrains.com/help/idea/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                Documentacion oficial de IntelliJ IDEA
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.jetbrains.com/idea/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                Pagina oficial de IntelliJ IDEA
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- RESUMEN -->
+
+                    <div class="resultado-correcto">
+
+                        <h3>Primeros pasos completados</h3>
+
+                        <p>
+                            Ya conocemos la interfaz de IntelliJ IDEA
+                            y los principales elementos que forman
+                            un proyecto Java.
+                        </p>
+
+                        <ul>
+                            <li>Conocemos la estructura de un proyecto.</li>
+                            <li>Identificamos las zonas de la interfaz.</li>
+                            <li>Conocemos los menus principales.</li>
+                            <li>Sabemos utilizar el editor de codigo.</li>
+                            <li>Diferenciamos la consola y la terminal.</li>
+                        </ul>
+
+                        <p>
+                            En el siguiente capitulo aprenderemos
+                            a crear, importar y eliminar proyectos.
+                        </p>
+
+                    </div>
+
+                    <!-- NAVEGACION -->
                     <div class="navegacion-capitulo">
+
                         <a href="#instalacion" class="boton secundario">Anterior</a>
+
                         <a href="#proyectos" class="boton principal">Siguiente</a>
+
                     </div>
 
-                   </section>
+                </section>
+
 
                    <!-- CAPITULO 4 -->
                     <section id="proyectos" class="capitulo">

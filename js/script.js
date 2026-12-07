@@ -111,3 +111,159 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+/* =========================================
+   INTERFAZ INTERACTIVA - CAPITULO 3
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Seleccionar el explorador interactivo
+    const explorador = document.querySelector(
+        ".explorador-interfaz"
+    );
+
+    // Comprobar que existe
+    if (!explorador) {
+        return;
+    }
+
+    // Informacion de cada zona
+    const zonas = {
+
+        1: {
+            titulo: "1. Barra de herramientas",
+            descripcion:
+                "Permite acceder a los menus principales, " +
+                "ejecutar programas, depurar codigo y " +
+                "configurar el entorno de desarrollo."
+        },
+
+        2: {
+            titulo: "2. Explorador de proyectos",
+            descripcion:
+                "Muestra los archivos y carpetas que forman " +
+                "nuestro proyecto. Desde esta zona podemos " +
+                "abrir, crear y organizar archivos."
+        },
+
+        3: {
+            titulo: "3. Editor de codigo",
+            descripcion:
+                "Es la zona principal de trabajo. Permite " +
+                "escribir, modificar y consultar el codigo " +
+                "fuente de nuestros programas."
+        },
+
+        4: {
+            titulo: "4. Consola de ejecucion",
+            descripcion:
+                "Muestra los resultados del programa, " +
+                "los mensajes, los posibles errores y " +
+                "el codigo de salida del proceso."
+        },
+
+        5: {
+            titulo: "5. Barra de estado",
+            descripcion:
+                "Proporciona informacion sobre la posicion " +
+                "del cursor, la codificacion del archivo " +
+                "y otras caracteristicas del entorno."
+        },
+
+        6: {
+            titulo: "6. Ventanas de herramientas",
+            descripcion:
+                "Permiten acceder a diferentes herramientas " +
+                "del IDE, como la terminal, Git, la consola " +
+                "de ejecucion y el explorador de proyectos."
+        }
+
+    };
+
+    // Seleccionar los botones y textos
+    const puntos = explorador.querySelectorAll(
+        ".punto-interfaz"
+    );
+
+    const opciones = explorador.querySelectorAll(
+        ".opcion-zona"
+    );
+
+    const titulo = document.getElementById("titulo-zona");
+
+    const descripcion = document.getElementById(
+        "descripcion-zona"
+    );
+
+    // Funcion para seleccionar una zona
+    function mostrarZona(numero) {
+
+        if (!zonas[numero]) {
+            return;
+        }
+
+        // Cambiar el titulo y la descripcion
+        titulo.textContent = zonas[numero].titulo;
+        descripcion.textContent = zonas[numero].descripcion;
+
+        // Actualizar los puntos de la imagen
+        puntos.forEach(function (punto) {
+
+            if (punto.dataset.zona === numero) {
+                punto.classList.add("seleccionado");
+                punto.setAttribute("aria-pressed", "true");
+            } else {
+                punto.classList.remove("seleccionado");
+                punto.setAttribute("aria-pressed", "false");
+            }
+
+        });
+
+        // Actualizar los botones inferiores
+        opciones.forEach(function (opcion) {
+
+            if (opcion.dataset.zona === numero) {
+                opcion.classList.add("seleccionado");
+                opcion.setAttribute("aria-pressed", "true");
+            } else {
+                opcion.classList.remove("seleccionado");
+                opcion.setAttribute("aria-pressed", "false");
+            }
+
+        });
+
+    }
+
+    // Detectar los clics sobre la imagen
+    puntos.forEach(function (punto) {
+
+        punto.addEventListener("click", function () {
+
+            const numero = punto.dataset.zona;
+
+            mostrarZona(numero);
+
+        });
+
+    });
+
+    // Detectar los clics sobre los botones inferiores
+    opciones.forEach(function (opcion) {
+
+        opcion.addEventListener("click", function () {
+
+            const numero = opcion.dataset.zona;
+
+            mostrarZona(numero);
+
+        });
+
+    });
+
+    // Mostrar la primera zona al iniciar
+    mostrarZona("1");
+
+});
+
