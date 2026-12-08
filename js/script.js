@@ -267,3 +267,44 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+
+/* =========================================
+   NAVEGACION INTERNA - CAPITULO 4
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Seleccionar las tarjetas de operaciones
+    const tarjetas = document.querySelectorAll(
+        ".tarjeta-operacion"
+    );
+
+    // Recorrer todas las tarjetas
+    tarjetas.forEach(function (tarjeta) {
+
+        // Detectar cuando el usuario pulsa una tarjeta
+        tarjeta.addEventListener("click", function () {
+
+            // Obtener el identificador del apartado
+            const destino = tarjeta.dataset.destino;
+
+            // Buscar el apartado correspondiente
+            const apartado = document.getElementById(destino);
+
+            // Comprobar que el apartado existe
+            if (apartado) {
+
+                // Desplazar la pagina hasta el apartado
+                apartado.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+
+        });
+
+    });
+
+});
+

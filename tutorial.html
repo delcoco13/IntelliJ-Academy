@@ -2392,24 +2392,1303 @@
                    <!-- CAPITULO 4 -->
                     <section id="proyectos" class="capitulo">
 
-                        <span class="etiqueta">CAPITULO 4</span>
-                        <H2>Gestion de proyectos</H2>
+                        <span class="etiqueta">CAPITULO 04</span>
+
+                        <h2>Gestion de proyectos</h2>
 
                         <p>
-                            Veremos las operaciones necesarias
-                            para trabajar con proyectos Java.
+                            IntelliJ IDEA proporciona diferentes herramientas
+                            para crear, abrir, importar y administrar proyectos
+                            de desarrollo.
                         </p>
 
-                        <H3>Contenido</H3>
-                        <ul>
-                            <li>Crear un proyecto nuevo.</li>
-                            <li>Importar un proyecto existente.</li>
-                            <li>Abrir y cerrar proyectos</li>
-                            <li>Eliminar un proyecto</li>
+                        <p>
+                            En este capitulo aprenderemos a realizar las
+                            principales operaciones de gestion de proyectos
+                            utilizando ejemplos practicos.
+                        </p>
+
+                        <!-- MENU DE OPERACIONES -->
+
+                        <div class="grid-operaciones">
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="crear-proyecto">
+
+                                <span class="numero-operacion">4.1</span>
+                                <span class="icono-operacion">📁</span>
+
+                                <h3>Crear proyecto</h3>
+
+                                <p>Comienza un proyecto Java desde cero.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="abrir-proyecto">
+
+                                <span class="numero-operacion">4.2</span>
+                                <span class="icono-operacion">📂</span>
+
+                                <h3>Abrir proyecto</h3>
+
+                                <p>Accede a proyectos existentes.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="importar-proyecto">
+
+                                <span class="numero-operacion">4.3</span>
+                                <span class="icono-operacion">📥</span>
+
+                                <h3>Importar proyecto</h3>
+
+                                <p>Importa proyectos mediante Maven.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="clonar-proyecto">
+
+                                <span class="numero-operacion">4.4</span>
+                                <span class="icono-operacion">🌐</span>
+
+                                <h3>Clonar repositorio</h3>
+
+                                <p>Descarga proyectos desde GitHub.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="cerrar-proyecto">
+
+                                <span class="numero-operacion">4.5</span>
+                                <span class="icono-operacion">🚪</span>
+
+                                <h3>Cerrar proyecto</h3>
+
+                                <p>Cierra un proyecto sin eliminar sus archivos.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="eliminar-proyecto">
+
+                                <span class="numero-operacion">4.6</span>
+                                <span class="icono-operacion">🗑️</span>
+
+                                <h3>Eliminar proyecto</h3>
+
+                                <p>Elimina proyectos que ya no necesitas.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                        </div>
+
+
+                        <!-- 4.1 CREAR UN PROYECTO -->
+
+                        <h3 id="crear-proyecto" class="titulo-apartado">
+                            4.1. Crear un proyecto Java
+                        </h3>
+
+                        <p>
+                            IntelliJ IDEA permite crear proyectos desde cero
+                            utilizando diferentes lenguajes, sistemas de
+                            construccion y versiones del JDK.
+                        </p>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Configurar un nuevo proyecto</h3>
+
+                                    <p>
+                                        Desde la pantalla de bienvenida,
+                                        seleccionamos la opcion New Project.
+                                    </p>
+
+                                    <p>
+                                        Elegimos Java como lenguaje de
+                                        programacion y configuramos las
+                                        opciones del nuevo proyecto.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/01-nuevo-proyecto.png"
+                                            alt="Configuracion de un nuevo proyecto Java">
+
+                                        <figcaption>
+                                            Figura 20. Configuracion del proyecto
+                                            GestionProyectos.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>Name</th>
+                                                    <td>GestionProyectos</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Location</th>
+                                                    <td>Proyectos-Pruebas</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Lenguaje</th>
+                                                    <td>Java</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Build system</th>
+                                                    <td>IntelliJ</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>JDK</th>
+                                                    <td>Oracle OpenJDK 25.0.2</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Create Git repository</th>
+                                                    <td>Desactivado</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Add sample code</th>
+                                                    <td>Activado</td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <p>
+                                        Una vez configuradas todas las opciones,
+                                        pulsamos el boton <strong>Create</strong>.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Comprobar el proyecto creado</h3>
+
+                                    <p>
+                                        IntelliJ IDEA genera automaticamente
+                                        la estructura del proyecto y configura
+                                        el JDK seleccionado.
+                                    </p>
+
+                                    <p>
+                                        Como hemos activado Add sample code,
+                                        tambien se genera un archivo Main.java
+                                        con un programa de ejemplo.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/02-proyecto-creado.png"
+                                            alt="Proyecto Java creado correctamente">
+
+                                        <figcaption>
+                                            Figura 21. Resultado de la creacion
+                                            del proyecto Java.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Una vez finalizada la creacion,
+                                        podemos comenzar a escribir y
+                                        ejecutar nuestros programas.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <h3>Sistemas de construccion disponibles</h3>
+
+                        <p>
+                            Al crear un proyecto Java podemos elegir entre
+                            diferentes sistemas de construccion.
+                        </p>
+
+                        <div class="grid-construccion">
+
+                            <div class="tarjeta-info">
+
+                                <span class="icono-info">💻</span>
+
+                                <h3>IntelliJ</h3>
+
+                                <p>
+                                    Utiliza el sistema de construccion
+                                    integrado en el IDE.
+                                </p>
+
+                                <p>
+                                    Es adecuado para ejercicios de clase
+                                    y proyectos Java sencillos.
+                                </p>
+
+                            </div>
+
+                            <div class="tarjeta-info">
+
+                                <span class="icono-info">📦</span>
+
+                                <h3>Maven</h3>
+
+                                <p>
+                                    Permite gestionar dependencias y
+                                    automatizar la construccion mediante
+                                    el archivo pom.xml.
+                                </p>
+
+                            </div>
+
+                            <div class="tarjeta-info">
+
+                                <span class="icono-info">⚙️</span>
+
+                                <h3>Gradle</h3>
+
+                                <p>
+                                    Automatiza la construccion mediante
+                                    archivos de configuracion escritos
+                                    con Groovy o Kotlin DSL.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="nota">
+                            <strong>Que sistema debemos elegir?</strong>
+
+                            <p>
+                                Para nuestros primeros programas Java
+                                utilizaremos IntelliJ. Maven y Gradle
+                                resultan especialmente utiles cuando
+                                necesitamos gestionar dependencias y
+                                automatizar tareas de construccion.
+                            </p>
+                        </div>
+
+                        <!-- 4.2 ABRIR UN PROYECTO -->
+
+                        <h3 id="abrir-proyecto" class="titulo-apartado">
+                            4.2. Abrir un proyecto existente
+                        </h3>
+
+                        <p>
+                            IntelliJ IDEA permite abrir proyectos que ya
+                            se encuentran almacenados en nuestro ordenador.
+                        </p>
+
+                        <p>
+                            Para esta demostracion utilizaremos el proyecto
+                            PruebaInstalacion creado en el capitulo 2.
+                        </p>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Acceder a la opcion Open</h3>
+
+                                    <p>
+                                        Desde un proyecto abierto,
+                                        accedemos al menu File y
+                                        seleccionamos la opcion Open.
+                                    </p>
+
+                                    <figure class="captura captura-centrada">
+                                        <img src="img/proyectos/03-abrir-proyecto.png"
+                                            alt="Opcion Open del menu File">
+
+                                        <figcaption>
+                                            Figura 22. Acceso a la opcion Open.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Tambien podemos utilizar el atajo
+                                        <kbd>Ctrl</kbd> + <kbd>O</kbd>,
+                                        disponible en nuestro mapa de teclado.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar la carpeta del proyecto</h3>
+
+                                    <p>
+                                        Navegamos mediante el explorador
+                                        de archivos hasta la ubicacion
+                                        del proyecto que queremos abrir.
+                                    </p>
+
+                                    <p>
+                                        En nuestro caso, seleccionamos
+                                        la carpeta PruebaInstalacion.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/04-seleccionar-proyecto.png"
+                                            alt="Seleccion de un proyecto existente">
+
+                                        <figcaption>
+                                            Figura 23. Seleccion de la carpeta
+                                            PruebaInstalacion.
+                                        </figcaption>
+                                    </figure>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 3 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">3</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar la ventana de apertura</h3>
+
+                                    <p>
+                                        Si tenemos otro proyecto abierto,
+                                        IntelliJ IDEA puede preguntarnos
+                                        donde queremos abrir el nuevo.
+                                    </p>
+
+                                    <figure class="captura captura-centrada">
+                                        <img src="img/proyectos/04b-opciones-apertura.png"
+                                            alt="Opciones de apertura de un proyecto">
+
+                                        <figcaption>
+                                            Figura 24. Seleccion de la ventana
+                                            de apertura del proyecto.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>This Window</th>
+                                                    <td>
+                                                        Abre el nuevo proyecto
+                                                        en la misma ventana.
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>New Window</th>
+                                                    <td>
+                                                        Abre el proyecto en
+                                                        una ventana independiente.
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Cancel</th>
+                                                    <td>Cancela la apertura.</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Don't ask again</th>
+                                                    <td>
+                                                        Guarda la preferencia
+                                                        para futuras aperturas.
+                                                    </td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <p>
+                                        En nuestro caso seleccionamos
+                                        This Window, ya que no necesitamos
+                                        mantener ambos proyectos abiertos.
+                                    </p>
+
+                                    <p>
+                                        IntelliJ IDEA carga correctamente
+                                        el proyecto PruebaInstalacion.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="nota">
+                            <strong>Importante:</strong>
+
+                            <p>
+                                Abrir un proyecto en la misma ventana
+                                no elimina los archivos del proyecto
+                                que teniamos abierto anteriormente.
+                            </p>
+                        </div>
+
+                        <!-- 4.3 IMPORTAR UN PROYECTO -->
+
+                        <h3 id="importar-proyecto" class="titulo-apartado">
+                            4.3. Importar un proyecto Maven
+                        </h3>
+
+                        <p>
+                            Ademas de abrir proyectos configurados
+                            anteriormente, IntelliJ IDEA permite importar
+                            proyectos utilizando archivos de construccion,
+                            como el pom.xml de Maven.
+                        </p>
+
+                        <p>
+                            Para esta demostracion hemos preparado una
+                            copia de ProyectoIntroduccion que contiene
+                            su codigo fuente y el archivo pom.xml.
+                        </p>
+
+                        <div class="bloque-codigo">
+
+                            <div class="cabecera-codigo">
+                                Estructura inicial
+                                <span>Maven</span>
+                            </div>
+
+                            <pre><code>ProyectoImportado/
+                    ├── src/
+                    │   ├── main/
+                    │   │   ├── java/
+                    │   │   └── resources/
+                    │   └── test/
+                    └── pom.xml</code></pre>
+
+                        </div>
+
+                        <p>
+                            No hemos copiado los archivos de configuracion
+                            de IntelliJ IDEA ni los archivos compilados,
+                            ya que queremos simular la importacion de
+                            un proyecto sin configuracion previa del IDE.
+                        </p>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar el archivo pom.xml</h3>
+
+                                    <p>
+                                        Accedemos al menu File - Open
+                                        y seleccionamos el archivo pom.xml
+                                        del proyecto que queremos importar.
+                                    </p>
+
+                                    <p>
+                                        IntelliJ IDEA reconoce el archivo
+                                        como un descriptor de proyecto Maven
+                                        y pregunta como queremos abrirlo.
+                                    </p>
+
+                                    <figure class="captura captura-centrada">
+                                        <img src="img/proyectos/05-importar-proyecto.png"
+                                            alt="Importacion de un proyecto Maven">
+
+                                        <figcaption>
+                                            Figura 25. Opciones de apertura
+                                            de un archivo pom.xml.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>Open as Project</th>
+                                                    <td>
+                                                        Importa el proyecto
+                                                        utilizando su configuracion Maven.
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Open as File</th>
+                                                    <td>
+                                                        Abre solamente el archivo
+                                                        XML en el editor.
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Cancel</th>
+                                                    <td>Cancela la operacion.</td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    <p>
+                                        Seleccionamos Open as Project
+                                        para importar el proyecto completo.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Comprobar el proyecto importado</h3>
+
+                                    <p>
+                                        IntelliJ IDEA interpreta el archivo
+                                        pom.xml, reconoce la estructura del
+                                        proyecto y configura su integracion
+                                        con Maven.
+                                    </p>
+
+                                    <figure class="captura captura-centrada">
+                                        <img src="img/proyectos/06-proyecto-importado.png"
+                                            alt="Estructura del proyecto Maven importado">
+
+                                        <figcaption>
+                                            Figura 26. Resultado de la
+                                            importacion del proyecto Maven.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Podemos observar que el IDE reconoce
+                                        las carpetas de codigo fuente, los
+                                        recursos y los archivos de pruebas.
+                                    </p>
+
+                                    <p>
+                                        Tambien ha generado la carpeta .idea
+                                        con la configuracion del entorno.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <h3>Comparacion entre IntelliJ y Maven</h3>
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+
+                                <h3>Proyecto IntelliJ</h3>
+
+                                <div class="arbol-proyecto">
+                                    <pre><code>GestionProyectos/
+                    ├── .idea/
+                    ├── src/
+                    │   └── Main.java
+                    ├── .gitignore
+                    └── GestionProyectos.iml</code></pre>
+                                </div>
+
+                                <p>
+                                    Utiliza el sistema de construccion
+                                    integrado de IntelliJ IDEA.
+                                </p>
+
+                            </div>
+
+                            <div class="tarjeta-info">
+
+                                <h3>Proyecto Maven</h3>
+
+                                <div class="arbol-proyecto">
+                                    <pre><code>ProyectoImportado/
+                    ├── .idea/
+                    ├── src/
+                    │   ├── main/
+                    │   │   ├── java/
+                    │   │   └── resources/
+                    │   └── test/
+                    └── pom.xml</code></pre>
+                                </div>
+
+                                <p>
+                                    Utiliza una estructura convencional
+                                    y un archivo de configuracion Maven.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+
+                                    <tr>
+                                        <th>src/main/java</th>
+                                        <td>Codigo fuente Java.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>src/main/resources</th>
+                                        <td>Recursos de la aplicacion.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>src/test</th>
+                                        <td>Archivos de pruebas.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>pom.xml</th>
+                                        <td>
+                                            Configuracion, dependencias
+                                            y construccion del proyecto.
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>target</th>
+                                        <td>
+                                            Archivos generados durante
+                                            la construccion con Maven.
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="nota">
+                            <strong>Diferencia entre abrir e importar:</strong>
+
+                            <p>
+                                Abrir un proyecto permite cargar sus archivos
+                                y aprovechar la configuracion existente.
+                            </p>
+
+                            <p>
+                                Importar un proyecto permite configurar el
+                                entorno a partir de archivos de construccion
+                                como pom.xml.
+                            </p>
+
+                            <p>
+                                Ambas operaciones pueden realizarse mediante
+                                la opcion Open de IntelliJ IDEA.
+                            </p>
+                        </div>
+
+                        <!-- 4.4 CLONAR UN PROYECTO -->
+
+                        <h3 id="clonar-proyecto" class="titulo-apartado">
+                            4.4. Clonar un proyecto desde GitHub
+                        </h3>
+
+                        <p>
+                            Git es un sistema de control de versiones
+                            que permite registrar los cambios realizados
+                            en los archivos de un proyecto.
+                        </p>
+
+                        <p>
+                            GitHu tambien es una plataforma que permite almacenar
+                            repositorios Git de forma remota y compartirlos
+                            con otros usuarios.
+                        </p>
+
+                        <p>
+                            IntelliJ IDEA permite clonar repositorios
+                            directamente desde su interfaz, sin necesidad
+                            de utilizar la terminal.
+                        </p>
+
+                        <div class="flujo-compilacion">
+
+                            <div class="elemento-flujo">
+                                <strong>GitHub</strong>
+                                <span>Repositorio remoto</span>
+                            </div>
+
+                            <span class="flecha-flujo">→</span>
+
+                            <div class="elemento-flujo">
+                                <strong>Clone</strong>
+                                <span>Descarga</span>
+                            </div>
+
+                            <span class="flecha-flujo">→</span>
+
+                            <div class="elemento-flujo">
+                                <strong>IntelliJ IDEA</strong>
+                                <span>Repositorio local</span>
+                            </div>
+
+                        </div>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Configurar la clonacion</h3>
+
+                                    <p>
+                                        Desde la pantalla de bienvenida
+                                        seleccionamos Clone Repository.
+                                    </p>
+
+                                    <p>
+                                        Para realizar esta demostracion
+                                        utilizaremos el repositorio de
+                                        nuestra propia pagina web.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/07-clonar-repositorio.png"
+                                            alt="Configuracion de la clonacion Git">
+
+                                        <figcaption>
+                                            Figura 27. Configuracion del
+                                            repositorio remoto.
+                                        </figcaption>
+                                    </figure>
+
+                                    <div class="tabla-contenedor">
+                                        <table class="tabla-info">
+                                            <tbody>
+
+                                                <tr>
+                                                    <th>Version control</th>
+                                                    <td>Git</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>URL</th>
+                                                    <td>Repositorio IntelliJ-Academy</td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Directory</th>
+                                                    <td>
+                                                        Proyectos-Pruebas/ProyectoClonado
+                                                    </td>
+                                                </tr>
+
+                                                <tr>
+                                                    <th>Shallow clone</th>
+                                                    <td>Desactivado</td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+
+                                    <a href="https://github.com/delcoco13/IntelliJ-Academy"
+                                    class="boton secundario boton-descarga"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                        Ver repositorio en GitHub
+                                    </a>
+
+                                    <p>
+                                        La opcion Shallow clone permite limitar
+                                        el historial descargado. En nuestro caso
+                                        la dejamos desactivada para conservar
+                                        el historial completo del repositorio.
+                                    </p>
+
+                                    <p>
+                                        Finalmente, pulsamos Clone para
+                                        descargar el proyecto.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Comprobar el repositorio clonado</h3>
+
+                                    <p>
+                                        Una vez finalizada la clonacion,
+                                        IntelliJ IDEA abre el proyecto
+                                        descargado y muestra sus archivos.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/08-proyecto-clonado.png"
+                                            alt="Repositorio GitHub clonado en IntelliJ IDEA">
+
+                                        <figcaption>
+                                            Figura 28. Resultado de la
+                                            clonacion del repositorio.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        En nuestra captura podemos observar
+                                        los archivos HTML, CSS y JavaScript
+                                        que forman IntelliJ Academy.
+                                    </p>
+
+                                    <p>
+                                        Tambien aparece la rama main en
+                                        la barra superior, lo que indica
+                                        que el IDE reconoce el repositorio Git.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="nota">
+                            <strong>Importante:</strong>
+
+                            <p>
+                                Clonar un repositorio genera una copia
+                                local independiente. Los cambios locales
+                                no modifican el repositorio remoto hasta
+                                que se envian mediante una operacion push.
+                            </p>
+                        </div>
+
+                        <!-- 4.5 CERRAR UN PROYECTO -->
+
+                        <h3 id="cerrar-proyecto" class="titulo-apartado">
+                            4.5. Cerrar un proyecto
+                        </h3>
+
+                        <p>
+                            Cuando terminamos de trabajar con un proyecto,
+                            podemos cerrarlo sin necesidad de eliminar
+                            sus archivos del ordenador.
+                        </p>
+
+                        <div class="lista-pasos">
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Seleccionar Close Project</h3>
+
+                                    <p>
+                                        Accedemos al menu File y
+                                        seleccionamos Close Project.
+                                    </p>
+
+                                    <figure class="captura captura-centrada">
+                                        <img src="img/proyectos/09-cerrar-proyecto.png"
+                                            alt="Opcion Close Project">
+
+                                        <figcaption>
+                                            Figura 29. Cierre del proyecto actual.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Si no tenemos otros proyectos abiertos,
+                                        regresaremos a la pantalla de bienvenida
+                                        de IntelliJ IDEA.
+                                    </p>
+
+                                    <p>
+                                        Los archivos y la configuracion
+                                        del proyecto permanecen almacenados
+                                        en el ordenador.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- 4.6 ELIMINAR UN PROYECTO -->
+
+                        <h3 id="eliminar-proyecto" class="titulo-apartado">
+                            4.6. Eliminar un proyecto
+                        </h3>
+
+                        <p>
+                            Antes de eliminar un proyecto, debemos
+                            distinguir entre quitarlo de la lista
+                            de proyectos recientes y eliminar sus
+                            archivos del ordenador.
+                        </p>
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+
+                                <span class="icono-info">📋</span>
+
+                                <h3>Quitar de recientes</h3>
+
+                                <p>
+                                    Elimina el acceso al proyecto desde
+                                    la pantalla de bienvenida, pero
+                                    conserva todos sus archivos.
+                                </p>
+
+                            </div>
+
+                            <div class="tarjeta-info desventajas">
+
+                                <span class="icono-info">🗑️</span>
+
+                                <h3>Eliminar del disco</h3>
+
+                                <p>
+                                    Elimina la carpeta del proyecto
+                                    y los archivos almacenados en ella.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="lista-pasos">
+
+                            <!-- PASO 1 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">1</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Quitar el proyecto de recientes</h3>
+
+                                    <p>
+                                        Desde la pantalla de bienvenida,
+                                        localizamos el proyecto que
+                                        queremos quitar de la lista.
+                                    </p>
+
+                                    <p>
+                                        Abrimos su menu contextual
+                                        mediante los tres puntos o
+                                        pulsando el boton derecho.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/10-quitar-proyecto.png"
+                                            alt="Quitar un proyecto de recientes">
+
+                                        <figcaption>
+                                            Figura 30. Opcion Remove from
+                                            Recent Projects.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Seleccionamos Remove from Recent
+                                        Projects para quitar el proyecto
+                                        de la lista.
+                                    </p>
+
+                                    <p>
+                                        Esta operacion no elimina sus
+                                        archivos del ordenador. Podemos
+                                        volver a abrirlo mediante Open.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASO 2 -->
+
+                            <div class="paso-instalacion">
+
+                                <div class="numero-paso">2</div>
+
+                                <div class="contenido-paso">
+
+                                    <h3>Eliminar el proyecto del disco</h3>
+
+                                    <p>
+                                        Para eliminar los archivos del
+                                        proyecto, primero lo cerramos
+                                        en IntelliJ IDEA.
+                                    </p>
+
+                                    <p>
+                                        A continuacion, abrimos el
+                                        explorador de archivos de Windows
+                                        y localizamos la carpeta del proyecto.
+                                    </p>
+
+                                    <p>
+                                        En nuestro caso utilizaremos
+                                        ProyectoClonado, una copia local
+                                        creada exclusivamente para esta
+                                        demostracion.
+                                    </p>
+
+                                    <figure class="captura">
+                                        <img src="img/proyectos/11-eliminar-proyecto.png"
+                                            alt="Eliminar la carpeta de un proyecto">
+
+                                        <figcaption>
+                                            Figura 31. Eliminacion de un
+                                            proyecto desde Windows.
+                                        </figcaption>
+                                    </figure>
+
+                                    <p>
+                                        Pulsamos el boton derecho sobre
+                                        la carpeta y seleccionamos Eliminar
+                                        para enviarla a la papelera de
+                                        reciclaje, si esta disponible.
+                                    </p>
+
+                                    <div class="aviso-eliminacion">
+
+                                        <h3>⚠️ Antes de eliminar un proyecto</h3>
+
+                                        <ul>
+                                            <li>
+                                                Comprueba que has seleccionado
+                                                la carpeta correcta.
+                                            </li>
+
+                                            <li>
+                                                Cierra el proyecto antes
+                                                de eliminar sus archivos.
+                                            </li>
+
+                                            <li>
+                                                Guarda una copia de seguridad
+                                                si necesitas conservar su contenido.
+                                            </li>
+
+                                            <li>
+                                                Comprueba que no existen
+                                                cambios importantes sin guardar
+                                                o sin subir al repositorio remoto.
+                                            </li>
+                                        </ul>
+
+                                        <p>
+                                            Eliminar los archivos del disco
+                                            puede provocar la perdida de
+                                            datos si no existe una copia.
+                                        </p>
+
+                                    </div>
+
+                                    <p>
+                                        Eliminar una copia local de un
+                                        repositorio Git no elimina el
+                                        repositorio remoto de GitHub.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <h3>Comparacion de las operaciones</h3>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info tabla-operaciones">
+
+                                <thead>
+                                    <tr>
+                                        <th>Operacion</th>
+                                        <th>Archivos locales</th>
+                                        <th>Repositorio remoto</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Close Project</td>
+                                        <td class="estado-conservar">Se conservan</td>
+                                        <td class="estado-conservar">Sin cambios</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Remove from Recent Projects</td>
+                                        <td class="estado-conservar">Se conservan</td>
+                                        <td class="estado-conservar">Sin cambios</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Eliminar del disco</td>
+                                        <td class="estado-eliminar">Se eliminan</td>
+                                        <td class="estado-conservar">Sin cambios</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <!-- 4.7 FUENTES -->
+
+                        <h3 class="titulo-apartado">
+                            4.7. Fuentes de informacion
+                        </h3>
+
+                        <ul class="fuentes">
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de IntelliJ IDEA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://maven.apache.org/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de Apache Maven
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://docs.gradle.org/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de Gradle
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://git-scm.com/doc"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de Git
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://docs.github.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de GitHub
+                                </a>
+                            </li>
+
                         </ul>
 
-                        <div class="captura-pendiente">
-                            <STRONG>AÑADIR AQUI LAS CAPTURAS DE LOS EJEMPLOS DE PROYECTOS.</STRONG>
+                        <!-- RESUMEN -->
+
+                        <div class="resultado-correcto">
+
+                            <h3>Gestion de proyectos completada</h3>
+
+                            <p>
+                                Durante este capitulo hemos aprendido
+                                a realizar las principales operaciones
+                                de gestion de proyectos en IntelliJ IDEA.
+                            </p>
+
+                            <p>
+                                En el siguiente capitulo conoceremos
+                                las principales herramientas del IDE
+                                para escribir, ejecutar y depurar codigo.
+                            </p>
+
                         </div>
 
                         <div class="navegacion-capitulo">
