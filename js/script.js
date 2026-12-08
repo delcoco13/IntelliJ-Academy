@@ -308,3 +308,451 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+
+/* =========================================
+   SIMULADOR DE DEPURACION - CAPITULO 5
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Seleccionar el simulador
+    const simulador = document.getElementById("simulador-debug");
+
+    // Comprobar que existe
+    if (!simulador) {
+        return;
+    }
+
+    // Codigo del archivo Main.java
+    const codigoMain = [
+        "int numero1 = 10;",
+        "int numero2 = 5;",
+        "",
+        "int suma = calculadora.realizarSuma(numero1, numero2);",
+        "int resta = calculadora.restar(numero1, numero2);",
+        "int multiplicacion = calculadora.multiplicar(numero1, numero2);",
+        "int division = calculadora.dividir(numero1, numero2);"
+    ];
+
+    // Codigo del metodo restar
+    const codigoRestar = [
+        "public int restar(int a, int b) {",
+        "    int resultado = a - b;",
+        "    return resultado;",
+        "}"
+    ];
+
+    // Estados de la depuracion
+    const estados = [
+
+        // ESTADO 0 - BREAKPOINT
+
+        {
+            archivo: "Main.java",
+            codigo: codigoMain,
+            primeraLinea: 7,
+            lineaActiva: 10,
+
+            marcos: [
+                "main:10, Main"
+            ],
+
+            variables: [
+                ["numero1", "10"],
+                ["numero2", "5"]
+            ],
+
+            explicacion:
+                "El programa esta detenido en el breakpoint " +
+                "de la linea 10. Las variables numero1 y " +
+                "numero2 tienen los valores 10 y 5. " +
+                "La suma todavia no se ha realizado.",
+
+            accion: "over",
+            terminado: false
+        },
+
+        // ESTADO 1 - STEP OVER
+
+        {
+            archivo: "Main.java",
+            codigo: codigoMain,
+            primeraLinea: 7,
+            lineaActiva: 11,
+
+            marcos: [
+                "main:11, Main"
+            ],
+
+            variables: [
+                ["numero1", "10"],
+                ["numero2", "5"],
+                ["suma", "15"]
+            ],
+
+            explicacion:
+                "Step Over ha ejecutado la suma sin entrar " +
+                "en el metodo realizarSuma(). La ejecucion " +
+                "ha avanzado a la linea 11 y la variable " +
+                "suma tiene el valor 15.",
+
+            accion: "into",
+            terminado: false
+        },
+
+        // ESTADO 2 - STEP INTO
+
+        {
+            archivo: "Calculadora.java",
+            codigo: codigoRestar,
+            primeraLinea: 12,
+            lineaActiva: 13,
+
+            marcos: [
+                "restar:13, Calculadora",
+                "main:11, Main"
+            ],
+
+            variables: [
+                ["this", "Calculadora"],
+                ["a", "10"],
+                ["b", "5"]
+            ],
+
+            explicacion:
+                "Step Into ha entrado en el metodo restar(). " +
+                "Ahora podemos consultar los parametros " +
+                "a y b y analizar las instrucciones internas " +
+                "del metodo.",
+
+            accion: "out",
+            terminado: false
+        },
+
+        // ESTADO 3 - STEP OUT
+
+        {
+            archivo: "Main.java",
+            codigo: codigoMain,
+            primeraLinea: 7,
+            lineaActiva: 12,
+
+            marcos: [
+                "main:12, Main"
+            ],
+
+            variables: [
+                ["numero1", "10"],
+                ["numero2", "5"],
+                ["suma", "15"],
+                ["resta", "5"]
+            ],
+
+            explicacion:
+                "Step Out ha terminado la ejecucion del " +
+                "metodo restar() y ha regresado a Main.java. " +
+                "La variable resta tiene el valor 5 y " +
+                "la siguiente operacion es la multiplicacion.",
+
+            accion: "resume",
+            terminado: false
+        },
+
+        // ESTADO 4 - RESUME PROGRAM
+
+        {
+            archivo: "Console",
+
+            explicacion:
+                "Resume Program ha ejecutado las instrucciones " +
+                "restantes. La calculadora ha mostrado todos " +
+                "los resultados y ha finalizado correctamente.",
+
+            accion: null,
+            terminado: true
+        }
+
+    ];
+
+    // Estado inicial
+    let pasoActual = 0;
+
+    // Seleccionar los elementos HTML
+    const archivo = document.getElementById("debug-archivo");
+    const codigo = document.getElementById("debug-codigo");
+    const estadoTexto = document.getElementById("debug-estado");
+
+    const marcos = document.getElementById("debug-marcos");
+    const variables = document.getElementById("debug-variables");
+
+    const panelVariables = document.getElementById(
+        "debug-panel-variables"
+    );
+
+    const explicacion = document.getElementById(
+        "debug-explicacion"
+    );
+
+    const contador = document.getElementById("debug-contador");
+    const progreso = document.getElementById("debug-progreso");
+
+    const botones = simulador.querySelectorAll(".boton-debug");
+
+    const reiniciar = document.getElementById("reiniciar-debug");
+
+
+    // =====================================
+    // MOSTRAR EL CODIGO
+    // =====================================
+
+    function mostrarCodigo(estado) {
+
+        // Limpiar el contenido anterior
+        codigo.innerHTML = "";
+
+        estado.codigo.forEach(function (texto, indice) {
+
+            const numeroLinea = estado.primeraLinea + indice;
+
+            // Crear la fila
+            const fila = document.createElement("div");
+            fila.classList.add("linea-debug");
+
+            // Resaltar la linea de ejecucion
+            if (numeroLinea === estado.lineaActiva) {
+                fila.classList.add("linea-activa");
+            }
+
+            // Crear el margen izquierdo
+            const margen = document.createElement("span");
+            margen.classList.add("margen-debug");
+
+            // Mostrar el breakpoint de Main.java
+            if (estado.archivo === "Main.java" &&
+                numeroLinea === 10) {
+
+                const breakpoint = document.createElement("span");
+
+                breakpoint.classList.add("breakpoint-debug");
+
+                margen.appendChild(breakpoint);
+
+            }
+
+            // Crear el numero de linea
+            const numero = document.createElement("span");
+
+            numero.classList.add("numero-linea-debug");
+            numero.textContent = numeroLinea;
+
+            // Crear el texto de la instruccion
+            const instruccion = document.createElement("span");
+
+            instruccion.classList.add("texto-linea-debug");
+            instruccion.textContent = texto;
+
+            // Añadir los elementos a la fila
+            fila.appendChild(margen);
+            fila.appendChild(numero);
+            fila.appendChild(instruccion);
+
+            // Añadir la fila al editor
+            codigo.appendChild(fila);
+
+        });
+
+    }
+
+
+    // =====================================
+    // MOSTRAR PILA DE LLAMADAS
+    // =====================================
+
+    function mostrarMarcos(estado) {
+
+        marcos.innerHTML = "";
+
+        estado.marcos.forEach(function (marco) {
+
+            const fila = document.createElement("div");
+
+            fila.classList.add("fila-marco");
+
+            fila.textContent = marco;
+
+            marcos.appendChild(fila);
+
+        });
+
+    }
+
+
+    // =====================================
+    // MOSTRAR VARIABLES
+    // =====================================
+
+    function mostrarVariables(estado) {
+
+        variables.innerHTML = "";
+
+        estado.variables.forEach(function (variable) {
+
+            // Crear una fila para la variable
+            const fila = document.createElement("div");
+
+            fila.classList.add("fila-variable");
+
+            // Nombre
+            const nombre = document.createElement("span");
+
+            nombre.classList.add("nombre-variable");
+            nombre.textContent = variable[0];
+
+            // Separador
+            const separador = document.createElement("span");
+
+            separador.textContent = "=";
+
+            // Valor
+            const valor = document.createElement("span");
+
+            valor.classList.add("valor-variable");
+            valor.textContent = variable[1];
+
+            // Añadir elementos
+            fila.appendChild(nombre);
+            fila.appendChild(separador);
+            fila.appendChild(valor);
+
+            variables.appendChild(fila);
+
+        });
+
+    }
+
+
+    // =====================================
+    // MOSTRAR CONSOLA FINAL
+    // =====================================
+
+    function mostrarConsola() {
+
+        codigo.innerHTML = "";
+
+        const salida = document.createElement("pre");
+
+        salida.classList.add("salida-debug");
+
+        salida.textContent =
+            "Suma: 15\n" +
+            "Resta: 5\n" +
+            "Multiplicacion: 50\n" +
+            "Division: 2\n\n" +
+            "Process finished with exit code 0";
+
+        codigo.appendChild(salida);
+
+    }
+
+
+    // =====================================
+    // ACTUALIZAR EL SIMULADOR
+    // =====================================
+
+    function actualizarSimulador() {
+
+        // Obtener el estado actual
+        const estado = estados[pasoActual];
+
+        // Actualizar informacion general
+        archivo.textContent = estado.archivo;
+
+        explicacion.textContent = estado.explicacion;
+
+        contador.textContent =
+            "Paso " + (pasoActual + 1) + "/" + estados.length;
+
+        // Actualizar barra de progreso
+        const porcentaje =
+            ((pasoActual + 1) / estados.length) * 100;
+
+        progreso.style.width = porcentaje + "%";
+
+        // Comprobar si ha terminado
+        if (estado.terminado) {
+
+            estadoTexto.textContent = "Finalizado";
+            estadoTexto.style.color = "#86efac";
+
+            panelVariables.hidden = true;
+
+            mostrarConsola();
+
+        } else {
+
+            estadoTexto.textContent = "Suspendido";
+            estadoTexto.style.color = "#fcd34d";
+
+            panelVariables.hidden = false;
+
+            mostrarCodigo(estado);
+            mostrarMarcos(estado);
+            mostrarVariables(estado);
+
+        }
+
+        // Activar solamente el siguiente boton
+        botones.forEach(function (boton) {
+
+            boton.disabled =
+                boton.dataset.accion !== estado.accion;
+
+        });
+
+    }
+
+
+    // =====================================
+    // CONTROLES DEL SIMULADOR
+    // =====================================
+
+    botones.forEach(function (boton) {
+
+        boton.addEventListener("click", function () {
+
+            const estado = estados[pasoActual];
+
+            // Comprobar que la accion es correcta
+            if (boton.dataset.accion === estado.accion &&
+                pasoActual < estados.length - 1) {
+
+                pasoActual++;
+
+                actualizarSimulador();
+
+            }
+
+        });
+
+    });
+
+
+    // =====================================
+    // REINICIAR SIMULACION
+    // =====================================
+
+    reiniciar.addEventListener("click", function () {
+
+        pasoActual = 0;
+
+        actualizarSimulador();
+
+    });
+
+
+    // Mostrar el estado inicial
+    actualizarSimulador();
+
+});
+
+

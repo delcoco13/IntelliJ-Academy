@@ -3698,36 +3698,1775 @@
 
                     </section>
 
+                    
                     <!-- CAPITULO 5 -->
-                     <section id="herramientas" class="capitulo">
+                    <section id="herramientas" class="capitulo">
 
                         <span class="etiqueta">CAPITULO 05</span>
-                        <H2>Herramientas principales</H2>
+
+                        <h2>Herramientas principales</h2>
 
                         <p>
-                            Descubrimos las funciones mas utiles
-                            para escribir, ejecutar y depurar codigo.
+                            IntelliJ IDEA proporciona diferentes herramientas
+                            que facilitan la escritura, organizacion, ejecucion
+                            y depuracion del codigo.
                         </p>
 
-                        <H3>Contenido</H3>
-                        <ul>
-                            <li>Busqueda de archivos y codigo.</li>
-                            <li>Autocompletado.</li>
-                            <li>Edicion de codigo Java.</li>
-                            <li>Ejecucion de programas.</li>
-                            <li>Depuracion con breakpoints.</li>
+                        <p>
+                            En este capitulo utilizaremos una calculadora Java
+                            para conocer las principales funcionalidades del IDE
+                            mediante ejemplos practicos.
+                        </p>
+
+                        <!-- MENU DE HERRAMIENTAS -->
+
+                        <div class="grid-operaciones">
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="busqueda-codigo">
+
+                                <span class="numero-operacion">5.1</span>
+                                <span class="icono-operacion">🔍</span>
+
+                                <h3>Busqueda</h3>
+
+                                <p>Encuentra archivos, clases y codigo.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="autocompletado">
+
+                                <span class="numero-operacion">5.2</span>
+                                <span class="icono-operacion">💡</span>
+
+                                <h3>Autocompletado</h3>
+
+                                <p>Escribe codigo de forma mas rapida.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="edicion-codigo">
+
+                                <span class="numero-operacion">5.3</span>
+                                <span class="icono-operacion">📝</span>
+
+                                <h3>Edicion de codigo</h3>
+
+                                <p>Genera y organiza codigo automaticamente.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="refactorizacion">
+
+                                <span class="numero-operacion">5.4</span>
+                                <span class="icono-operacion">🔄</span>
+
+                                <h3>Refactorizacion</h3>
+
+                                <p>Mejora la estructura de tus programas.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="ejecucion-programas">
+
+                                <span class="numero-operacion">5.5</span>
+                                <span class="icono-operacion">▶️</span>
+
+                                <h3>Ejecucion</h3>
+
+                                <p>Compila y ejecuta programas Java.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                            <button type="button" class="tarjeta-operacion"
+                                    data-destino="depuracion">
+
+                                <span class="numero-operacion">5.6 - 5.7</span>
+                                <span class="icono-operacion">🐞</span>
+
+                                <h3>Depuracion</h3>
+
+                                <p>Analiza el funcionamiento de tus programas.</p>
+
+                                <span class="enlace-operacion">Ver apartado</span>
+
+                            </button>
+
+                        </div>
+
+                        <!-- PROYECTO DE EJEMPLO -->
+
+                        <h3 class="titulo-apartado">
+                            Proyecto de ejemplo
+                        </h3>
+
+                        <p>
+                            Para realizar las demostraciones reutilizaremos
+                            el proyecto GestionProyectos que hemos creado
+                            en el capitulo anterior.
+                        </p>
+
+                        <p>
+                            Desarrollaremos una calculadora sencilla formada
+                            por dos clases: Main y Calculadora.
+                        </p>
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+                                <h3>Main.java</h3>
+
+                                <p>
+                                    Contiene el metodo principal del programa,
+                                    crea el objeto Calculadora y muestra
+                                    los resultados de las operaciones.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <h3>Calculadora.java</h3>
+
+                                <p>
+                                    Contiene los metodos necesarios para
+                                    sumar, restar, multiplicar y dividir
+                                    dos numeros enteros.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="bloque-codigo">
+
+                            <div class="cabecera-codigo">
+                                Calculadora.java
+                                <span>Java</span>
+                            </div>
+
+                            <pre><code>public class Calculadora {
+
+                        public int sumar(int a, int b) {
+                            int resultado = a + b;
+                            return resultado;
+                        }
+
+                        public int restar(int a, int b) {
+                            int resultado = a - b;
+                            return resultado;
+                        }
+
+                        public int multiplicar(int a, int b) {
+                            int resultado = a * b;
+                            return resultado;
+                        }
+
+                        public int dividir(int a, int b) {
+                            int resultado = a / b;
+                            return resultado;
+                        }
+
+                    }</code></pre>
+
+                        </div>
+
+                        <div class="bloque-codigo">
+
+                            <div class="cabecera-codigo">
+                                Main.java
+                                <span>Java</span>
+                            </div>
+
+                            <pre><code>public class Main {
+
+                        public static void main(String[] args) {
+
+                            Calculadora calculadora = new Calculadora();
+
+                            int numero1 = 10;
+                            int numero2 = 5;
+
+                            int suma = calculadora.sumar(numero1, numero2);
+                            int resta = calculadora.restar(numero1, numero2);
+                            int multiplicacion = calculadora.multiplicar(numero1, numero2);
+                            int division = calculadora.dividir(numero1, numero2);
+
+                            System.out.println("Suma: " + suma);
+                            System.out.println("Resta: " + resta);
+                            System.out.println("Multiplicacion: " + multiplicacion);
+                            System.out.println("Division: " + division);
+
+                        }
+
+                    }</code></pre>
+
+                        </div>
+
+                        <div class="nota">
+                            <strong>Sobre el ejemplo:</strong>
+
+                            <p>
+                                Utilizaremos numeros enteros y valores fijos
+                                para simplificar las demostraciones.
+                                La calculadora no contempla la division
+                                entre cero.
+                            </p>
+
+                            <p>
+                                Durante el capitulo modificaremos algunas
+                                partes del codigo para demostrar las
+                                herramientas del entorno.
+                            </p>
+                        </div>
+
+                        <!-- 5.1 BUSQUEDA -->
+
+                        <h3 id="busqueda-codigo" class="titulo-apartado">
+                            5.1. Busqueda de archivos y codigo
+                        </h3>
+
+                        <p>
+                            Las herramientas de busqueda permiten localizar
+                            archivos, clases, metodos e instrucciones sin
+                            necesidad de recorrer manualmente el proyecto.
+                        </p>
+
+                        <h3>Search Everywhere</h3>
+
+                        <p>
+                            Search Everywhere permite realizar busquedas
+                            globales dentro de IntelliJ IDEA.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Atajo de teclado</span>
+
+                            <div>
+                                <kbd>Shift</kbd>
+                                <span>+</span>
+                                <kbd>Shift</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Pulsamos dos veces seguidas la tecla Shift
+                            y escribimos Calculadora en el buscador.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/01-busqueda-global.png"
+                                alt="Busqueda global de la clase Calculadora">
+
+                            <figcaption>
+                                Figura 32. Busqueda mediante Search Everywhere.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            Podemos observar que IntelliJ IDEA encuentra
+                            tanto la clase Calculadora como las instrucciones
+                            de otros archivos que contienen ese nombre.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+
+                                    <tr>
+                                        <th>All</th>
+                                        <td>Busca en todas las categorias.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Classes</th>
+                                        <td>Busca clases del proyecto.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Files</th>
+                                        <td>Busca archivos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Symbols</th>
+                                        <td>Busca metodos y otros simbolos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Actions</th>
+                                        <td>Busca acciones del IDE.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Text</th>
+                                        <td>Busca coincidencias de texto.</td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3>Find: busqueda dentro de un archivo</h3>
+
+                        <p>
+                            Esta herramienta permite buscar palabras o
+                            instrucciones dentro del archivo que estamos
+                            editando.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Atajo de teclado</span>
+
+                            <div>
+                                <kbd>Ctrl</kbd> + <kbd>F</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Abrimos Main.java y buscamos la palabra
+                            calculadora.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/02-busqueda-codigo.png"
+                                alt="Busqueda de texto dentro de Main.java">
+
+                            <figcaption>
+                                Figura 33. Busqueda dentro del archivo actual.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            En nuestro ejemplo aparecen siete coincidencias,
+                            ya que la busqueda no distingue entre mayusculas
+                            y minusculas.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+
+                                    <tr>
+                                        <th>1/7</th>
+                                        <td>Coincidencia actual y total encontrado.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Flechas</th>
+                                        <td>Permiten recorrer las coincidencias.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Cc</th>
+                                        <td>Distingue mayusculas y minusculas.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>W</th>
+                                        <td>Busca palabras completas.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>.*</th>
+                                        <td>Permite utilizar expresiones regulares.</td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3>Find in Files: busqueda en todo el proyecto</h3>
+
+                        <p>
+                            Find in Files permite localizar coincidencias
+                            de texto en diferentes archivos del proyecto.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Atajo de teclado</span>
+
+                            <div>
+                                <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            En nuestro ejemplo buscamos sumar y
+                            seleccionamos In Project como ambito
+                            de busqueda.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/03-busqueda-proyecto.png"
+                                alt="Busqueda del metodo sumar en todo el proyecto">
+
+                            <figcaption>
+                                Figura 34. Resultados de Find in Files.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            IntelliJ IDEA encuentra dos coincidencias
+                            en dos archivos diferentes.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+
+                                <thead>
+                                    <tr>
+                                        <th>Archivo</th>
+                                        <th>Linea</th>
+                                        <th>Resultado</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Main.java</td>
+                                        <td>10</td>
+                                        <td>Llamada al metodo sumar.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Calculadora.java</td>
+                                        <td>4</td>
+                                        <td>Declaracion del metodo sumar.</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <div class="nota">
+                            <strong>Ambitos de busqueda:</strong>
+
+                            <p>
+                                Podemos buscar en todo el proyecto,
+                                en un modulo, en un directorio concreto
+                                o en un ambito personalizado.
+                            </p>
+
+                            <p>
+                                Tambien podemos utilizar File mask
+                                para limitar la busqueda a determinadas
+                                extensiones, como *.java.
+                            </p>
+                        </div>
+
+                        <!-- 5.2 AUTOCOMPLETADO -->
+
+                        <h3 id="autocompletado" class="titulo-apartado">
+                            5.2. Autocompletado de codigo
+                        </h3>
+
+                        <p>
+                            El autocompletado analiza el contexto del codigo
+                            y proporciona sugerencias de clases, variables,
+                            metodos y otras instrucciones mientras escribimos.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Autocompletado basico</span>
+
+                            <div>
+                                <kbd>Ctrl</kbd> + <kbd>Espacio</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Para comprobar su funcionamiento escribimos
+                            temporalmente calculadora seguido de un punto
+                            dentro del archivo Main.java.
+                        </p>
+
+                        
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/04-autocompletado.png"
+                                alt="Sugerencias de autocompletado de la calculadora">
+
+                            <figcaption>
+                                Figura 35. Autocompletado de metodos.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            IntelliJ IDEA reconoce el tipo del objeto
+                            y muestra los metodos que podemos utilizar,
+                            incluyendo sus parametros y tipos de retorno.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+
+                                <thead>
+                                    <tr>
+                                        <th>Metodo</th>
+                                        <th>Parametros</th>
+                                        <th>Retorno</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>sumar()</td>
+                                        <td>int a, int b</td>
+                                        <td>int</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>restar()</td>
+                                        <td>int a, int b</td>
+                                        <td>int</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>multiplicar()</td>
+                                        <td>int a, int b</td>
+                                        <td>int</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>dividir()</td>
+                                        <td>int a, int b</td>
+                                        <td>int</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <div class="nota">
+                            <strong>Metodos heredados:</strong>
+
+                            <p>
+                                Tambien aparecen metodos como equals(),
+                                hashCode() y toString(), heredados de
+                                la clase Object de Java.
+                            </p>
+
+                            <p>
+                                El autocompletado permite acceder tanto
+                                a los metodos propios de la clase como
+                                a los metodos heredados disponibles.
+                            </p>
+                        </div>
+
+                        <!-- 5.3 EDICION Y GENERACION -->
+
+                        <h3 id="edicion-codigo" class="titulo-apartado">
+                            5.3. Edicion y generacion de codigo
+                        </h3>
+
+                        <p>
+                            IntelliJ IDEA incorpora herramientas que
+                            automatizan la escritura de codigo repetitivo
+                            y permiten mantener un estilo de programacion
+                            organizado.
+                        </p>
+
+                        <h3>5.3.1. Generacion automatica de codigo</h3>
+
+                        <p>
+                            La herramienta Generate permite generar
+                            constructores, getters, setters y otros
+                            metodos de una clase.
+                        </p>
+
+                        <p>
+                            Para realizar la demostracion añadimos
+                            el siguiente atributo a Calculadora.java.
+                        </p>
+
+                        <div class="bloque-codigo">
+
+                            <div class="cabecera-codigo">
+                                Nuevo atributo
+                                <span>Java</span>
+                            </div>
+
+                            <pre><code>private String nombre;</code></pre>
+
+                        </div>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Generate</span>
+
+                            <div>
+                                <kbd>Alt</kbd> + <kbd>Insert</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Colocamos el cursor dentro de la clase,
+                            fuera de cualquier metodo, y utilizamos
+                            el atajo de teclado Generate.
+                        </p>
+
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/05-generar-codigo.png"
+                                alt="Menu Generate de IntelliJ IDEA">
+
+                            <figcaption>
+                                Figura 36. Generacion automatica de metodos.
+                            </figcaption>
+                        </figure>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+
+                                    <tr>
+                                        <th>Constructor</th>
+                                        <td>Genera un constructor.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Getter</th>
+                                        <td>Genera metodos para consultar atributos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Setter</th>
+                                        <td>Genera metodos para modificar atributos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Getter and Setter</th>
+                                        <td>Genera ambos tipos de metodos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>equals() and hashCode()</th>
+                                        <td>
+                                            Genera metodos de igualdad
+                                            y calculo del codigo hash.
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <p>
+                            Seleccionamos Getter and Setter, elegimos
+                            el atributo nombre y confirmamos la operacion.
+                        </p>
+
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/05b-codigo-generado.png"
+                                alt="Getter y setter generados automaticamente">
+
+                            <figcaption>
+                                Figura 37. Resultado de la generacion de codigo.
+                            </figcaption>
+                        </figure>
+
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+                                <h3>Getter</h3>
+
+                                <p>
+                                    Permite consultar el valor del
+                                    atributo privado nombre.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <h3>Setter</h3>
+
+                                <p>
+                                    Permite modificar el valor del
+                                    atributo privado nombre.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="nota">
+                            <strong>Encapsulamiento:</strong>
+
+                            <p>
+                                Los atributos privados no son accesibles
+                                directamente desde otras clases.
+                                Podemos proporcionar metodos publicos
+                                para controlar el acceso a ellos.
+                            </p>
+                        </div>
+
+                        <h3>5.3.2. Formateo automatico de codigo</h3>
+
+                        <p>
+                            Reformat Code permite organizar los espacios,
+                            la indentacion y la posicion de las instrucciones
+                            segun el estilo de codigo configurado.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Reformat Code</span>
+
+                            <div>
+                                <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Para demostrar su funcionamiento hemos
+                            desorganizado temporalmente el metodo sumar.
+                        </p>
+
+                        <div class="comparacion-codigo">
+
+                            <div class="panel-comparacion antes-codigo">
+
+                                <div class="titulo-comparacion">
+                                    Antes de formatear
+                                </div>
+
+                                <figure class="captura">
+                                    <img src="img/herramientas/06-formatear-codigo.png"
+                                        alt="Codigo antes de aplicar Reformat Code">
+
+                                    <figcaption>
+                                        Figura 38. Codigo desorganizado.
+                                    </figcaption>
+                                </figure>
+
+                            </div>
+
+                            <div class="flecha-comparacion">
+                                <span>↓</span>
+                                Reformat Code
+                            </div>
+
+                            <div class="panel-comparacion despues-codigo">
+
+                                <div class="titulo-comparacion">
+                                    Despues de formatear
+                                </div>
+
+                                <figure class="captura">
+                                    <img src="img/herramientas/06b-codigo-formateado.png"
+                                        alt="Codigo despues de aplicar Reformat Code">
+
+                                    <figcaption>
+                                        Figura 39. Codigo formateado.
+                                    </figcaption>
+                                </figure>
+
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Accediendo a Code - Reformat Code podemos
+                            corregir automaticamente la presentacion
+                            del codigo.
+                        </p>
+
+                        <div class="nota">
+                            <strong>Importante:</strong>
+
+                            <p>
+                                El formateo modifica la presentacion
+                                del codigo, pero no cambia la logica
+                                del programa.
+                            </p>
+                        </div>
+
+                        <!-- 5.4 REFACTORIZACION -->
+
+                        <h3 id="refactorizacion" class="titulo-apartado">
+                            5.4. Refactorizacion
+                        </h3>
+
+                        <p>
+                            La refactorizacion consiste en modificar
+                            la estructura interna del codigo para
+                            mejorar su legibilidad, organizacion
+                            y mantenimiento sin alterar su comportamiento.
+                        </p>
+
+                        <h3>Rename: cambiar el nombre de un elemento</h3>
+
+                        <p>
+                            La herramienta Rename permite cambiar
+                            el nombre de clases, variables o metodos
+                            y actualizar automaticamente sus referencias.
+                        </p>
+
+                        <div class="atajo-herramienta">
+
+                            <span>Rename</span>
+
+                            <div>
+                                <kbd>Shift</kbd> + <kbd>F6</kbd>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            En nuestro ejemplo cambiaremos el nombre
+                            del metodo sumar por realizarSuma.
+                        </p>
+
+                        <p>
+                            Colocamos el cursor sobre el nombre del
+                            metodo y seleccionamos Refactor - Rename.
+                        </p>
+
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/07-refactorizar.png"
+                                alt="Refactorizacion del nombre del metodo sumar">
+
+                            <figcaption>
+                                Figura 40. Cambio de nombre mediante Rename.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            Escribimos el nuevo nombre y confirmamos
+                            la refactorizacion.
+                        </p>
+
+                        <div class="comparacion-codigo">
+
+                            <div class="panel-comparacion antes-codigo">
+
+                                <div class="titulo-comparacion">
+                                    Antes de refactorizar
+                                </div>
+
+                                <pre><code>int suma = calculadora.sumar(numero1, numero2);</code></pre>
+
+                            </div>
+
+                            <div class="flecha-comparacion">
+                                <span>↓</span>
+                                Refactor - Rename
+                            </div>
+
+                            <div class="panel-comparacion despues-codigo">
+
+                                <div class="titulo-comparacion">
+                                    Despues de refactorizar
+                                </div>
+
+                                <pre><code>int suma = calculadora.realizarSuma(numero1, numero2);</code></pre>
+
+                            </div>
+
+                        </div>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/08-refactorizacion-resultado.png"
+                                alt="Referencias actualizadas tras la refactorizacion">
+
+                            <figcaption>
+                                Figura 41. Resultado de la refactorizacion
+                                en Main.java.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            Podemos comprobar que IntelliJ IDEA ha
+                            actualizado automaticamente la llamada
+                            al metodo en Main.java.
+                        </p>
+
+                        <p>
+                            No ha sido necesario modificar manualmente
+                            los archivos que utilizaban el metodo original.
+                        </p>
+
+                        <div class="nota">
+                            <strong>Ventaja de la refactorizacion:</strong>
+
+                            <p>
+                                Permite realizar cambios en diferentes
+                                archivos relacionados y reduce el riesgo
+                                de olvidar referencias al nombre anterior.
+                            </p>
+
+                            <p>
+                                Despues de refactorizar es recomendable
+                                ejecutar el programa para comprobar 
+                                su funcionamiento.
+                            </p>
+                        </div>
+
+                        <!-- 5.5 EJECUCION -->
+
+                        <h3 id="ejecucion-programas" class="titulo-apartado">
+                            5.5. Ejecucion de programas
+                        </h3>
+
+                        <p>
+                            IntelliJ IDEA permite compilar y ejecutar
+                            programas Java directamente desde el entorno.
+                        </p>
+
+                        <p>
+                            Podemos utilizar el boton Run de la barra
+                            superior, el icono verde situado junto
+                            al metodo main o las opciones del menu Run.
+                        </p>
+
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/09-ejecutar-programa.png"
+                                alt="Resultado de la ejecucion de la calculadora">
+
+                            <figcaption>
+                                Figura 42. Ejecucion de la calculadora Java.
+                            </figcaption>
+                        </figure>
+
+                        <div class="grid-resultados">
+
+                            <div class="resultado-operacion">
+                                <span>Suma</span>
+                                <strong>15</strong>
+                                <small>10 + 5</small>
+                            </div>
+
+                            <div class="resultado-operacion">
+                                <span>Resta</span>
+                                <strong>5</strong>
+                                <small>10 - 5</small>
+                            </div>
+
+                            <div class="resultado-operacion">
+                                <span>Multiplicacion</span>
+                                <strong>50</strong>
+                                <small>10 * 5</small>
+                            </div>
+
+                            <div class="resultado-operacion">
+                                <span>Division</span>
+                                <strong>2</strong>
+                                <small>10 / 5</small>
+                            </div>
+
+                        </div>
+
+                        <p>
+                            La consola muestra los resultados generados
+                            mediante System.out.println().
+                        </p>
+
+                        <p>
+                            El mensaje Process finished with exit code 0
+                            indica que el proceso ha finalizado correctamente.
+                        </p>
+
+                        <!-- 5.6 DEPURACION -->
+
+                        <h3 id="depuracion" class="titulo-apartado">
+                            5.6. Depuracion con breakpoints
+                        </h3>
+
+                        <p>
+                            La depuracion permite analizar el comportamiento
+                            de un programa durante su ejecucion.
+                            Podemos detenerlo temporalmente, consultar
+                            variables y ejecutar instrucciones paso a paso.
+                        </p>
+
+                        <h3>Diferencia entre Run y Debug</h3>
+
+                        <div class="grid-informacion">
+
+                            <div class="tarjeta-info">
+                                <span class="icono-info">▶️</span>
+
+                                <h3>Run</h3>
+
+                                <p>
+                                    Ejecuta el programa normalmente
+                                    y muestra sus resultados en la consola.
+                                </p>
+                            </div>
+
+                            <div class="tarjeta-info">
+                                <span class="icono-info">🐞</span>
+
+                                <h3>Debug</h3>
+
+                                <p>
+                                    Ejecuta el programa en modo depuracion,
+                                    permitiendo detenerlo e inspeccionar
+                                    su funcionamiento.
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <h3>Crear un breakpoint</h3>
+
+                        <p>
+                            Un breakpoint es un punto de interrupcion
+                            que permite detener temporalmente un programa
+                            al alcanzar una determinada instruccion.
+                        </p>
+
+                        <p>
+                            Para crear uno, pulsamos sobre el margen
+                            izquierdo del editor, junto al numero
+                            de la linea correspondiente.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/10-breakpoint.png"
+                                alt="Breakpoint situado en la linea 10">
+
+                            <figcaption>
+                                Figura 43. Creacion de un punto de interrupcion.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            En nuestro ejemplo colocamos el breakpoint
+                            en la linea 10 de Main.java, antes de
+                            realizar la suma.
+                        </p>
+
+                        <div class="indicador-breakpoint">
+
+                            <span class="circulo-breakpoint"></span>
+
+                            <p>
+                                El circulo rojo indica que existe
+                                un punto de interrupcion activo.
+                            </p>
+
+                        </div>
+
+                        <h3>Iniciar la depuracion</h3>
+
+                        <p>
+                            Pulsamos el boton Debug, representado mediante
+                            el icono de un insecto, en lugar del boton Run.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/11-debug.png"
+                                alt="Programa detenido en el breakpoint">
+
+                            <figcaption>
+                                Figura 44. Inicio de la depuracion.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            IntelliJ IDEA detiene el programa antes de
+                            ejecutar la instruccion de la linea 10.
+                        </p>
+
+                        <p>
+                            La linea resaltada en azul indica la
+                            siguiente instruccion que se ejecutara.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+                                <tbody>
+
+                                    <tr>
+                                        <th>Debug</th>
+                                        <td>Ventana de herramientas de depuracion.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Threads &amp; Variables</th>
+                                        <td>Consulta los hilos y las variables.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Console</th>
+                                        <td>Muestra la salida del programa.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Call Stack</th>
+                                        <td>Muestra la pila de llamadas a metodos.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <th>Evaluate expression</th>
+                                        <td>Permite evaluar expresiones.</td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <h3>Inspeccion de variables y objetos</h3>
+
+                        <p>
+                            El panel Threads &amp; Variables permite
+                            consultar el estado de las variables
+                            durante la ejecucion.
+                        </p>
+
+                        <p>
+                            Tambien podemos desplegar un objeto
+                            para consultar el valor de sus atributos.
+                        </p>
+
+                        <figure class="captura captura-centrada">
+                            <img src="img/herramientas/12-variables.png"
+                                alt="Inspeccion de las variables y el objeto Calculadora">
+
+                            <figcaption>
+                                Figura 45. Inspeccion de variables y objetos.
+                            </figcaption>
+                        </figure>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+
+                                <thead>
+                                    <tr>
+                                        <th>Variable</th>
+                                        <th>Valor</th>
+                                        <th>Descripcion</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>args</td>
+                                        <td>[]</td>
+                                        <td>Argumentos del metodo main.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>calculadora</td>
+                                        <td>Calculadora</td>
+                                        <td>Referencia al objeto creado.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>nombre</td>
+                                        <td>null</td>
+                                        <td>Atributo sin inicializar explicitamente.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>numero1</td>
+                                        <td>10</td>
+                                        <td>Primer numero.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>numero2</td>
+                                        <td>5</td>
+                                        <td>Segundo numero.</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <div class="nota">
+                            <strong>Estado de las variables:</strong>
+
+                            <p>
+                                La variable suma todavia no aparece
+                                porque el programa se ha detenido
+                                antes de ejecutar la instruccion
+                                que le asigna su valor.
+                            </p>
+                        </div>
+
+                        <!-- 5.7 EJECUCION PASO A PASO -->
+
+                        <h3 id="ejecucion-paso-paso" class="titulo-apartado">
+                            5.7. Ejecucion paso a paso
+                        </h3>
+
+                        <p>
+                            Una vez detenido el programa, el depurador
+                            proporciona diferentes herramientas para
+                            controlar su ejecucion.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+
+                                <thead>
+                                    <tr>
+                                        <th>Herramienta</th>
+                                        <th>Funcion</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Step Over</td>
+                                        <td>
+                                            Ejecuta la instruccion actual
+                                            sin entrar en el metodo llamado.
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Step Into</td>
+                                        <td>Entra en el interior de un metodo.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Step Out</td>
+                                        <td>
+                                            Termina el metodo actual
+                                            y regresa al metodo de origen.
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Resume Program</td>
+                                        <td>
+                                            Continua hasta el siguiente
+                                            breakpoint o hasta finalizar.
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <h3>5.7.1. Step Over</h3>
+
+                        <p>
+                            Pulsamos Step Over para ejecutar la suma
+                            sin entrar en el interior del metodo
+                            realizarSuma().
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/13-step-over.png"
+                                alt="Resultado de utilizar Step Over">
+
+                            <figcaption>
+                                Figura 46. Ejecucion de una instruccion
+                                mediante Step Over.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            El programa avanza de la linea 10 a la
+                            linea 11 y aparece la variable suma
+                            con el valor 15.
+                        </p>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info">
+
+                                <thead>
+                                    <tr>
+                                        <th>Variable</th>
+                                        <th>Antes</th>
+                                        <th>Despues</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>numero1</td>
+                                        <td>10</td>
+                                        <td>10</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>numero2</td>
+                                        <td>5</td>
+                                        <td>5</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>suma</td>
+                                        <td>Sin asignar</td>
+                                        <td class="estado-conservar">15</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Linea actual</td>
+                                        <td>10</td>
+                                        <td>11</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <h3>5.7.2. Step Into</h3>
+
+                        <p>
+                            Estando detenidos en la linea 11,
+                            pulsamos Step Into para entrar
+                            en el metodo restar().
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/14-step-into.png"
+                                alt="Depuracion dentro del metodo restar">
+
+                            <figcaption>
+                                Figura 47. Acceso al interior de un metodo.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            IntelliJ IDEA abre Calculadora.java
+                            y detiene la ejecucion en la linea 13.
+                        </p>
+
+                        <p>
+                            Podemos consultar los parametros a y b,
+                            cuyos valores son 10 y 5 respectivamente.
+                        </p>
+
+                        <h3>Pila de llamadas</h3>
+
+                        <p>
+                            La pila de llamadas permite identificar
+                            los metodos que estan siendo ejecutados
+                            y desde donde han sido llamados.
+                        </p>
+
+                        <div class="pila-llamadas">
+
+                            <div class="marco-llamada marco-actual">
+                                <span>Metodo actual</span>
+                                <strong>restar:13, Calculadora</strong>
+                                <p>Calculadora.java</p>
+                            </div>
+
+                            <div class="flecha-pila">↑</div>
+
+                            <div class="marco-llamada">
+                                <span>Metodo de origen</span>
+                                <strong>main:11, Main</strong>
+                                <p>Main.java</p>
+                            </div>
+
+                        </div>
+
+                        <h3>5.7.3. Step Out</h3>
+
+                        <p>
+                            Step Out permite terminar la ejecucion
+                            del metodo actual y regresar al metodo
+                            que lo ha llamado.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/14b-step-out.png"
+                                alt="Regreso al metodo main mediante Step Out">
+
+                            <figcaption>
+                                Figura 48. Salida del metodo restar.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            Despues de utilizar Step Out regresamos
+                            a Main.java y la ejecucion se detiene
+                            en la linea 12.
+                        </p>
+
+                        <p>
+                            La variable resta aparece con el valor 5.
+                            Los parametros a y b dejan de mostrarse
+                            en el marco actual porque hemos salido
+                            del metodo restar().
+                        </p>
+
+                        <h3>5.7.4. Resume Program</h3>
+
+                        <p>
+                            Resume Program permite reanudar la ejecucion
+                            normal hasta alcanzar otro breakpoint
+                            o finalizar el programa.
+                        </p>
+
+                        <figure class="captura">
+                            <img src="img/herramientas/15-resume.png"
+                                alt="Resultado final del programa en modo Debug">
+
+                            <figcaption>
+                                Figura 49. Finalizacion de la depuracion.
+                            </figcaption>
+                        </figure>
+
+                        <p>
+                            En nuestro ejemplo el programa ejecuta
+                            las instrucciones restantes y muestra
+                            los resultados de las cuatro operaciones.
+                        </p>
+
+                        <p>
+                            Los mensajes Connected to the target VM
+                            y Disconnected from the target VM indican
+                            la conexion y desconexion del depurador
+                            con la maquina virtual de Java.
+                        </p>
+
+                        <div class="resultado-correcto">
+
+                            <h3>Depuracion completada</h3>
+
+                            <p>
+                                El programa ha finalizado con codigo
+                                de salida 0 y ha obtenido los mismos
+                                resultados que durante la ejecucion normal.
+                            </p>
+
+                            <p>
+                                Tambien hemos comprobado que la
+                                refactorizacion no ha alterado
+                                los resultados de nuestro ejemplo.
+                            </p>
+
+                        </div>
+
+                        <!-- SIMULADOR INTERACTIVO -->
+
+                        <h3 class="titulo-apartado">
+                            Practica interactiva: simulador de depuracion
+                        </h3>
+
+                        <p>
+                            Utiliza las herramientas del siguiente
+                            simulador para reproducir el proceso
+                            de depuracion que hemos realizado.
+                        </p>
+
+                        <div class="simulador-debug" id="simulador-debug">
+
+                            <div class="cabecera-simulador">
+
+                                <div>
+                                    <span class="etiqueta">PRACTICA INTERACTIVA</span>
+                                    <h3>Simulador de depuracion</h3>
+                                </div>
+
+                                <span id="debug-contador">Paso 1/5</span>
+
+                            </div>
+
+                            <div class="progreso-debug">
+                                <div id="debug-progreso"></div>
+                            </div>
+
+                            <!-- CONTROLES -->
+
+                            <div class="controles-debug">
+
+                                <button type="button" class="boton-debug"
+                                        data-accion="over">
+                                    Step Over
+                                </button>
+
+                                <button type="button" class="boton-debug"
+                                        data-accion="into" disabled>
+                                    Step Into
+                                </button>
+
+                                <button type="button" class="boton-debug"
+                                        data-accion="out" disabled>
+                                    Step Out
+                                </button>
+
+                                <button type="button" class="boton-debug"
+                                        data-accion="resume" disabled>
+                                    Resume Program
+                                </button>
+
+                            </div>
+
+                            <!-- EDITOR SIMULADO -->
+
+                            <div class="editor-debug">
+
+                                <div class="cabecera-editor-debug">
+
+                                    <span id="debug-archivo">Main.java</span>
+
+                                    <span id="debug-estado">Suspendido</span>
+
+                                </div>
+
+                                <div id="debug-codigo" class="codigo-debug"></div>
+
+                            </div>
+
+                            <!-- VARIABLES -->
+
+                            <div class="variables-debug" id="debug-panel-variables">
+
+                                <div class="cabecera-editor-debug">
+                                    Threads &amp; Variables
+                                </div>
+
+                                <div class="contenido-variables">
+
+                                    <div class="marcos-debug">
+
+                                        <h4>Call Stack</h4>
+
+                                        <div id="debug-marcos"></div>
+
+                                    </div>
+
+                                    <div class="lista-variables-debug">
+
+                                        <h4>Variables</h4>
+
+                                        <div id="debug-variables"></div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- EXPLICACION -->
+
+                            <div class="informacion-zona estado-debug"
+                                aria-live="polite">
+
+                                <h3>Estado de la ejecucion</h3>
+
+                                <p id="debug-explicacion">
+                                    El programa esta detenido antes
+                                    de ejecutar la suma.
+                                </p>
+
+                            </div>
+
+                            <button type="button"
+                                    id="reiniciar-debug"
+                                    class="boton secundario reiniciar-debug">
+                                Reiniciar simulacion
+                            </button>
+
+                            <p class="pie-simulador">
+                                Simulacion educativa de una secuencia
+                                de depuracion. No ejecuta codigo Java real.
+                            </p>
+
+                        </div>
+
+                        <!-- ATAJOS -->
+
+                        <h3 class="titulo-apartado">
+                            Resumen de atajos de teclado
+                        </h3>
+
+                        <div class="tabla-contenedor">
+                            <table class="tabla-info tabla-atajos">
+
+                                <thead>
+                                    <tr>
+                                        <th>Atajo</th>
+                                        <th>Herramienta</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td><kbd>Shift</kbd> dos veces</td>
+                                        <td>Search Everywhere.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td><kbd>Ctrl</kbd> + <kbd>F</kbd></td>
+                                        <td>Find.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <kbd>Ctrl</kbd> +
+                                            <kbd>Shift</kbd> +
+                                            <kbd>F</kbd>
+                                        </td>
+                                        <td>Find in Files.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <kbd>Ctrl</kbd> + <kbd>Espacio</kbd>
+                                        </td>
+                                        <td>Autocompletado basico.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <kbd>Alt</kbd> + <kbd>Insert</kbd>
+                                        </td>
+                                        <td>Generate.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <kbd>Alt</kbd> +
+                                            <kbd>Shift</kbd> +
+                                            <kbd>F</kbd>
+                                        </td>
+                                        <td>Reformat Code.</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <kbd>Shift</kbd> + <kbd>F6</kbd>
+                                        </td>
+                                        <td>Rename.</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+                        </div>
+
+                        <div class="nota">
+                            <strong>Personalizacion de atajos:</strong>
+
+                            <p>
+                                Los atajos pueden variar dependiendo
+                                del sistema operativo y del mapa de
+                                teclado seleccionado.
+                            </p>
+
+                            <p>
+                                Podemos consultarlos y modificarlos
+                                desde File - Settings - Keymap.
+                            </p>
+                        </div>
+
+                        <!-- 5.8 FUENTES -->
+
+                        <h3 class="titulo-apartado">
+                            5.8. Fuentes de informacion
+                        </h3>
+
+                        <ul class="fuentes">
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Documentacion oficial de IntelliJ IDEA
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/searching-everywhere.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Search Everywhere
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/auto-completing-code.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Autocompletado de codigo
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/refactoring-source-code.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Refactorizacion de codigo
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.jetbrains.com/help/idea/debugging-code.html"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Depuracion de programas
+                                </a>
+                            </li>
+
                         </ul>
 
-                        <div class="captura-pendiente">
-                            <STRONG>AÑADIR AQUI LAS CAPTURAS DE LOS EJEMPLOS DE CODIGO.</STRONG>
+                        <!-- RESUMEN -->
+
+                        <div class="resultado-correcto">
+
+                            <h3>Herramientas principales completadas</h3>
+
+                            <p>
+                                Durante este capitulo hemos conocido
+                                diferentes herramientas que facilitan
+                                el desarrollo de aplicaciones Java.
+                            </p>
+
+                            <p>
+                                En el siguiente capitulo aprenderemos
+                                a ampliar las funcionalidades de
+                                IntelliJ IDEA mediante plugins.
+                            </p>
+
                         </div>
+
+                        <!-- NAVEGACION -->
 
                         <div class="navegacion-capitulo">
-                            <a href="#proyectos" class="boton secundario">Anterior</a>
-                            <a href="#plugins" class="boton principal">Siguiente</a>
+
+                            <a href="#proyectos" class="boton secundario">
+                                Anterior
+                            </a>
+
+                            <a href="#plugins" class="boton principal">
+                                Siguiente
+                            </a>
+
                         </div>
 
-                     </section>
+                    </section>
+
 
                      <!-- CAPITULO 6 -->
                       <section id="plugins" class="capitulo">
