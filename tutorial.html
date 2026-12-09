@@ -5287,11 +5287,6 @@
                                 Reiniciar simulacion
                             </button>
 
-                            <p class="pie-simulador">
-                                Simulacion educativa de una secuencia
-                                de depuracion. No ejecuta codigo Java real.
-                            </p>
-
                         </div>
 
                         <!-- ATAJOS -->
@@ -5468,38 +5463,1846 @@
                     </section>
 
 
-                     <!-- CAPITULO 6 -->
-                      <section id="plugins" class="capitulo">
+                    <!-- CAPITULO 6 -->
+                    <section id="plugins" class="capitulo">
 
-                        <span class="etiqueta">CAPITULO 06</span>
-                        <H2>Instalacion de plugins</H2>
+                            <span class="etiqueta">CAPITULO 06</span>
 
-                        <p>
-                            Aprenderemos a ampliar las funciones
-                            del IDE mediante plugins
-                        </p>
+                            <h2>Instalacion de plugins</h2>
 
-                        <H3>Contenido</H3>
-                        <ul>
-                            <li>Acceder al Marketplace.</li>
-                            <li>Buscar plugins.</li>
-                            <li>Instalar un plugin.</li>
-                            <li>Desactivar o eliminar plugins.</li>
-                        </ul>
+                            <p>
+                                IntelliJ IDEA permite ampliar sus funcionalidades
+                                mediante la instalacion de plugins.
+                            </p>
 
-                        <div class="captura-pendiente">
-                            <STRONG>AÑADIR AQUI LAS CAPTURAS DEL MARKETPLACE.</STRONG>
-                        </div>
+                            <p>
+                                En este capitulo aprenderemos a buscar, instalar,
+                                actualizar, desactivar y desinstalar extensiones
+                                desde el propio entorno de desarrollo.
+                            </p>
+
+                            <!-- MENU DE NAVEGACION INTERNA -->
+
+                            <div class="grid-operaciones">
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="marketplace">
+
+                                    <span class="numero-operacion">6.2</span>
+                                    <span class="icono-operacion">🛒</span>
+
+                                    <h3>Marketplace</h3>
+
+                                    <p>Busca y descubre nuevas extensiones.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="key-promoter">
+
+                                    <span class="numero-operacion">6.3</span>
+                                    <span class="icono-operacion">⌨️</span>
+
+                                    <h3>Key Promoter X</h3>
+
+                                    <p>Aprende los atajos de teclado del IDE.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="java-visualizer">
+
+                                    <span class="numero-operacion">6.4</span>
+                                    <span class="icono-operacion">🔗</span>
+
+                                    <h3>Java Visualizer</h3>
+
+                                    <p>Visualiza objetos, variables y referencias.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="gestion-plugins">
+
+                                    <span class="numero-operacion">6.5</span>
+                                    <span class="icono-operacion">⚙️</span>
+
+                                    <h3>Gestion de plugins</h3>
+
+                                    <p>Administra y actualiza tus extensiones.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="eliminar-plugins">
+
+                                    <span class="numero-operacion">6.6</span>
+                                    <span class="icono-operacion">🗑️</span>
+
+                                    <h3>Desinstalacion</h3>
+
+                                    <p>Desactiva o elimina plugins innecesarios.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="plugins-recomendados">
+
+                                    <span class="numero-operacion">6.7</span>
+                                    <span class="icono-operacion">⭐</span>
+
+                                    <h3>Recomendaciones</h3>
+
+                                    <p>Descubre plugins utiles para programar.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                            </div>
+
+                            <!-- 6.1 INTRODUCCION -->
+
+                            <h3 class="titulo-apartado">
+                                6.1. Que son los plugins?
+                            </h3>
+
+                            <p>
+                                Los plugins son extensiones de software que
+                                permiten incorporar nuevas funcionalidades
+                                a un programa sin modificar directamente
+                                su codigo original.
+                            </p>
+
+                            <p>
+                                En IntelliJ IDEA podemos utilizar plugins
+                                para mejorar la productividad, personalizar
+                                el entorno o incorporar nuevas herramientas
+                                de desarrollo.
+                            </p>
+
+                            <div class="grid-informacion">
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">💻</span>
+
+                                    <h3>Programacion</h3>
+
+                                    <p>
+                                        Incorporan soporte para otros lenguajes
+                                        y herramientas de desarrollo.
+                                    </p>
+
+                                </div>
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">🎨</span>
+
+                                    <h3>Personalizacion</h3>
+
+                                    <p>
+                                        Permiten modificar temas, colores,
+                                        iconos y otros elementos visuales.
+                                    </p>
+
+                                </div>
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">⚡</span>
+
+                                    <h3>Productividad</h3>
+
+                                    <p>
+                                        Facilitan tareas habituales y permiten
+                                        trabajar de forma mas eficiente.
+                                    </p>
+
+                                </div>
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">🐞</span>
+
+                                    <h3>Depuracion</h3>
+
+                                    <p>
+                                        Proporcionan herramientas adicionales
+                                        para analizar el funcionamiento del codigo.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Plugins integrados y descargados:</strong>
+
+                                <p>
+                                    IntelliJ IDEA incluye algunos plugins
+                                    de forma predeterminada. Tambien permite
+                                    descargar extensiones adicionales desde
+                                    JetBrains Marketplace.
+                                </p>
+
+                                <p>
+                                    Algunos plugins son gratuitos, mientras
+                                    que otros requieren una licencia o disponen
+                                    de funcionalidades de pago.
+                                </p>
+
+                            </div>
+
+                            <!-- 6.2 MARKETPLACE -->
+
+                            <h3 id="marketplace" class="titulo-apartado">
+                                6.2. Acceder a Marketplace
+                            </h3>
+
+                            <p>
+                                JetBrains Marketplace es la plataforma desde
+                                la que podemos buscar y descargar extensiones
+                                para IntelliJ IDEA y otros productos de JetBrains.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Plugins</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Marketplace</span>
+
+                            </div>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Acceder a la configuracion</h3>
+
+                                        <p>
+                                            Desde IntelliJ IDEA accedemos
+                                            al menu File y seleccionamos
+                                            la opcion Settings.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/01-acceder-settings.png"
+                                                alt="Ventana de configuracion de IntelliJ IDEA">
+
+                                            <figcaption>
+                                                Figura 50. Configuracion de IntelliJ IDEA.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            En el menu lateral izquierdo
+                                            seleccionamos el apartado Plugins.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Acceder a Marketplace</h3>
+
+                                        <p>
+                                            Dentro del apartado Plugins
+                                            seleccionamos la pestaña Marketplace.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/02-marketplace.png"
+                                                alt="Interfaz de JetBrains Marketplace">
+
+                                            <figcaption>
+                                                Figura 51. Marketplace de IntelliJ IDEA.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Desde esta interfaz podemos consultar
+                                            las extensiones disponibles, sus
+                                            descripciones y sus valoraciones.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <h3>Elementos de Marketplace</h3>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Marketplace</th>
+                                            <td>Buscar e instalar nuevos plugins.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Installed</th>
+                                            <td>Gestionar los plugins instalados.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Search</th>
+                                            <td>Buscar extensiones por su nombre.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Staff Picks</th>
+                                            <td>Plugins destacados por JetBrains.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Install</th>
+                                            <td>Instalar el plugin seleccionado.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Overview</th>
+                                            <td>Descripcion y funciones del plugin.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Reviews</th>
+                                            <td>Opiniones de otros usuarios.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>What's New</th>
+                                            <td>Novedades de las versiones.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Additional Info</th>
+                                            <td>Informacion adicional del plugin.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <a href="https://plugins.jetbrains.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="boton secundario boton-descarga">
+
+                                Acceder a JetBrains Marketplace
+
+                            </a>
+
+                            <!-- 6.3 KEY PROMOTER X -->
+
+                            <h3 id="key-promoter" class="titulo-apartado">
+                                6.3. Instalacion de Key Promoter X
+                            </h3>
+
+                            <div class="ficha-plugin">
+
+                                <div class="cabecera-plugin">
+
+                                    <div class="icono-plugin">⌨️</div>
+
+                                    <div class="identidad-plugin">
+
+                                        <h3>Key Promoter X</h3>
+
+                                        <p>Hal's Corner</p>
+
+                                        <div class="datos-plugin">
+
+                                            <span class="valoracion-plugin">
+                                                ★ 4,94
+                                            </span>
+
+                                            <span>8,3 M descargas</span>
+
+                                            <span class="version-plugin">
+                                                v2026.1.2
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <p>
+                                    Plugin orientado a mejorar la productividad
+                                    mediante el aprendizaje de los atajos de
+                                    teclado del entorno de desarrollo.
+                                </p>
+
+                                <a href="https://plugins.jetbrains.com/plugin/9792-key-promoter-x"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="enlace-plugin">
+
+                                    Ver en Marketplace 
+
+                                </a>
+
+                            </div>
+
+                            <h3>6.3.1. Buscar e instalar el plugin</h3>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Buscar Key Promoter X</h3>
+
+                                        <p>
+                                            Introducimos el nombre del plugin
+                                            en el buscador de Marketplace.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/03-buscar-plugin.png"
+                                                alt="Busqueda de Key Promoter X">
+
+                                            <figcaption>
+                                                Figura 52. Busqueda de Key Promoter X.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Seleccionamos el plugin para consultar
+                                            su descripcion, desarrollador, version
+                                            y funcionalidades.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Instalar el plugin</h3>
+
+                                        <p>
+                                            Pulsamos el boton Install para
+                                            descargar e instalar la extension.
+                                        </p>
+
+                                        <p>
+                                            Cuando finaliza la instalacion,
+                                            el boton cambia a Installed.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/05-plugin-instalado.png"
+                                                alt="Key Promoter X instalado">
+
+                                            <figcaption>
+                                                Figura 53. Instalacion completada.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Pulsamos OK para aplicar los cambios
+                                            y regresar al entorno de desarrollo.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Reinicio del entorno:</strong>
+
+                                <p>
+                                    Algunos plugins necesitan reiniciar
+                                    IntelliJ IDEA antes de poder utilizarse.
+                                    El IDE nos indicara cuando sea necesario.
+                                </p>
+
+                            </div>
+
+                            <h3>6.3.2. Comprobar el funcionamiento</h3>
+
+                            <p>
+                                Para comprobar el funcionamiento de Key Promoter X,
+                                ejecutamos un programa Java utilizando el boton Run
+                                de la barra superior en lugar del teclado.
+                            </p>
+
+                            <figure class="captura captura-centrada">
+
+                                <img src="img/plugins/06-funcionamiento-plugin.png"
+                                    alt="Notificacion de Key Promoter X">
+
+                                <figcaption>
+                                    Figura 54. Recordatorio de un atajo de teclado.
+                                </figcaption>
+
+                            </figure>
+
+                            <p>
+                                El plugin detecta que hemos realizado la accion
+                                mediante el raton y muestra una notificacion
+                                indicando el atajo de teclado correspondiente.
+                            </p>
+
+                            <div class="flujo-plugin">
+
+                                <div class="elemento-plugin">
+
+                                    <span>🖱️</span>
+
+                                    <strong>Accion con el raton</strong>
+
+                                    <small>Pulsamos Run</small>
+
+                                </div>
+
+                                <span class="flecha-plugin">→</span>
+
+                                <div class="elemento-plugin">
+
+                                    <span>🔔</span>
+
+                                    <strong>Notificacion</strong>
+
+                                    <small>Key Promoter X</small>
+
+                                </div>
+
+                                <span class="flecha-plugin">→</span>
+
+                                <div class="elemento-plugin">
+
+                                    <span>⌨️</span>
+
+                                    <strong>Atajo de teclado</strong>
+
+                                    <small>Ctrl + F5</small>
+
+                                </div>
+
+                            </div>
+
+                            <div class="atajo-herramienta">
+
+                                <span>Atajo recomendado para Run</span>
+
+                                <div>
+
+                                    <kbd>Ctrl</kbd> + <kbd>F5</kbd>
+
+                                </div>
+
+                            </div>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Run</th>
+                                            <td>Accion que hemos realizado.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Shortcut Ctrl+F5</th>
+                                            <td>Atajo correspondiente a la accion.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Missed 1 time</th>
+                                            <td>
+                                                Numero de veces que hemos utilizado
+                                                el raton en lugar del atajo.
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Edit Keybinding</th>
+                                            <td>Permite modificar el atajo.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>More</th>
+                                            <td>Opciones adicionales del plugin.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="resultado-correcto">
+
+                                <h3>Key Promoter X funciona correctamente</h3>
+
+                                <p>
+                                    Hemos instalado el plugin y comprobado
+                                    que detecta nuestras acciones y proporciona
+                                    recomendaciones de atajos de teclado.
+                                </p>
+
+                            </div>
+
+                            <!-- 6.4 JAVA VISUALIZER -->
+
+                            <h3 id="java-visualizer" class="titulo-apartado">
+                                6.4. Instalacion de Java Visualizer
+                            </h3>
+
+                            <div class="ficha-plugin">
+
+                                <div class="cabecera-plugin">
+
+                                    <div class="icono-plugin">🔗</div>
+
+                                    <div class="identidad-plugin">
+
+                                        <h3>Java Visualizer</h3>
+
+                                        <p>Eli Lipsitz</p>
+
+                                        <div class="datos-plugin">
+
+                                            <span class="valoracion-plugin">
+                                                ★ 4,75
+                                            </span>
+
+                                            <span>154,7 K descargas</span>
+
+                                            <span class="version-plugin">
+                                                v2.2.1
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <p>
+                                    Herramienta que permite representar graficamente
+                                    la pila de llamadas, los objetos y sus referencias
+                                    durante la depuracion de aplicaciones Java.
+                                </p>
+
+                                <a href="https://plugins.jetbrains.com/search?search=Java%20Visualizer"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="enlace-plugin">
+
+                                    Buscar en Marketplace
+
+                                </a>
+
+                            </div>
+
+                            <h3>6.4.1. Buscar e instalar el plugin</h3>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Buscar Java Visualizer</h3>
+
+                                        <p>
+                                            Accedemos nuevamente a Marketplace
+                                            y buscamos Java Visualizer.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/11-buscar-java-visualizer.png"
+                                                alt="Busqueda de Java Visualizer">
+
+                                            <figcaption>
+                                                Figura 55. Busqueda de Java Visualizer.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Seleccionamos el plugin desarrollado
+                                            por Eli Lipsitz y comprobamos
+                                            su descripcion.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Instalar Java Visualizer</h3>
+
+                                        <p>
+                                            Pulsamos Install y comprobamos
+                                            que el estado cambia a Installed.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/12-instalar-java-visualizer.png"
+                                                alt="Java Visualizer instalado">
+
+                                            <figcaption>
+                                                Figura 56. Instalacion de Java Visualizer.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Aplicamos los cambios y regresamos
+                                            al editor de codigo.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <h3>6.4.2. Comprobar el funcionamiento</h3>
+
+                            <p>
+                                Para comprobar el funcionamiento del plugin
+                                reutilizaremos el proyecto GestionProyectos,
+                                desarrollado en el capitulo anterior.
+                            </p>
+
+                            <p>
+                                Colocamos un breakpoint en la instruccion
+                                que realiza la suma e iniciamos la
+                                ejecucion en modo Debug.
+                            </p>
+
+                            <div class="bloque-codigo">
+
+                                <div class="cabecera-codigo">
+                                    Main.java
+                                    <span>Java</span>
+                                </div>
+
+                                <pre><code>int suma = calculadora.realizarSuma(numero1, numero2);</code></pre>
+
+                            </div>
+
+                            <p>
+                                Cuando la ejecucion se detiene, seleccionamos
+                                la pestaña Java Visualizer dentro de la
+                                ventana de depuracion.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/plugins/13-java-visualizer.png"
+                                    alt="Funcionamiento de Java Visualizer">
+
+                                <figcaption>
+                                    Figura 57. Visualizacion de variables y objetos.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <thead>
+
+                                        <tr>
+                                            <th>Elemento</th>
+                                            <th>Funcion</th>
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td>Call Stack</td>
+                                            <td>
+                                                Muestra los metodos activos
+                                                y sus variables locales.
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Objects</td>
+                                            <td>
+                                                Representa los objetos
+                                                accesibles en memoria.
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>numero1</td>
+                                            <td>Variable primitiva con valor 10.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>numero2</td>
+                                            <td>Variable primitiva con valor 5.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>calculadora</td>
+                                            <td>Referencia al objeto Calculadora.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>nombre</td>
+                                            <td>Atributo cuyo valor inicial es null.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Flecha</td>
+                                            <td>Representa una referencia a un objeto.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <h3>Memoria Stack y Heap</h3>
+
+                            <div class="grid-informacion">
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">📚</span>
+
+                                    <h3>Stack</h3>
+
+                                    <p>
+                                        La pila almacena los marcos de ejecucion
+                                        de los metodos, incluyendo sus variables
+                                        locales y referencias.
+                                    </p>
+
+                                    <p>
+                                        En nuestro ejemplo contiene numero1,
+                                        numero2 y la referencia calculadora.
+                                    </p>
+
+                                </div>
+
+                                <div class="tarjeta-info">
+
+                                    <span class="icono-info">📦</span>
+
+                                    <h3>Heap</h3>
+
+                                    <p>
+                                        Es el espacio de memoria donde se
+                                        almacenan los objetos y arrays
+                                        creados durante la ejecucion.
+                                    </p>
+
+                                    <p>
+                                        En nuestro ejemplo contiene el
+                                        objeto de la clase Calculadora.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <h3>6.4.3. Visualizacion de objetos y referencias</h3>
+
+                            <p>
+                                Para comprender mejor el funcionamiento
+                                de las referencias en Java, modificaremos
+                                nuestro programa y crearemos dos objetos
+                                de la clase Calculadora.
+                            </p>
+
+                            <div class="bloque-codigo">
+
+                                <div class="cabecera-codigo">
+                                    Main.java
+                                    <span>Java</span>
+                                </div>
+
+                                <pre><code>Calculadora calculadora = new Calculadora();
+
+                                calculadora.setNombre("Calculadora principal");
+
+                                Calculadora calculadora2 = new Calculadora();
+
+                                calculadora2.setNombre("Calculadora secundaria");
+
+                                Calculadora referencia = calculadora;
+
+                                int numero1 = 10;
+                                int numero2 = 5;
+
+                                int suma = calculadora.realizarSuma(numero1, numero2);</code></pre>
+
+                            </div>
+
+                            <p>
+                                Hemos utilizado dos veces la palabra reservada
+                                new, por lo que hemos creado dos instancias
+                                diferentes de la clase Calculadora.
+                            </p>
+
+                            <p>
+                                Sin embargo, existen tres variables que
+                                contienen referencias a objetos.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/plugins/14-java-visualizer-objetos.png"
+                                    alt="Visualizacion de dos objetos y tres referencias">
+
+                                <figcaption>
+                                    Figura 58. Representacion de objetos
+                                    y referencias mediante Java Visualizer.
+                                </figcaption>
+
+                            </figure>
+
+                            <!-- DIAGRAMA DE REFERENCIAS -->
+
+                            <div class="diagrama-memoria">
+
+                                <div class="cabecera-memoria">
+
+                                    <span>MEMORIA DEL PROGRAMA</span>
+
+                                    <h3>Objetos y referencias</h3>
+
+                                </div>
+
+                                
+
+                                <div class="estadisticas-memoria">
+
+                                    <div>
+
+                                        <strong>3</strong>
+
+                                        <span>Variables de referencia</span>
+
+                                    </div>
+
+                                    <div>
+
+                                        <strong>2</strong>
+
+                                        <span>Objetos Calculadora</span>
+
+                                    </div>
+
+                                </div>
+
+                                <p class="pie-diagrama">
+
+                                    Representacion simplificada de las
+                                    referencias de nuestro programa.
+
+                                </p>
+
+                            </div>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <thead>
+
+                                        <tr>
+                                            <th>Variable</th>
+                                            <th>Objeto referenciado</th>
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td>calculadora</td>
+                                            <td>Calculadora principal</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>calculadora2</td>
+                                            <td>Calculadora secundaria</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>referencia</td>
+                                            <td>Calculadora principal</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Una referencia no es un nuevo objeto:</strong>
+
+                                <p>
+                                    La instruccion Calculadora referencia = calculadora
+                                    no crea una nueva instancia de la clase.
+                                </p>
+
+                                <p>
+                                    Ambas variables contienen una referencia
+                                    al mismo objeto. Por tanto, si modificamos
+                                    sus atributos utilizando una de las variables,
+                                    podremos observar esos cambios mediante la otra.
+                                </p>
+
+                            </div>
+
+                            <div class="resultado-correcto">
+
+                                <h3>Java Visualizer funciona correctamente</h3>
+
+                                <p>
+                                    Hemos comprobado que el plugin permite
+                                    representar graficamente las variables,
+                                    los objetos y las referencias durante
+                                    la depuracion de programas Java.
+                                </p>
+
+                            </div>
+
+                            <!-- 6.5 GESTION DE PLUGINS -->
+
+                            <h3 id="gestion-plugins" class="titulo-apartado">
+                                6.5. Gestion y actualizacion de plugins
+                            </h3>
+
+                            <p>
+                                IntelliJ IDEA proporciona herramientas para
+                                administrar las extensiones que tenemos
+                                instaladas en el entorno de desarrollo.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Plugins</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Installed</span>
+
+                            </div>
+
+                            <h3>Consultar los plugins instalados</h3>
+
+                            <p>
+                                Accedemos a la pestaña Installed para
+                                consultar las extensiones instaladas,
+                                sus versiones y su estado.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/plugins/07-plugins-instalados.png"
+                                    alt="Listado de plugins instalados">
+
+                                <figcaption>
+                                    Figura 59. Gestion de plugins instalados.
+                                </figcaption>
+
+                            </figure>
+
+                            <p>
+                                Las casillas marcadas indican que los
+                                plugins correspondientes estan habilitados.
+                            </p>
+
+                            <p>
+                                Si existe una actualizacion disponible,
+                                IntelliJ IDEA muestra el boton Update.
+                            </p>
+
+                            <h3>Actualizar un plugin</h3>
+
+                            <p>
+                                En nuestro ejemplo existe una actualizacion
+                                disponible para Python Community Edition.
+                            </p>
+
+                            <div class="panel-actualizacion">
+
+                                <div class="cabecera-plugin">
+
+                                    <div class="icono-plugin">🐍</div>
+
+                                    <div class="identidad-plugin">
+
+                                        <h3>Python Community Edition</h3>
+
+                                        <p>JetBrains</p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="comparacion-versiones">
+
+                                    <div class="version-anterior">
+
+                                        <span>Version instalada</span>
+
+                                        <strong>252.28539.97</strong>
+
+                                    </div>
+
+                                    <span class="flecha-version">→</span>
+
+                                    <div class="version-nueva">
+
+                                        <span>Version disponible</span>
+
+                                        <strong>252.28539.166</strong>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Descargar la actualizacion</h3>
+
+                                        <p>
+                                            Pulsamos Update para descargar
+                                            la nueva version del plugin.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/08-actualizar-plugin.png"
+                                                alt="Actualizacion pendiente de reinicio">
+
+                                            <figcaption>
+                                                Figura 60. Actualizacion de Python Community.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Una vez descargada la actualizacion,
+                                            IntelliJ IDEA muestra Restart IDE.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Reiniciar IntelliJ IDEA</h3>
+
+                                        <p>
+                                            Pulsamos Restart IDE para aplicar
+                                            los cambios realizados.
+                                        </p>
+
+                                        <figure class="captura captura-centrada">
+
+                                            <img src="img/plugins/08b-reiniciar-ide.png"
+                                                alt="Confirmacion de reinicio del IDE">
+
+                                            <figcaption>
+                                                Figura 61. Confirmacion del reinicio.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Seleccionamos Restart para reiniciar
+                                            el entorno de desarrollo.
+                                        </p>
+
+                                        <p>
+                                            Despues del reinicio podemos acceder
+                                            nuevamente a Installed y comprobar
+                                            la version del plugin.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Por que actualizar los plugins?</strong>
+
+                                <ul>
+
+                                    <li>Corregir errores de funcionamiento.</li>
+
+                                    <li>Incorporar nuevas funcionalidades.</li>
+
+                                    <li>Mejorar la seguridad.</li>
+
+                                    <li>Mejorar la compatibilidad con el IDE.</li>
+
+                                </ul>
+
+                            </div>
+
+                            <!-- 6.6 DESACTIVAR Y DESINSTALAR -->
+
+                            <h3 id="eliminar-plugins" class="titulo-apartado">
+                                6.6. Desactivar y desinstalar plugins
+                            </h3>
+
+                            <p>
+                                Cuando dejamos de utilizar una extension,
+                                podemos deshabilitarla temporalmente o
+                                eliminarla del entorno de desarrollo.
+                            </p>
+
+                            <div class="grid-informacion">
+
+                                <div class="tarjeta-info tarjeta-desactivar">
+
+                                    <span class="icono-info">⏸️</span>
+
+                                    <h3>Disable</h3>
+
+                                    <p>
+                                        Deshabilita las funcionalidades
+                                        del plugin, pero conserva su instalacion.
+                                    </p>
+
+                                    <span class="estado-conservar">
+
+                                        Permite volver a activarlo.
+
+                                    </span>
+
+                                </div>
+
+                                <div class="tarjeta-info tarjeta-desinstalar">
+
+                                    <span class="icono-info">🗑️</span>
+
+                                    <h3>Uninstall</h3>
+
+                                    <p>
+                                        Elimina el plugin del entorno
+                                        de desarrollo.
+                                    </p>
+
+                                    <span class="estado-eliminar">
+
+                                        Requiere instalarlo nuevamente.
+
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                            <h3>6.6.1. Desactivar un plugin</h3>
+
+                            <p>
+                                Para realizar esta demostracion utilizaremos
+                                Key Promoter X, que hemos instalado
+                                anteriormente.
+                            </p>
+
+                            <p>
+                                Accedemos a Installed y desmarcamos la
+                                casilla situada junto al plugin.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/plugins/09-desactivar-plugin.png"
+                                    alt="Key Promoter X desactivado">
+
+                                <figcaption>
+                                    Figura 62. Desactivacion de Key Promoter X.
+                                </figcaption>
+
+                            </figure>
+
+                            <p>
+                                Podemos comprobar que el plugin aparece
+                                deshabilitado y que se muestra el boton Enable.
+                            </p>
+
+                            <p>
+                                Aplicamos los cambios para desactivar
+                                sus funcionalidades.
+                            </p>
+
+                            <div class="nota">
+
+                                <strong>Volver a activar un plugin:</strong>
+
+                                <p>
+                                    Podemos marcar nuevamente su casilla
+                                    o pulsar Enable sin necesidad de
+                                    descargar el plugin otra vez.
+                                </p>
+
+                            </div>
+
+                            <h3>6.6.2. Desinstalar un plugin</h3>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Seleccionar Uninstall</h3>
+
+                                        <p>
+                                            Seleccionamos Key Promoter X
+                                            dentro de la pestaña Installed.
+                                        </p>
+
+                                        <p>
+                                            Abrimos su menu desplegable
+                                            y seleccionamos Uninstall.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/plugins/10-desinstalar-plugin.png"
+                                                alt="Opcion Uninstall de Key Promoter X">
+
+                                            <figcaption>
+                                                Figura 63. Opcion de desinstalacion.
+                                            </figcaption>
+
+                                        </figure>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Confirmar la desinstalacion</h3>
+
+                                        <p>
+                                            IntelliJ IDEA muestra una ventana
+                                            solicitando la confirmacion de
+                                            la desinstalacion.
+                                        </p>
+
+                                        <figure class="captura captura-centrada">
+
+                                            <img src="img/plugins/10b-confirmar-desinstalacion.png"
+                                                alt="Confirmacion de desinstalacion">
+
+                                            <figcaption>
+                                                Figura 64. Confirmacion de la operacion.
+                                            </figcaption>
+
+                                        </figure>
+
+                                        <p>
+                                            Pulsamos Yes y aplicamos los cambios
+                                            para completar la desinstalacion.
+                                        </p>
+
+                                        <p>
+                                            Si queremos volver a utilizar el
+                                            plugin, tendremos que instalarlo
+                                            nuevamente desde Marketplace.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <h3>Comparacion entre Disable y Uninstall</h3>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info tabla-plugins">
+
+                                    <thead>
+
+                                        <tr>
+                                            <th>Caracteristica</th>
+                                            <th>Disable</th>
+                                            <th>Uninstall</th>
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+
+                                            <td>Deshabilita las funciones</td>
+
+                                            <td class="estado-conservar">Si</td>
+
+                                            <td class="estado-conservar">Si</td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>Conserva el plugin instalado</td>
+
+                                            <td class="estado-conservar">Si</td>
+
+                                            <td class="estado-eliminar">No</td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>Permite volver a activarlo</td>
+
+                                            <td class="estado-conservar">Si</td>
+
+                                            <td class="estado-eliminar">No</td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>Necesita una nueva instalacion</td>
+
+                                            <td>No</td>
+
+                                            <td>Si</td>
+
+                                        </tr>
+
+                                        <tr>
+
+                                            <td>Puede requerir reinicio</td>
+
+                                            <td>Si</td>
+
+                                            <td>Si</td>
+
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="aviso-eliminacion">
+
+                                <h3>⚠️ Antes de eliminar un plugin</h3>
+
+                                <ul>
+
+                                    <li>
+                                        Comprueba que has seleccionado
+                                        la extension correcta.
+                                    </li>
+
+                                    <li>
+                                        Comprueba si otros plugins
+                                        dependen de ella.
+                                    </li>
+
+                                    <li>
+                                        Desactiva primero el plugin
+                                        si solo quieres dejar de utilizarlo
+                                        temporalmente.
+                                    </li>
+
+                                </ul>
+
+                                <p>
+                                    Algunos plugins integrados en el IDE
+                                    no pueden desinstalarse, aunque pueden
+                                    permitir su desactivacion.
+                                </p>
+
+                            </div>
+
+                            <!-- 6.7 RECOMENDACIONES -->
+
+                            <h3 id="plugins-recomendados" class="titulo-apartado">
+                                6.7. Plugins recomendados
+                            </h3>
+
+                            <p>
+                                Existen diferentes extensiones que pueden
+                                resultar utiles durante el aprendizaje
+                                de la programacion y el desarrollo de aplicaciones.
+                            </p>
+
+                            <div class="grid-plugins">
+
+                                <!-- KEY PROMOTER X -->
+
+                                <article class="tarjeta-plugin">
+
+                                    <div class="icono-plugin">⌨️</div>
+
+                                    <span class="tipo-plugin">Productividad</span>
+
+                                    <h3>Key Promoter X</h3>
+
+                                    <p>
+                                        Facilita el aprendizaje de los
+                                        atajos de teclado mientras
+                                        utilizamos IntelliJ IDEA.
+                                    </p>
+
+                                    <span class="plugin-probado">
+
+                                        ✓ Probado en el tutorial
+
+                                    </span>
+
+                                    <a href="https://plugins.jetbrains.com/plugin/9792-key-promoter-x"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="enlace-plugin">
+
+                                        Ver en Marketplace 
+
+                                    </a>
+
+                                </article>
+
+                                <!-- JAVA VISUALIZER -->
+
+                                <article class="tarjeta-plugin">
+
+                                    <div class="icono-plugin">🔗</div>
+
+                                    <span class="tipo-plugin">Depuracion</span>
+
+                                    <h3>Java Visualizer</h3>
+
+                                    <p>
+                                        Permite comprender visualmente
+                                        las variables, los objetos y
+                                        sus referencias en Java.
+                                    </p>
+
+                                    <span class="plugin-probado">
+
+                                        ✓ Probado en el tutorial
+
+                                    </span>
+
+                                    <a href="https://plugins.jetbrains.com/search?search=Java%20Visualizer"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="enlace-plugin">
+
+                                        Buscar en Marketplace 
+
+                                    </a>
+
+                                </article>
+
+                                <!-- ATOM MATERIAL ICONS -->
+
+                                <article class="tarjeta-plugin">
+
+                                    <div class="icono-plugin">📂</div>
+
+                                    <span class="tipo-plugin">Personalizacion</span>
+
+                                    <h3>Atom Material Icons</h3>
+
+                                    <p>
+                                        Personaliza los iconos de archivos
+                                        y carpetas para facilitar su
+                                        identificacion dentro del proyecto.
+                                    </p>
+
+                                    <a href="https://plugins.jetbrains.com/plugin/10044-atom-material-icons"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="enlace-plugin">
+
+                                        Ver en Marketplace 
+
+                                    </a>
+
+                                </article>
+
+                                <!-- RAINBOW BRACKETS -->
+
+                                <article class="tarjeta-plugin">
+
+                                    <div class="icono-plugin">🌈</div>
+
+                                    <span class="tipo-plugin">Legibilidad</span>
+
+                                    <h3>Rainbow Brackets</h3>
+
+                                    <p>
+                                        Utiliza diferentes colores para
+                                        identificar parejas de llaves,
+                                        parentesis y otros delimitadores.
+                                    </p>
+
+                                    <a href="https://plugins.jetbrains.com/plugin/10080-rainbow-brackets"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="enlace-plugin">
+
+                                        Ver en Marketplace 
+
+                                    </a>
+
+                                </article>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Recomendaciones de instalacion:</strong>
+
+                                <ul>
+
+                                    <li>
+                                        Instala solamente los plugins
+                                        que realmente necesites.
+                                    </li>
+
+                                    <li>
+                                        Comprueba su compatibilidad con
+                                        tu version de IntelliJ IDEA.
+                                    </li>
+
+                                    <li>
+                                        Consulta las opiniones y el
+                                        desarrollador antes de instalarlos.
+                                    </li>
+
+                                    <li>
+                                        Comprueba si disponen de funciones
+                                        gratuitas o requieren una licencia.
+                                    </li>
+
+                                    <li>
+                                        Mantiene actualizadas las extensiones
+                                        que utilices habitualmente.
+                                    </li>
+
+                                </ul>
+
+                                <p>
+                                    Las versiones, valoraciones y descargas
+                                    mostradas en este capitulo corresponden
+                                    al momento en el que se realizaron
+                                    las demostraciones.
+                                </p>
+
+                            </div>
+
+                            <!-- 6.8 FUENTES -->
+
+                            <h3 class="titulo-apartado">
+                                6.8. Fuentes de informacion
+                            </h3>
+
+                            <ul class="fuentes">
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/managing-plugins.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Documentacion oficial de gestion de plugins
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://plugins.jetbrains.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        JetBrains Marketplace
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://plugins.jetbrains.com/plugin/9792-key-promoter-x"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Key Promoter X
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://plugins.jetbrains.com/search?search=Java%20Visualizer"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Java Visualizer en Marketplace
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://fa20.datastructur.es/materials/guides/plugin.html#java-visualizer"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Guia de utilizacion de Java Visualizer
+
+                                    </a>
+
+                                </li>
+
+                            </ul>
+
+                            <!-- RESUMEN -->
+
+                            <div class="resultado-correcto">
+
+                                <h3>Instalacion y gestion de plugins completada</h3>
+
+                                <p>
+                                    Durante este capitulo hemos aprendido
+                                    a ampliar y administrar las funcionalidades
+                                    de IntelliJ IDEA mediante plugins.
+                                </p>
+
+
+                                <p>
+                                    En el siguiente capitulo aprenderemos
+                                    a configurar y personalizar IntelliJ IDEA
+                                    segun nuestras necesidades.
+                                </p>
+
+                            </div>
 
                         <div class="navegacion-capitulo">
                             <a href="#herramientas" class="boton secundario">Anterior</a>
                             <a href="#configuracion" class="boton principal">Siguiente</a>
                         </div>
 
-                      </section>
+                    </section>
 
-                      <!-- CAPITULO 07 -->
-                        <section id="configuracion" class="capitulo">
+                    <!-- CAPITULO 07 -->
+                    <section id="configuracion" class="capitulo">
 
                             <span class="etiqueta">CAPITULO 07</span>
                             <H2>Configuracion y personalizacion</H2>

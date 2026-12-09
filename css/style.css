@@ -2016,3 +2016,557 @@ kbd {
     }
 
 }
+
+
+/* =========================================
+   CAPITULO 6 - INSTALACION DE PLUGINS
+   ========================================= */
+
+/* NAVEGACION INTERNA */
+
+#plugins .titulo-apartado {
+    scroll-margin-top: 100px;
+}
+
+/* CAPTURAS */
+
+#plugins .captura img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+/* RUTAS DE CONFIGURACION */
+
+.ruta-configuracion {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin: 25px 0;
+}
+
+.ruta-configuracion span {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--texto-secundario);
+}
+
+.ruta-configuracion .separador-ruta {
+    color: #777b85;
+    font-size: 20px;
+}
+
+.ruta-configuracion .ruta-activa {
+    color: #c4b5fd;
+    background-color: rgba(139, 92, 246, 0.15);
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* FICHAS DE PLUGINS */
+
+.ficha-plugin {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 30px 0;
+}
+
+.cabecera-plugin {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.icono-plugin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    background-color: rgba(139, 92, 246, 0.15);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 12px;
+    font-size: 32px;
+}
+
+.identidad-plugin {
+    flex: 1;
+    min-width: 0;
+}
+
+.identidad-plugin h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.identidad-plugin p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--texto-secundario);
+}
+
+.datos-plugin {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--texto-secundario);
+}
+
+.datos-plugin .valoracion-plugin {
+    color: #fcd34d;
+    font-weight: bold;
+}
+
+.version-plugin {
+    background-color: #303444;
+    color: #d1d5db;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+}
+
+/* CATEGORIAS */
+
+.categorias-plugin {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.categorias-plugin span {
+    background-color: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    color: #c4b5fd;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* ENLACES */
+
+.enlace-plugin {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    color: #a78bfa;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.enlace-plugin:hover {
+    color: #ddd6fe;
+    text-decoration: underline;
+}
+
+/* FUNCIONAMIENTO DE KEY PROMOTER X */
+
+.flujo-plugin {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.elemento-plugin {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    padding: 20px 12px;
+    min-width: 0;
+}
+
+.elemento-plugin > span {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.elemento-plugin strong {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.elemento-plugin small {
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.flecha-plugin {
+    color: #a78bfa;
+    font-size: 24px;
+}
+
+/* =========================================
+   DIAGRAMA DE MEMORIA JAVA
+   ========================================= */
+
+.diagrama-memoria {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 30px 0;
+}
+
+.cabecera-memoria {
+    margin-bottom: 20px;
+}
+
+.cabecera-memoria > span {
+    color: #a78bfa;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cabecera-memoria h3 {
+    margin: 12px 0 0;
+    font-size: 22px;
+}
+
+.contenedor-memoria {
+    background-color: #181a20;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.svg-memoria {
+    display: block;
+    width: 100%;
+    min-width: 540px;
+    height: auto;
+}
+
+.titulo-svg-memoria {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    fill: #c4b5fd;
+}
+
+.texto-svg-memoria {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    fill: #d1d5db;
+}
+
+.valor-svg-memoria {
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    fill: #86efac;
+}
+
+/* ESTADISTICAS DE MEMORIA */
+
+.estadisticas-memoria {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.estadisticas-memoria > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #242036;
+    border: 1px solid rgba(139, 92, 246, 0.25);
+    border-radius: 8px;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.estadisticas-memoria strong {
+    color: #c4b5fd;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.estadisticas-memoria span {
+    font-size: 12px;
+    color: var(--texto-secundario);
+}
+
+.pie-diagrama {
+    font-size: 12px !important;
+    color: var(--texto-secundario);
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+/* =========================================
+   ACTUALIZACION DE PLUGINS
+   ========================================= */
+
+.panel-actualizacion {
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.comparacion-versiones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid var(--borde);
+}
+
+.version-anterior,
+.version-nueva {
+    flex: 1;
+    min-width: 0;
+    background-color: #181a20;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 20px 12px;
+    text-align: center;
+}
+
+.version-anterior span,
+.version-nueva span {
+    display: block;
+    color: var(--texto-secundario);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.version-anterior strong,
+.version-nueva strong {
+    font-family: Consolas, monospace;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.version-anterior strong {
+    color: #d1d5db;
+}
+
+.version-nueva {
+    border-color: #38694a;
+}
+
+.version-nueva strong {
+    color: #86efac;
+}
+
+.flecha-version {
+    color: #a78bfa;
+    font-size: 25px;
+}
+
+/* DESACTIVAR Y DESINSTALAR */
+
+.tarjeta-desactivar {
+    border-top: 3px solid #f59e0b;
+}
+
+.tarjeta-desinstalar {
+    border-top: 3px solid #ef4444;
+}
+
+.tarjeta-desactivar h3 {
+    color: #fcd34d;
+}
+
+.tarjeta-desinstalar h3 {
+    color: #fca5a5;
+}
+
+.tabla-plugins th {
+    width: auto;
+}
+
+/* =========================================
+   PLUGINS RECOMENDADOS
+   ========================================= */
+
+.grid-plugins {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.tarjeta-plugin {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    min-width: 0;
+    background-color: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 25px;
+    transition: transform 0.2s,
+                border-color 0.2s,
+                box-shadow 0.2s;
+}
+
+.tarjeta-plugin:hover {
+    border-color: var(--morado);
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(139, 92, 246, 0.12);
+}
+
+.tarjeta-plugin .icono-plugin {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.tipo-plugin {
+    color: #a78bfa;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tarjeta-plugin h3 {
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.tarjeta-plugin p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin: 0 0 20px;
+}
+
+.plugin-probado {
+    color: #86efac;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.tarjeta-plugin .enlace-plugin {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+/* ESTADOS DE LAS TABLAS */
+
+#plugins .estado-conservar {
+    color: #86efac;
+    font-weight: bold;
+}
+
+#plugins .estado-eliminar {
+    color: #fca5a5;
+    font-weight: bold;
+}
+
+/* =========================================
+   DISENO RESPONSIVE
+   ========================================= */
+
+@media (max-width: 850px) {
+
+    .flujo-plugin {
+        flex-direction: column;
+    }
+
+    .elemento-plugin {
+        width: 100%;
+    }
+
+    .flecha-plugin {
+        transform: rotate(90deg);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .grid-plugins {
+        grid-template-columns: 1fr;
+    }
+
+    .ficha-plugin,
+    .tarjeta-plugin,
+    .panel-actualizacion,
+    .diagrama-memoria {
+        padding: 18px;
+    }
+
+    .cabecera-plugin {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .icono-plugin {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .identidad-plugin h3 {
+        font-size: 18px;
+    }
+
+    .datos-plugin {
+        gap: 8px;
+    }
+
+    .ruta-configuracion {
+        gap: 8px;
+        padding: 15px;
+    }
+
+    .ruta-configuracion span {
+        font-size: 11px;
+    }
+
+    .comparacion-versiones {
+        flex-direction: column;
+    }
+
+    .version-anterior,
+    .version-nueva {
+        width: 100%;
+    }
+
+    .flecha-version {
+        transform: rotate(90deg);
+    }
+
+    .contenedor-memoria {
+        padding: 10px;
+    }
+
+    .estadisticas-memoria strong {
+        font-size: 28px;
+    }
+
+}
