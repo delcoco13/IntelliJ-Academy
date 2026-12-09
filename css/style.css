@@ -201,11 +201,11 @@ nav a:hover {
     color: var(--texto-secundario);
 }
 
-.grid-capitulos {
+/*.grid-capitulos {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
-}
+}*/
 
 .tarjeta {
     background-color: var(--panel);
@@ -1955,6 +1955,8 @@ kbd {
     margin-top: 20px;
     font-family: inherit;
     cursor: pointer;
+    background-color: var(--fondo);
+    color: var(--texto);
 }
 
 .pie-simulador {
@@ -3063,6 +3065,113 @@ kbd {
     .botones-final-tutorial .boton {
         width: 100%;
         text-align: center;
+    }
+
+}
+
+/* DISTRIBUCION FINAL DE LOS CAPITULOS */
+
+#capitulos .grid-capitulos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#capitulos .grid-capitulos > .tarjeta {
+    flex: none;
+    width: calc(25% - 15px);
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    #capitulos .grid-capitulos > .tarjeta {
+        width: calc(50% - 10px);
+    }
+
+}
+
+/* MOVILES */
+
+@media (max-width: 600px) {
+
+    #capitulos .grid-capitulos > .tarjeta {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   BOTON FLOTANTE PARA VOLVER ARRIBA
+   ========================================= */
+
+.volver-arriba {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--morado);
+    color: white;
+    border: none;
+    border-radius: 50%;
+
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: opacity 0.25s,
+            visibility 0.25s,
+            transform 0.25s,
+            background-color 0.25s;
+    z-index: 1000;
+}
+
+/* BOTON VISIBLE */
+
+.volver-arriba.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* EFECTO HOVER */
+
+.volver-arriba:hover {
+    background-color: #7544dc;
+    transform: translateY(-4px);
+}
+
+.volver-arriba:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+/* ADAPTACION A MOVILES */
+
+@media (max-width: 650px) {
+
+    .volver-arriba {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
     }
 
 }

@@ -772,3 +772,79 @@ document.addEventListener("DOMContentLoaded", function () {
     actualizarSimulador();
 
 });
+
+
+/* =========================================
+   BOTON FLOTANTE PARA VOLVER ARRIBA
+   ========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const boton = document.getElementById("volver-arriba");
+    const footer = document.querySelector("footer");
+
+    if (!boton) {
+        return;
+    }
+
+    // Mostrar, ocultar y posicionar el boton
+
+    function actualizarBoton() {
+
+        if (window.scrollY > 400) {
+
+            boton.classList.add("visible");
+
+        } else {
+
+            boton.classList.remove("visible");
+
+        }
+
+        // Margen inferior segun el tamaño de pantalla
+
+        const margen = window.innerWidth <= 650 ? 20 : 30;
+
+        // Evitar que el boton invada el footer
+
+        if (footer) {
+
+            const posicionFooter =
+                footer.getBoundingClientRect().top;
+
+            const espacioFooter =
+                window.innerHeight - posicionFooter;
+
+            boton.style.bottom =
+                Math.max(margen, espacioFooter + margen) + "px";
+
+        } else {
+
+            boton.style.bottom = margen + "px";
+
+        }
+
+    }
+
+    // Detectar el desplazamiento de la pagina
+
+    window.addEventListener("scroll", actualizarBoton);
+
+    // Detectar cambios en el tamaño de la ventana
+
+    window.addEventListener("resize", actualizarBoton);
+
+    // Volver al principio de la pagina
+
+    boton.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+    actualizarBoton();
+
+});
