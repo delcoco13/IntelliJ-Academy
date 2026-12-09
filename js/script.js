@@ -1,112 +1,130 @@
 
+/* =========================================
+   NAVEGACION PRINCIPAL DEL TUTORIAL
+   ========================================= */
+
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Seleccionamos todos los capítulos del tutorial
+    // Seleccionar todos los capitulos y la pantalla final
     const capitulos = document.querySelectorAll(".capitulo");
 
-    // Seleccionamos los enlaces del menú lateral
+    // Seleccionar los enlaces del menu lateral
     const enlacesMenu = document.querySelectorAll(
         ".menu-lateral nav a"
     );
 
-    // Función para mostrar un capítulo
-    function mostrarCapitulo(id) {
+    // Funcion para comprobar si existe un capitulo
+    function existeCapitulo(id) {
 
-        // Comprobamos que el capítulo existe
-        const capituloSeleccionado = document.getElementById(id);
+        const capitulo = document.getElementById(id);
 
-        if (!capituloSeleccionado ||
-            !capituloSeleccionado.classList.contains("capitulo")) {
+        return capitulo &&
+            capitulo.classList.contains("capitulo");
+
+    }
+
+    // Funcion para mostrar un capitulo
+    function mostrarCapitulo(id, actualizarHistorial = true) {
+
+        if (!existeCapitulo(id)) {
             return;
         }
 
-        // Ocultamos todos los capítulos
+        const capituloSeleccionado = document.getElementById(id);
+
+        // Ocultar todos los capitulos
         capitulos.forEach(function (capitulo) {
+
             capitulo.style.display = "none";
+
         });
 
-        // Mostramos solamente el seleccionado
+        // Mostrar solamente el seleccionado
         capituloSeleccionado.style.display = "block";
 
-        // Quitamos el estilo activo de todos los enlaces
+        // Actualizar el menu lateral
         enlacesMenu.forEach(function (enlace) {
+
             enlace.classList.remove("activo");
             enlace.removeAttribute("aria-current");
-        });
-
-        // Marcamos como activo el enlace correspondiente
-        enlacesMenu.forEach(function (enlace) {
 
             if (enlace.getAttribute("href") === "#" + id) {
+
                 enlace.classList.add("activo");
                 enlace.setAttribute("aria-current", "location");
+
             }
 
         });
 
-        // Actualizamos la dirección del navegador
-        history.replaceState(null, "", "#" + id);
+        // Actualizar la direccion del navegador
+        if (actualizarHistorial &&
+            window.location.hash !== "#" + id) {
 
-        // Volvemos al principio de la página
+            history.pushState(null, "", "#" + id);
+
+        }
+
+        // Volver al principio de la pagina
         window.scrollTo(0, 0);
+
     }
 
-    // Cuando se pulsa un enlace del menú
-    enlacesMenu.forEach(function (enlace) {
+    // Seleccionar todos los enlaces de navegacion
+    const enlacesNavegacion = document.querySelectorAll(
+        ".menu-lateral nav a[href^='#'], " +
+        ".navegacion-capitulo a[href^='#'], " +
+        ".botones-final-tutorial a[href^='#']"
+    );
+
+    // Detectar los clics sobre los enlaces
+    enlacesNavegacion.forEach(function (enlace) {
 
         enlace.addEventListener("click", function (evento) {
 
-            evento.preventDefault();
-
-            // Obtenemos el ID del capítulo
             const id = enlace.getAttribute("href").substring(1);
 
-            mostrarCapitulo(id);
+            if (existeCapitulo(id)) {
+
+                evento.preventDefault();
+
+                mostrarCapitulo(id);
+
+            }
 
         });
 
     });
 
-    // Cuando se pulsa Anterior o Siguiente
-    const botonesNavegacion = document.querySelectorAll(
-        ".navegacion-capitulo a[href^='#']"
-    );
-
-    botonesNavegacion.forEach(function (boton) {
-
-        boton.addEventListener("click", function (evento) {
-
-            evento.preventDefault();
-
-            const id = boton.getAttribute("href").substring(1);
-
-            mostrarCapitulo(id);
-
-        });
-
-    });
-
-    // Mostramos el capítulo indicado en la URL
-    // o el primero si no se ha seleccionado ninguno
+    // Mostrar el capitulo indicado en la URL
     const idInicial = window.location.hash.substring(1);
 
-    if (idInicial &&
-        document.getElementById(idInicial)?.classList.contains("capitulo")) {
-        mostrarCapitulo(idInicial);
+    if (existeCapitulo(idInicial)) {
+
+        mostrarCapitulo(idInicial, false);
+
     } else {
-        mostrarCapitulo("introduccion");
+
+        history.replaceState(null, "", "#introduccion");
+
+        mostrarCapitulo("introduccion", false);
+
     }
 
-    // Permitimos navegar con atrás y adelante del navegador
+    // Navegacion mediante atras y adelante del navegador
     window.addEventListener("popstate", function () {
 
         const id = window.location.hash.substring(1);
 
-        mostrarCapitulo(
-            document.getElementById(id)?.classList.contains("capitulo")
-                ? id
-                : "introduccion"
-        );
+        if (existeCapitulo(id)) {
+
+            mostrarCapitulo(id, false);
+
+        } else {
+
+            mostrarCapitulo("introduccion", false);
+
+        }
 
     });
 
@@ -754,5 +772,3 @@ document.addEventListener("DOMContentLoaded", function () {
     actualizarSimulador();
 
 });
-
-

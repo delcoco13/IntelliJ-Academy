@@ -38,7 +38,6 @@
                     <a href="#herramientas">05. Herramientas</a>
                     <a href="#plugins">06. Plugins</a>
                     <a href="#configuracion">07. Configuracion</a>
-                    <a href="#practica">08. Practica final</a>
                 </nav>
              </aside>
 
@@ -7305,54 +7304,1133 @@
                     <section id="configuracion" class="capitulo">
 
                             <span class="etiqueta">CAPITULO 07</span>
-                            <H2>Configuracion y personalizacion</H2>
+
+                            <h2>Configuracion y personalizacion</h2>
 
                             <p>
-                                Aprenderemos a adaptar IntelliJ IDEA
-                                a nuestras preferencias.
+                                IntelliJ IDEA permite adaptar el entorno de desarrollo
+                                a las necesidades de cada programador.
                             </p>
 
-                            <H3>Contenido</H3>
-                            <ul>
-                                <li>Cambiar la apariencia.</li>
-                                <li>Configurar atajos.</li>
-                                <li>Automatizar tareas sencillas.</li>
-                                <li>Gestionar actualizaciones.</li>
-                                <li>Generar archivos JAR.</li>
+                            <p>
+                                En este ultimo capitulo aprenderemos a personalizar
+                                el IDE, automatizar tareas, gestionar actualizaciones
+                                y generar programas ejecutables.
+                            </p>
+
+                            <!-- MENU DE NAVEGACION INTERNA -->
+
+                            <div class="grid-operaciones">
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="apariencia">
+
+                                    <span class="numero-operacion">7.1</span>
+                                    <span class="icono-operacion">🎨</span>
+
+                                    <h3>Apariencia</h3>
+
+                                    <p>Personaliza el aspecto del IDE.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="atajos-teclado">
+
+                                    <span class="numero-operacion">7.2</span>
+                                    <span class="icono-operacion">⌨️</span>
+
+                                    <h3>Atajos de teclado</h3>
+
+                                    <p>Configura tus combinaciones de teclas.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="live-templates">
+
+                                    <span class="numero-operacion">7.3</span>
+                                    <span class="icono-operacion">⚡</span>
+
+                                    <h3>Live Templates</h3>
+
+                                    <p>Automatiza la escritura de codigo.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="actualizaciones-ide">
+
+                                    <span class="numero-operacion">7.4</span>
+                                    <span class="icono-operacion">🔄</span>
+
+                                    <h3>Actualizaciones</h3>
+
+                                    <p>Gestiona las actualizaciones del entorno.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="generar-jar">
+
+                                    <span class="numero-operacion">7.5</span>
+                                    <span class="icono-operacion">📦</span>
+
+                                    <h3>Archivos JAR</h3>
+
+                                    <p>Genera programas ejecutables.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                                <button type="button" class="tarjeta-operacion"
+                                        data-destino="fuentes-configuracion">
+
+                                    <span class="numero-operacion">7.6</span>
+                                    <span class="icono-operacion">📚</span>
+
+                                    <h3>Fuentes de informacion</h3>
+
+                                    <p>Consulta la documentacion oficial.</p>
+
+                                    <span class="enlace-operacion">Ver apartado</span>
+
+                                </button>
+
+                            </div>
+
+                            <!-- 7.1 APARIENCIA -->
+
+                            <h3 id="apariencia" class="titulo-apartado">
+                                7.1. Personalizar la apariencia
+                            </h3>
+
+                            <p>
+                                IntelliJ IDEA permite modificar diferentes aspectos
+                                visuales del entorno, como el tema, los colores,
+                                la fuente y el tamaño de los elementos.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Appearance &amp; Behavior</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Appearance</span>
+
+                            </div>
+
+                            <p>
+                                Dentro del apartado Appearance encontramos
+                                el selector Theme, que permite elegir
+                                diferentes temas para la interfaz.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/01-configuracion-apariencia.png"
+                                    alt="Selector de temas de IntelliJ IDEA">
+
+                                <figcaption>
+                                    Figura 65. Configuracion de la apariencia del IDE.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Dark</th>
+                                            <td>Tema oscuro estandar.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Light</th>
+                                            <td>Tema claro.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Light with Light Header</th>
+                                            <td>Tema claro con cabecera clara.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>High Contrast</th>
+                                            <td>Tema de alto contraste.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Darcula</th>
+                                            <td>Tema oscuro clasico de JetBrains.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Islands Dark / Light</th>
+                                            <td>Temas con un diseño visual diferente.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <h3>Cambiar el tema del entorno</h3>
+
+                            <p>
+                                Para realizar la demostracion seleccionamos
+                                el tema Light y aplicamos los cambios.
+                            </p>
+
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/02-tema-claro.png"
+                                    alt="IntelliJ IDEA con el tema claro aplicado">
+
+                                <figcaption>
+                                    Figura 66. Resultado del cambio al tema claro.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="nota">
+
+                                <strong>Personalizacion del entorno:</strong>
+
+                                <p>
+                                    Cambiar la apariencia del IDE no modifica
+                                    el codigo fuente ni el funcionamiento
+                                    de los programas.
+                                </p>
+
+                                <p>
+                                    La opcion Sync with OS permite sincronizar
+                                    el tema del IDE con el del sistema operativo.
+                                </p>
+
+                            </div>
+
+                            <!-- 7.2 ATAJOS DE TECLADO -->
+
+                            <h3 id="atajos-teclado" class="titulo-apartado">
+                                7.2. Configurar atajos de teclado
+                            </h3>
+
+                            <p>
+                                El apartado Keymap permite consultar, modificar
+                                y asignar atajos de teclado a las diferentes
+                                acciones de IntelliJ IDEA.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Keymap</span>
+
+                            </div>
+
+                            <p>
+                                En nuestro ejemplo utilizamos un mapa de teclado
+                                personalizado llamado VSCode copy, basado
+                                en los atajos de Visual Studio Code.
+                            </p>
+
+                            <p>
+                                Buscamos la accion Run y pulsamos sobre ella
+                                con el boton derecho del raton.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/03-configuracion-atajos.png"
+                                    alt="Configuracion de atajos de teclado">
+
+                                <figcaption>
+                                    Figura 67. Personalizacion de atajos mediante Keymap.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Add Keyboard Shortcut</th>
+                                            <td>Añade un atajo de teclado.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Add Mouse Shortcut</th>
+                                            <td>Asigna una accion del raton.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Add Abbreviation</th>
+                                            <td>Asocia una abreviatura a la accion.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Remove Ctrl+F5</th>
+                                            <td>Elimina el atajo asignado.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="atajo-herramienta">
+
+                                <span>Atajo actual para ejecutar el programa</span>
+
+                                <div>
+
+                                    <kbd>Ctrl</kbd> + <kbd>F5</kbd>
+
+                                </div>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Mapas de teclado:</strong>
+
+                                <p>
+                                    Los atajos pueden variar dependiendo
+                                    del mapa de teclado seleccionado.
+                                </p>
+
+                                <p>
+                                    Antes de asignar una combinacion nueva,
+                                    debemos comprobar que no entra en conflicto
+                                    con otra accion existente.
+                                </p>
+
+                            </div>
+
+                            <!-- 7.3 LIVE TEMPLATES -->
+
+                            <h3 id="live-templates" class="titulo-apartado">
+                                7.3. Automatizar tareas con Live Templates
+                            </h3>
+
+                            <p>
+                                Las Live Templates son plantillas que permiten
+                                generar automaticamente fragmentos de codigo
+                                utilizando pequeñas abreviaturas.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Editor</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Live Templates</span>
+
+                            </div>
+
+                            <p>
+                                Dentro del grupo Java seleccionamos
+                                la plantilla sout.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/04-live-templates.png"
+                                    alt="Configuracion de la plantilla sout">
+
+                                <figcaption>
+                                    Figura 68. Configuracion de Live Templates.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Abbreviation</th>
+                                            <td>Abreviatura utilizada: sout.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Template text</th>
+                                            <td>Codigo que se genera automaticamente.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>$END$</th>
+                                            <td>Posicion final del cursor.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Expand with</th>
+                                            <td>Tecla utilizada para expandir la plantilla.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <h3>Comprobar el funcionamiento de sout</h3>
+
+                            <p>
+                                Regresamos a Main.java y comenzamos a escribir
+                                la abreviatura sout dentro del metodo main.
+                            </p>
+
+                            <figure class="captura captura-centrada">
+
+                                <img src="img/configuracion/04b-sugerencia-template.png"
+                                    alt="Sugerencia de la plantilla sout">
+
+                                <figcaption>
+                                    Figura 69. Sugerencia automatica de una plantilla.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="flujo-template">
+
+                                <div class="panel-template">
+
+                                    <span>Abreviatura</span>
+
+                                    <code>sout</code>
+
+                                </div>
+
+                                <div class="expansion-template">
+
+                                    <kbd>Tab</kbd>
+
+                                    <span>→</span>
+
+                                </div>
+
+                                <div class="panel-template">
+
+                                    <span>Codigo generado</span>
+
+                                    <code>System.out.println();</code>
+
+                                </div>
+
+                            </div>
+
+                            <p>
+                                Pulsamos Tab para expandir la plantilla
+                                y escribimos un mensaje dentro de los parentesis.
+                            </p>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/05-resultado-template.png"
+                                    alt="Instruccion generada mediante Live Templates">
+
+                                <figcaption>
+                                    Figura 70. Resultado de la generacion automatica.
+                                </figcaption>
+
+                            </figure>
+
+                            <h3>Otras plantillas utiles</h3>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <thead>
+
+                                        <tr>
+                                            <th>Plantilla</th>
+                                            <th>Funcion</th>
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td><code>sout</code></td>
+                                            <td>Genera System.out.println().</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td><code>main</code></td>
+                                            <td>Genera el metodo main.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td><code>fori</code></td>
+                                            <td>Genera un bucle for con contador.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td><code>souf</code></td>
+                                            <td>Genera System.out.printf().</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Ventajas de Live Templates:</strong>
+
+                                <p>
+                                    Permiten reducir el tiempo dedicado
+                                    a escribir instrucciones repetitivas,
+                                    mantener un estilo uniforme y automatizar
+                                    parte del proceso de escritura de codigo.
+                                </p>
+
+                                <p>
+                                    Tambien podemos crear nuestras propias
+                                    plantillas desde este apartado.
+                                </p>
+
+                            </div>
+
+                            <!-- 7.4 ACTUALIZACIONES -->
+
+                            <h3 id="actualizaciones-ide" class="titulo-apartado">
+                                7.4. Configurar las actualizaciones del IDE
+                            </h3>
+
+                            <p>
+                                IntelliJ IDEA permite configurar la busqueda
+                                de actualizaciones del entorno de desarrollo,
+                                los plugins y el JDK.
+                            </p>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Appearance &amp; Behavior</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>System Settings</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Updates</span>
+
+                            </div>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/06-configuracion-actualizaciones.png"
+                                    alt="Configuracion de actualizaciones de IntelliJ IDEA">
+
+                                <figcaption>
+                                    Figura 71. Configuracion de las actualizaciones.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="panel-version-ide">
+
+                                <span>VERSION UTILIZADA EN EL TUTORIAL</span>
+
+                                <strong>2025.2.6.5</strong>
+
+                                <p>IntelliJ IDEA Community Edition</p>
+
+                            </div>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <thead>
+
+                                        <tr>
+                                            <th>Opcion</th>
+                                            <th>Funcion</th>
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody>
+
+                                        <tr>
+                                            <td>Check IDE updates</td>
+                                            <td>Busca actualizaciones del IDE.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Stable Releases</td>
+                                            <td>Busca versiones estables.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Check for plugin updates</td>
+                                            <td>Busca actualizaciones de plugins.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Update plugins automatically</td>
+                                            <td>Actualiza los plugins automaticamente.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Check for Updates</td>
+                                            <td>Comprueba las actualizaciones manualmente.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Show What's New</td>
+                                            <td>Muestra las novedades del IDE.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Check for JDK updates</td>
+                                            <td>Busca actualizaciones del JDK.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <!-- 7.5 GENERAR EJECUTABLES -->
+
+                            <h3 id="generar-jar" class="titulo-apartado">
+                                7.5. Generar ejecutables JAR
+                            </h3>
+
+                            <p>
+                                Un archivo JAR (Java Archive) permite empaquetar
+                                las clases compiladas y otros recursos de
+                                una aplicacion Java.
+                            </p>
+
+                            <p>
+                                Cuando contiene una clase principal correctamente
+                                configurada, podemos ejecutarlo utilizando Java
+                                sin necesidad de abrir IntelliJ IDEA.
+                            </p>
+
+                            <div class="flujo-jar">
+
+                                <div class="fase-jar">
+
+                                    <span>📄</span>
+
+                                    <strong>Codigo fuente</strong>
+
+                                    <small>Archivos .java</small>
+
+                                </div>
+
+                                <span class="flecha-jar">→</span>
+
+                                <div class="fase-jar">
+
+                                    <span>⚙️</span>
+
+                                    <strong>Compilacion</strong>
+
+                                    <small>Archivos .class</small>
+
+                                </div>
+
+                                <span class="flecha-jar">→</span>
+
+                                <div class="fase-jar">
+
+                                    <span>📦</span>
+
+                                    <strong>Empaquetado</strong>
+
+                                    <small>Archivo .jar</small>
+
+                                </div>
+
+                                <span class="flecha-jar">→</span>
+
+                                <div class="fase-jar">
+
+                                    <span>▶️</span>
+
+                                    <strong>Ejecucion</strong>
+
+                                    <small>Java</small>
+
+                                </div>
+
+                            </div>
+
+                            <p>
+                                Para realizar la demostracion reutilizaremos
+                                nuestra calculadora del proyecto GestionProyectos.
+                            </p>
+
+                            <h3>7.5.1. Crear y configurar el artefacto</h3>
+
+                            <div class="ruta-configuracion">
+
+                                <span>File</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span>Project Structure</span>
+                                <span class="separador-ruta">›</span>
+
+                                <span class="ruta-activa">Artifacts</span>
+
+                            </div>
+
+                            <div class="lista-pasos">
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">1</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Crear el artefacto</h3>
+
+                                        <p>
+                                            Pulsamos el boton + y seleccionamos
+                                            JAR - From modules with dependencies.
+                                        </p>
+
+                                        <figure class="captura">
+
+                                            <img src="img/configuracion/07-crear-artefacto.png"
+                                                alt="Creacion de un artefacto JAR">
+
+                                            <figcaption>
+                                                Figura 72. Creacion del artefacto.
+                                            </figcaption>
+
+                                        </figure>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="paso-instalacion">
+
+                                    <div class="numero-paso">2</div>
+
+                                    <div class="contenido-paso">
+
+                                        <h3>Configurar la clase principal</h3>
+
+                                        <p>
+                                            Seleccionamos el modulo GestionProyectos
+                                            y la clase Main como punto de entrada
+                                            de la aplicacion.
+                                        </p>
+
+                                        <figure class="captura captura-centrada">
+
+                                            <img src="img/configuracion/08-configuracion-jar.png"
+                                                alt="Configuracion del modulo y clase principal">
+
+                                            <figcaption>
+                                                Figura 73. Configuracion del archivo JAR.
+                                            </figcaption>
+
+                                        </figure>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <div class="tabla-contenedor">
+
+                                <table class="tabla-info">
+
+                                    <tbody>
+
+                                        <tr>
+                                            <th>Module</th>
+                                            <td>GestionProyectos.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Main Class</th>
+                                            <td>Main.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Extract to the target JAR</th>
+                                            <td>Incluye las dependencias dentro del JAR.</td>
+                                        </tr>
+
+                                        <tr>
+                                            <th>Include tests</th>
+                                            <td>Desactivado.</td>
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                            <p>
+                                IntelliJ IDEA utiliza el archivo MANIFEST.MF
+                                para indicar la clase principal del programa.
+                            </p>
+
+                            <h3>7.5.2. Compilar y generar el JAR</h3>
+
+                            <p>
+                                Aplicamos los cambios y regresamos al editor.
+                                Accedemos al menu Build y seleccionamos
+                                Build Artifacts.
+                            </p>
+
+                            <figure class="captura captura-centrada">
+
+                                <img src="img/configuracion/09-generar-jar.png"
+                                    alt="Menu Build Artifacts">
+
+                                <figcaption>
+                                    Figura 74. Acceso a Build Artifacts.
+                                </figcaption>
+
+                            </figure>
+
+                            <p>
+                                Seleccionamos GestionProyectos:jar y pulsamos Build.
+                            </p>
+
+                            <figure class="captura captura-centrada">
+
+                                <img src="img/configuracion/09b-compilar-jar.png"
+                                    alt="Compilacion del artefacto JAR">
+
+                                <figcaption>
+                                    Figura 75. Generacion del archivo JAR.
+                                </figcaption>
+
+                            </figure>
+
+                            <p>
+                                Una vez finalizada la compilacion podemos
+                                localizar el archivo generado dentro
+                                del directorio out/artifacts del proyecto.
+                            </p>
+
+                            <figure class="captura captura-centrada">
+
+                                <img src="img/configuracion/09c-archivo-jar.png"
+                                    alt="Archivo GestionProyectos.jar generado">
+
+                                <figcaption>
+                                    Figura 76. Localizacion del archivo generado.
+                                </figcaption>
+
+                            </figure>
+
+                            <div class="archivo-jar">
+
+                                <div class="icono-archivo-jar">📦</div>
+
+                                <div>
+
+                                    <strong>GestionProyectos.jar</strong>
+
+                                    <p>Archivo Java ejecutable</p>
+
+                                    <code>out/artifacts/GestionProyectos_jar/</code>
+
+                                </div>
+
+                            </div>
+
+                            <h3>7.5.3. Ejecutar el archivo JAR</h3>
+
+                            <p>
+                                Abrimos PowerShell y nos situamos en el
+                                directorio donde se encuentra el archivo JAR.
+                            </p>
+
+                            <p>
+                                El comando habitual para ejecutar
+                                una aplicacion empaquetada es el siguiente:
+                            </p>
+
+                            <div class="bloque-codigo">
+
+                                <div class="cabecera-codigo">
+                                    Terminal
+                                    <span>PowerShell</span>
+                                </div>
+
+                                <pre><code>java -jar GestionProyectos.jar</code></pre>
+
+                            </div>
+
+                            <div class="nota">
+
+                                <strong>Compatibilidad de Java:</strong>
+
+                                <p>
+                                    Nuestro proyecto utiliza JDK 25.0.2.
+                                    La version de Java disponible inicialmente
+                                    en la terminal era la 24.0.1.
+                                </p>
+
+                                <p>
+                                    Para evitar problemas de compatibilidad
+                                    utilizamos directamente el ejecutable
+                                    de Java 25 instalado en el ordenador.
+                                </p>
+
+                            </div>
+
+                            <div class="bloque-codigo">
+
+                                <div class="cabecera-codigo">
+                                    Comando utilizado
+                                    <span>PowerShell</span>
+                                </div>
+
+                                <pre><code>&amp; "C:\Program Files\Java\jdk-25.0.2\bin\java.exe" -jar GestionProyectos.jar</code></pre>
+
+                            </div>
+
+                            <figure class="captura">
+
+                                <img src="img/configuracion/10-ejecutar-jar.png"
+                                    alt="Ejecucion del archivo JAR desde PowerShell">
+
+                                <figcaption>
+                                    Figura 77. Ejecucion del programa desde PowerShell.
+                                </figcaption>
+
+                            </figure>
+
+
+                            <div class="resultado-correcto">
+
+                                <h3>Archivo JAR ejecutado correctamente</h3>
+
+                                <p>
+                                    Hemos comprobado que nuestra aplicacion
+                                    puede ejecutarse desde una terminal
+                                    sin necesidad de abrir IntelliJ IDEA.
+                                </p>
+
+                                <p>
+                                    Para ejecutar el archivo en otro ordenador
+                                    sera necesario disponer de una version
+                                    compatible de Java.
+                                </p>
+
+                            </div>
+
+                            <!-- 7.6 FUENTES -->
+
+                            <h3 id="fuentes-configuracion" class="titulo-apartado">
+                                7.6. Fuentes de informacion
+                            </h3>
+
+                            <ul class="fuentes">
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Documentacion oficial de IntelliJ IDEA
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/settings-live-templates.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Configuracion de Live Templates
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/update.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Actualizaciones de IntelliJ IDEA
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/compiling-applications.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Compilacion y generacion de aplicaciones
+
+                                    </a>
+
+                                </li>
+
+                                <li>
+
+                                    <a href="https://www.jetbrains.com/help/idea/working-with-artifacts.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                        Gestion de artefactos
+
+                                    </a>
+
+                                </li>
+
                             </ul>
 
-                            <div class="captura-pendiente">
-                                <STRONG>AÑADIR AQUI LAS CAPTURAS DE LOS EJEMPLOS DE CONFIGURACION.</STRONG>
+                            <!-- RESUMEN FINAL DEL TUTORIAL -->
+
+                            <div class="resultado-correcto">
+
+                                <h3>Configuracion y personalizacion completadas</h3>
+
+                                <p>
+                                    Durante este ultimo capitulo hemos aprendido
+                                    a personalizar y configurar IntelliJ IDEA
+                                    y a generar aplicaciones ejecutables.
+                                </p>
+
+                                <ul>
+
+                                    <li>Personalizar la apariencia del IDE.</li>
+
+                                    <li>Consultar y configurar atajos de teclado.</li>
+
+                                    <li>Automatizar codigo mediante Live Templates.</li>
+
+                                    <li>Gestionar las actualizaciones del entorno.</li>
+
+                                    <li>Generar archivos JAR ejecutables.</li>
+
+                                    <li>Ejecutar programas desde una terminal.</li>
+
+                                </ul>
+
                             </div>
 
                             <div class="navegacion-capitulo">
                                 <a href="#plugins" class="boton secundario">Anterior</a>
-                                <a href="#practica" class="boton principal">Siguiente</a>
+                                <a href="#finalizacion" class="boton principal">Siguiente</a>
                             </div>
 
-                        </section>
+                    </section>
 
-                        <!-- CAPITULO 8 -->
-                        <section id="practica" class="capitulo">
+                        <!-- FINALIZACION DEL TUTORIAL -->
+                        <section id="finalizacion" class="capitulo">
 
-                            <span class="etiqueta">CAPITULO 08</span>
-                            <H2>Practica final</H2>
+                            <div class="final-tutorial">
 
-                            <p>
-                                Pondremos a prueba los conocimientos
-                                adquiridos durante el tutorial.
-                            </p>
+                                <span class="icono-final-tutorial">🎓</span>
 
-                            <H3>Actividad propuesta</H3>
-                            <p>
-                                Crear proyecto JAVA, 
-                                escribir un programa sencillo, 
-                                ejecurlo y utilizar elm depurador 
-                            </p>
+                                <span class="etiqueta">TUTORIAL COMPLETADO</span>
 
-                            <div class="navegacion-capitulo">
-                                <a href="#configuracion" class="boton secundario">Anterior</a>
-                                <a href="index.html" class="boton principal">Volver al inicio</a>
+                                <h2>Enhorabuena!</h2>
+
+                                <p>
+                                    Has llegado al final de IntelliJ Academy.
+                                </p>
+
+                                <p>
+                                    A lo largo de los siete capitulos hemos
+                                    aprendido a instalar, utilizar, configurar
+                                    y ampliar las funcionalidades de IntelliJ IDEA.
+                                </p>
+
+                                <div class="resumen-final-tutorial">
+
+                                    <div>
+                                        <strong>7</strong>
+                                        <span>Capitulos</span>
+                                    </div>
+
+                                    <div>
+                                        <strong>Java</strong>
+                                        <span>Lenguaje utilizado</span>
+                                    </div>
+
+                                    <div>
+                                        <strong>IntelliJ</strong>
+                                        <span>Entorno de desarrollo</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="botones-final-tutorial">
+
+                                    <a href="#introduccion" class="boton secundario">Volver al inicio del tutorial</a>
+
+                                    <a href="index.html" class="boton principal">Pagina principal</a>
+
+                                </div>
+
                             </div>
 
                         </section>
